@@ -1,0 +1,3812 @@
+{
+  "run": {
+    "success": true,
+    "completed": true,
+    "updatedAt": "2026-12-16T03:45:49+08:00",
+    "checkedAt": "2026-12-16T03:45:49+08:00",
+    "timezone": "Asia/Shanghai",
+    "checked": 120,
+    "successful": 86,
+    "failed": 34,
+    "changed": 25,
+    "newCandidates": 6,
+    "archivedCandidates": 2,
+    "candidateFilterVersion": "title-relevance-v2",
+    "expired": 4,
+    "provinceCursor": 42,
+    "provincesChecked": [
+      "上海",
+      "云南",
+      "云南、四川、贵州、重庆、西藏、新疆、青海、甘肃、陕西、山西、吉林、黑龙江等",
+      "云南及全国",
+      "全国",
+      "全国、浙江",
+      "内蒙古",
+      "北京",
+      "北京、天津、湖南、内蒙古",
+      "北京、江苏及全国",
+      "吉林",
+      "四川",
+      "四川、北京",
+      "四川、湖北、重庆、陕西、西藏、新疆",
+      "四川、重庆、贵州、云南及全国",
+      "四川及全国",
+      "天津",
+      "天津/北京",
+      "天津、河北、上海、浙江、四川",
+      "天津、辽宁、江苏、山东、福建等",
+      "宁夏",
+      "安徽",
+      "山东",
+      "山东、北京、江苏、湖南",
+      "山东、海南、福建",
+      "山西",
+      "山西、内蒙古、北京、天津、河北、湖南、广东等",
+      "广东",
+      "广东、北京、上海、重庆、湖北、陕西等",
+      "广东、四川",
+      "广东、江苏、北京、上海、河南",
+      "广东、重庆、湖南、湖北、广西、海南、陕西",
+      "广东等",
+      "广西",
+      "待确认",
+      "新疆",
+      "新疆、山东",
+      "新疆、青海、宁夏、甘肃、黑龙江、吉林、辽宁、河北、陕西、四川、天津",
+      "未知",
+      "江苏",
+      "江苏、安徽、江西",
+      "江西",
+      "浙江",
+      "湖北",
+      "湖南、广东、上海",
+      "湖南及全国/海外项目",
+      "甘肃",
+      "甘肃、辽宁、山东、浙江、江苏、海南",
+      "福建",
+      "贵州",
+      "贵州、四川、湖北、江苏及全国",
+      "辽宁",
+      "辽宁、北京、上海、广东、陕西、四川、湖北",
+      "重庆",
+      "陕西",
+      "陕西、甘肃、新疆",
+      "陕西及全国",
+      "青海",
+      "黑龙江",
+      "黑龙江/河北",
+      "黑龙江、内蒙古、北京、河北",
+      "黑龙江、新疆、陕西、广东"
+    ],
+    "limitReached": false,
+    "maxPages": 120,
+    "scope": "自动读取官方招聘正文并直接入库；不确定字段保留未知，不据此认定本人资格、论文等级或人才档次，不刷新原人工核验日期。",
+    "maxDetailPages": 30,
+    "autoAdded": 4,
+    "autoUpdated": 0,
+    "autoArchived": 0,
+    "pendingDetails": 54,
+    "detailChecked": 30,
+    "detailSuccessful": 16,
+    "attachmentsDownloaded": 0
+  },
+  "attempts": [
+    {
+      "url": "https://job.hust.edu.cn/zpinfo1/2421214.htm",
+      "finalUrl": "https://job.hust.edu.cn/zpinfo1/2421214.htm",
+      "jobIds": [
+        "NI001"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html;charset=UTF-8",
+      "textHash": "360e28648413870bbfff4775226e4a4d437bbf2c66402088bb18fcdffcb8b694",
+      "previousTextHash": "360e28648413870bbfff4775226e4a4d437bbf2c66402088bb18fcdffcb8b694",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 1861,
+        "characters": 1861
+      },
+      "error": null,
+      "elapsedMs": 2416,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://career.hebut.edu.cn/correcruit/content/id/80129.html",
+      "finalUrl": "https://career.hebut.edu.cn/rump_frontend/access_forbidden/",
+      "jobIds": [
+        "NI099"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 403,
+      "reachable": true,
+      "bodyFetched": false,
+      "contentType": "text/html; charset=UTF-8",
+      "textHash": "11107abb50c6bfb5c7465fc28309730dd76b15b1f1c37ebd8f2dc77930c16296",
+      "previousTextHash": "11107abb50c6bfb5c7465fc28309730dd76b15b1f1c37ebd8f2dc77930c16296",
+      "contentChanged": false,
+      "diff": {
+        "kind": "fetch_failed",
+        "previousCharacters": 3571,
+        "characters": null
+      },
+      "error": "http_status",
+      "elapsedMs": 2704,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": [
+        {
+          "url": "https://career.hebut.edu.cn/correcruit/content/id/80129.html",
+          "httpStatus": 302,
+          "location": "https://career.hebut.edu.cn/rump_frontend/access_forbidden/"
+        }
+      ]
+    },
+    {
+      "url": "https://www.job.ustc.edu.cn/uploadfiles/2026/09/20260920112952045.doc",
+      "finalUrl": "https://www.job.ustc.edu.cn/uploadfiles/2026/09/20260920112952045.doc",
+      "jobIds": [
+        "NR031"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 406,
+      "reachable": true,
+      "bodyFetched": false,
+      "contentType": "text/html",
+      "textHash": null,
+      "previousTextHash": null,
+      "contentChanged": false,
+      "diff": {
+        "kind": "fetch_failed",
+        "previousCharacters": null,
+        "characters": null
+      },
+      "error": "http_status",
+      "elapsedMs": 1089,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://hr.cnnc.com.cn/",
+      "finalUrl": "https://hr.cnnc.com.cn/",
+      "jobIds": [
+        "NI025",
+        "NI029"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": null,
+      "reachable": false,
+      "bodyFetched": false,
+      "contentType": "",
+      "textHash": null,
+      "previousTextHash": null,
+      "contentChanged": false,
+      "diff": {
+        "kind": "fetch_failed",
+        "previousCharacters": null,
+        "characters": null
+      },
+      "error": "OSError",
+      "elapsedMs": 383,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://civil.fzu.edu.cn/szdw2/szgk.htm",
+      "finalUrl": "https://civil.fzu.edu.cn/szdw2/szgk.htm",
+      "jobIds": [
+        "NA030"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html",
+      "textHash": "894f11f13a503bbbcf52ab3257bd9f13cfe4df1c528d8fed0cef5caf664f83ed",
+      "previousTextHash": "894f11f13a503bbbcf52ab3257bd9f13cfe4df1c528d8fed0cef5caf664f83ed",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 1376,
+        "characters": 1376
+      },
+      "error": null,
+      "elapsedMs": 2190,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://job.sdu.edu.cn/info/1130/33988.htm",
+      "finalUrl": "https://job.sdu.edu.cn/info/1130/33988.htm",
+      "jobIds": [
+        "NR032"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html",
+      "textHash": "97dab1cf456032ed0b9719ada17e5e1db40db84bc0d6b524f712f9335a3f88b8",
+      "previousTextHash": "97dab1cf456032ed0b9719ada17e5e1db40db84bc0d6b524f712f9335a3f88b8",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 1051,
+        "characters": 1051
+      },
+      "error": null,
+      "elapsedMs": 1980,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://gyyhr.powerchina.cn/",
+      "finalUrl": "https://gyyhr.powerchina.cn/",
+      "jobIds": [
+        "NI011"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html; charset=utf-8",
+      "textHash": "c5770c28318d2d1c739cf5b3e7eafc3256885a687fa415d2e7e276ea0b2833cf",
+      "previousTextHash": "c5770c28318d2d1c739cf5b3e7eafc3256885a687fa415d2e7e276ea0b2833cf",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 9,
+        "characters": 9
+      },
+      "error": null,
+      "elapsedMs": 4106,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://job.sdu.edu.cn/info/1130/34020.htm",
+      "finalUrl": "https://job.sdu.edu.cn/info/1130/34020.htm",
+      "jobIds": [
+        "NR602"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html",
+      "textHash": "952afaf6bccf2988e5e6d1e77b47846cb46e246d9fb5aa5c9d12f7b76122f1d5",
+      "previousTextHash": "952afaf6bccf2988e5e6d1e77b47846cb46e246d9fb5aa5c9d12f7b76122f1d5",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 1180,
+        "characters": 1180
+      },
+      "error": null,
+      "elapsedMs": 2037,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://myjob.dlmu.edu.cn/campus/view/id/868736",
+      "finalUrl": "https://myjob.dlmu.edu.cn/campus/view/id/868736",
+      "jobIds": [
+        "NI002"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": null,
+      "reachable": false,
+      "bodyFetched": false,
+      "contentType": "",
+      "textHash": "a1e669656abadb1dc00cbc8d340f611a7450b8816e376d7f96c9862fde25d342",
+      "previousTextHash": "a1e669656abadb1dc00cbc8d340f611a7450b8816e376d7f96c9862fde25d342",
+      "contentChanged": false,
+      "diff": {
+        "kind": "fetch_failed",
+        "previousCharacters": 13473,
+        "characters": null
+      },
+      "error": "TimeoutError",
+      "elapsedMs": 15018,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://gcjsxy.swu.edu.cn/info/1106/3259.htm",
+      "finalUrl": "https://gcjsxy.swu.edu.cn/info/1106/3259.htm",
+      "jobIds": [
+        "NA071"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html",
+      "textHash": "fb4a0dec4197385412991fcee411fb1e98af8de02e92a87a7f66835e32ecffb5",
+      "previousTextHash": "fb4a0dec4197385412991fcee411fb1e98af8de02e92a87a7f66835e32ecffb5",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 2823,
+        "characters": 2823
+      },
+      "error": null,
+      "elapsedMs": 2426,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "[rejected-url]",
+      "finalUrl": "[rejected-url]",
+      "jobIds": [
+        "NI110",
+        "NI114",
+        "NI115"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": null,
+      "reachable": false,
+      "bodyFetched": false,
+      "contentType": "",
+      "textHash": null,
+      "previousTextHash": null,
+      "contentChanged": false,
+      "diff": {
+        "kind": "fetch_failed",
+        "previousCharacters": null,
+        "characters": null
+      },
+      "error": "ValueError",
+      "elapsedMs": null,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://cug.91wllm.cn/campus/view/id/999435",
+      "finalUrl": "https://www.91wllm.cn/user/student?fu=cug.91wllm.cn&code=Jiay1qkrcOrq5zHI0TQsXAizGjfxHNeAnbFIjWqpqwY",
+      "jobIds": [
+        "NI017"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html; charset=UTF-8",
+      "textHash": "f88c75ab4c3ccb2f10b4406b7463e60d723aa29b05d3701305f330cf8319fa2f",
+      "previousTextHash": "f88c75ab4c3ccb2f10b4406b7463e60d723aa29b05d3701305f330cf8319fa2f",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 23516,
+        "characters": 23516
+      },
+      "error": null,
+      "elapsedMs": 5777,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": [
+        {
+          "url": "https://cug.91wllm.cn/campus/view/id/999435",
+          "httpStatus": 302,
+          "location": "https://cug.91wllm.cn/user/login?referer=/campus/view/id/999435"
+        },
+        {
+          "url": "https://cug.91wllm.cn/user/login?referer=/campus/view/id/999435",
+          "httpStatus": 302,
+          "location": "https://www.91wllm.cn/user/student?fu=cug.91wllm.cn&code=Jiay1qkrcOrq5zHI0TQsXAizGjfxHNeAnbFIjWqpqwY"
+        }
+      ]
+    },
+    {
+      "url": "https://jobs.tiangong.edu.cn/recruitment/content/type/2/id/2731.html",
+      "finalUrl": "https://jobs.tiangong.edu.cn/recruitment/content/type/2/id/2731.html",
+      "jobIds": [
+        "NI010"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html; charset=utf-8",
+      "textHash": "5de9e636a9c0595f0f2036a8083d0395147c96eb107e1499c8157d1aa819525d",
+      "previousTextHash": "137474a64ed2b238fea7b71a8d0037d35f9a6f5054e22cfee19af1152ba0b2f7",
+      "contentChanged": true,
+      "diff": {
+        "kind": "changed",
+        "previousCharacters": 4161,
+        "characters": 4161
+      },
+      "error": null,
+      "elapsedMs": 3111,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://job.ncepu.edu.cn/xjh/f727eddece2a40ac8d19faa49cb1f651.htm",
+      "finalUrl": "https://job.ncepu.edu.cn/xjh/f727eddece2a40ac8d19faa49cb1f651.htm",
+      "jobIds": [
+        "NI034"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 483,
+      "reachable": true,
+      "bodyFetched": false,
+      "contentType": "text/html",
+      "textHash": null,
+      "previousTextHash": null,
+      "contentChanged": false,
+      "diff": {
+        "kind": "fetch_failed",
+        "previousCharacters": null,
+        "characters": null
+      },
+      "error": "http_status",
+      "elapsedMs": 2488,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://job.xidian.edu.cn/attachment/xidian/ueditor/file/20261008/7804_04.%EF%BC%88%E5%8F%91%E5%B8%83%EF%BC%89%E9%BB%91%E9%BE%99%E6%B1%9F%E7%9C%812027%E5%B9%B4%E5%BA%A6%E5%AE%9A%E5%90%91%E6%8B%9B%E5%BD%95%E9%80%89%E8%B0%83%E7%94%9F%E5%B2%97%E4%BD%8D%E8%AE%A1%E5%88%92%E8%A1%A8%EF%BC%88%E5%8E%BF%E5%B8%82%E5%8C%BA%E7%9B%B4%EF%BC%89.xlsx",
+      "finalUrl": "https://job.xidian.edu.cn/attachment/xidian/ueditor/file/20261008/7804_04.%EF%BC%88%E5%8F%91%E5%B8%83%EF%BC%89%E9%BB%91%E9%BE%99%E6%B1%9F%E7%9C%812027%E5%B9%B4%E5%BA%A6%E5%AE%9A%E5%90%91%E6%8B%9B%E5%BD%95%E9%80%89%E8%B0%83%E7%94%9F%E5%B2%97%E4%BD%8D%E8%AE%A1%E5%88%92%E8%A1%A8%EF%BC%88%E5%8E%BF%E5%B8%82%E5%8C%BA%E7%9B%B4%EF%BC%89.xlsx",
+      "jobIds": [
+        "NR169",
+        "NR228",
+        "NR229",
+        "NR230",
+        "NR231",
+        "NR232",
+        "NR233",
+        "NR234",
+        "NR235",
+        "NR236",
+        "NR237",
+        "NR238",
+        "NR239",
+        "NR240",
+        "NR241",
+        "NR242",
+        "NR243",
+        "NR244",
+        "NR245",
+        "NR246",
+        "NR247",
+        "NR248",
+        "NR249",
+        "NR250",
+        "NR251",
+        "NR252",
+        "NR253",
+        "NR254",
+        "NR255",
+        "NR256",
+        "NR257",
+        "NR258",
+        "NR259",
+        "NR260",
+        "NR261",
+        "NR262",
+        "NR263",
+        "NR264",
+        "NR265",
+        "NR266",
+        "NR267",
+        "NR268",
+        "NR269",
+        "NR270",
+        "NR271",
+        "NR272",
+        "NR273",
+        "NR274",
+        "NR275",
+        "NR276",
+        "NR277",
+        "NR278",
+        "NR279",
+        "NR280",
+        "NR281",
+        "NR282",
+        "NR283",
+        "NR284",
+        "NR285",
+        "NR286",
+        "NR287",
+        "NR288",
+        "NR289",
+        "NR290",
+        "NR291",
+        "NR292",
+        "NR293",
+        "NR294",
+        "NR295",
+        "NR296",
+        "NR297",
+        "NR298",
+        "NR299",
+        "NR300",
+        "NR301",
+        "NR302",
+        "NR303",
+        "NR304",
+        "NR305",
+        "NR306",
+        "NR307",
+        "NR308",
+        "NR309",
+        "NR310",
+        "NR311",
+        "NR312",
+        "NR313",
+        "NR314",
+        "NR315",
+        "NR316",
+        "NR317",
+        "NR318",
+        "NR319",
+        "NR320",
+        "NR321",
+        "NR322",
+        "NR323",
+        "NR324",
+        "NR325",
+        "NR326",
+        "NR327",
+        "NR328",
+        "NR329",
+        "NR330",
+        "NR331",
+        "NR332",
+        "NR333",
+        "NR334",
+        "NR335"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": false,
+      "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "textHash": null,
+      "previousTextHash": null,
+      "contentChanged": false,
+      "diff": {
+        "kind": "fetch_failed",
+        "previousCharacters": null,
+        "characters": null
+      },
+      "error": "unsupported_content_type",
+      "elapsedMs": 1683,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://221.11.98.213/",
+      "finalUrl": "https://221.11.98.213/",
+      "jobIds": [
+        "NR011",
+        "NR033",
+        "NR034",
+        "NR035",
+        "NR036",
+        "NR037",
+        "NR038",
+        "NR039",
+        "NR040",
+        "NR041",
+        "NR042",
+        "NR043",
+        "NR044",
+        "NR045",
+        "NR046",
+        "NR047",
+        "NR048",
+        "NR049",
+        "NR050",
+        "NR051",
+        "NR052",
+        "NR053",
+        "NR054",
+        "NR055",
+        "NR056",
+        "NR057",
+        "NR058",
+        "NR059",
+        "NR060",
+        "NR061",
+        "NR062",
+        "NR063",
+        "NR064",
+        "NR065",
+        "NR066",
+        "NR067",
+        "NR068",
+        "NR069",
+        "NR070",
+        "NR071",
+        "NR072",
+        "NR073",
+        "NR074",
+        "NR075",
+        "NR076",
+        "NR077",
+        "NR078",
+        "NR079",
+        "NR080",
+        "NR081",
+        "NR082",
+        "NR083",
+        "NR084",
+        "NR085",
+        "NR086",
+        "NR087",
+        "NR088",
+        "NR089",
+        "NR090",
+        "NR091",
+        "NR092",
+        "NR093",
+        "NR094",
+        "NR095",
+        "NR096",
+        "NR097",
+        "NR098",
+        "NR099",
+        "NR100",
+        "NR101",
+        "NR102",
+        "NR103",
+        "NR104",
+        "NR105",
+        "NR106",
+        "NR107",
+        "NR108",
+        "NR109",
+        "NR110",
+        "NR111",
+        "NR112",
+        "NR113",
+        "NR114",
+        "NR115",
+        "NR116",
+        "NR117",
+        "NR118",
+        "NR119",
+        "NR120",
+        "NR121",
+        "NR122",
+        "NR123",
+        "NR124",
+        "NR125",
+        "NR126",
+        "NR127",
+        "NR128",
+        "NR129",
+        "NR130",
+        "NR131",
+        "NR132",
+        "NR133",
+        "NR134",
+        "NR135",
+        "NR136",
+        "NR137",
+        "NR138",
+        "NR139",
+        "NR140",
+        "NR141",
+        "NR142",
+        "NR143",
+        "NR144",
+        "NR145",
+        "NR146",
+        "NR147",
+        "NR148",
+        "NR149",
+        "NR150",
+        "NR151",
+        "NR152",
+        "NR153",
+        "NR154",
+        "NR155",
+        "NR156",
+        "NR157",
+        "NR158",
+        "NR159",
+        "NR160",
+        "NR161",
+        "NR162",
+        "NR163",
+        "NR164",
+        "NR165",
+        "NR166",
+        "NR167",
+        "NR168"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": null,
+      "reachable": false,
+      "bodyFetched": false,
+      "contentType": "",
+      "textHash": null,
+      "previousTextHash": null,
+      "contentChanged": false,
+      "diff": {
+        "kind": "fetch_failed",
+        "previousCharacters": null,
+        "characters": null
+      },
+      "error": "TimeoutError",
+      "elapsedMs": 15018,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://career.csu.edu.cn/job/view/id/1191453",
+      "finalUrl": "https://career.csu.edu.cn/job/view/id/1191453",
+      "jobIds": [
+        "NI041"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html;charset=utf-8",
+      "textHash": "64a165487d883261800af4067e50dc28eba9c72879a13c473430fc94a8ce5917",
+      "previousTextHash": "2ba03bc482836ab500b19d41a7f8d6012a559678c4b1d984529ab60e4f6e5e19",
+      "contentChanged": true,
+      "diff": {
+        "kind": "changed",
+        "previousCharacters": 850,
+        "characters": 850
+      },
+      "error": null,
+      "elapsedMs": 2766,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://career.hebut.edu.cn/home/correcruit/content/id/80508.html",
+      "finalUrl": "https://career.hebut.edu.cn/rump_frontend/access_forbidden/",
+      "jobIds": [
+        "NI036"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 403,
+      "reachable": true,
+      "bodyFetched": false,
+      "contentType": "text/html; charset=UTF-8",
+      "textHash": "571b85ca0998af77685c3acff00b58b7bbd2f98764622d840f8f8354d3abf78a",
+      "previousTextHash": "571b85ca0998af77685c3acff00b58b7bbd2f98764622d840f8f8354d3abf78a",
+      "contentChanged": false,
+      "diff": {
+        "kind": "fetch_failed",
+        "previousCharacters": 12119,
+        "characters": null
+      },
+      "error": "http_status",
+      "elapsedMs": 2780,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": [
+        {
+          "url": "https://career.hebut.edu.cn/home/correcruit/content/id/80508.html",
+          "httpStatus": 302,
+          "location": "https://career.hebut.edu.cn/rump_frontend/access_forbidden/"
+        }
+      ]
+    },
+    {
+      "url": "https://career.ahnu.edu.cn/info/1008/36742.htm",
+      "finalUrl": "https://career.ahnu.edu.cn/info/1008/36742.htm",
+      "jobIds": [
+        "NI104"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html",
+      "textHash": "e6b6ce51d46a8d74c2b92c5f05f4c1759d2d3344d06e3a31b23d52e1793bc116",
+      "previousTextHash": "e6b6ce51d46a8d74c2b92c5f05f4c1759d2d3344d06e3a31b23d52e1793bc116",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 855,
+        "characters": 855
+      },
+      "error": null,
+      "elapsedMs": 1838,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://edu.iphy.ac.cn/cmsfiles/4523_2026110608174883787.xlsx",
+      "finalUrl": "https://edu.iphy.ac.cn/cmsfiles/4523_2026110608174883787.xlsx",
+      "jobIds": [
+        "NR626"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 406,
+      "reachable": true,
+      "bodyFetched": false,
+      "contentType": "text/html; charset=utf-8",
+      "textHash": null,
+      "previousTextHash": null,
+      "contentChanged": false,
+      "diff": {
+        "kind": "fetch_failed",
+        "previousCharacters": null,
+        "characters": null
+      },
+      "error": "http_status",
+      "elapsedMs": 1256,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://14j.powerchina.cn/",
+      "finalUrl": "https://14j.powerchina.cn/",
+      "jobIds": [
+        "NI039"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html; charset=utf-8",
+      "textHash": "62b08ba25150a410c1c4732fdc52347b2edd31f0fb53cb4849f47db9755e0e4d",
+      "previousTextHash": "1c4f608477f44deeec0bcf53205a472da8d60f47990705c01b8f0a68be3769dc",
+      "contentChanged": true,
+      "diff": {
+        "kind": "changed",
+        "previousCharacters": 5917,
+        "characters": 5939
+      },
+      "error": null,
+      "elapsedMs": 2009,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://job.hust.edu.cn/zpinfo1/2434516.htm",
+      "finalUrl": "https://job.hust.edu.cn/zpinfo1/2434516.htm",
+      "jobIds": [
+        "NI012"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html;charset=UTF-8",
+      "textHash": "54bdc1c67338ea26d207c077f2d9e5ea2b9ae8a43432e66f734d7e05339170ad",
+      "previousTextHash": "54bdc1c67338ea26d207c077f2d9e5ea2b9ae8a43432e66f734d7e05339170ad",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 2978,
+        "characters": 2978
+      },
+      "error": null,
+      "elapsedMs": 1484,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://career.hebut.edu.cn/recruitment/content/type/2/id/5244.html",
+      "finalUrl": "https://career.hebut.edu.cn/rump_frontend/access_forbidden/",
+      "jobIds": [
+        "NI022"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 403,
+      "reachable": true,
+      "bodyFetched": false,
+      "contentType": "text/html; charset=UTF-8",
+      "textHash": "e48b8ad7880bdc4b38ec8c36197aa3f61a9781c832330ebfde280d17367ee97b",
+      "previousTextHash": "e48b8ad7880bdc4b38ec8c36197aa3f61a9781c832330ebfde280d17367ee97b",
+      "contentChanged": false,
+      "diff": {
+        "kind": "fetch_failed",
+        "previousCharacters": 4205,
+        "characters": null
+      },
+      "error": "http_status",
+      "elapsedMs": 1727,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": [
+        {
+          "url": "https://career.hebut.edu.cn/recruitment/content/type/2/id/5244.html",
+          "httpStatus": 302,
+          "location": "https://career.hebut.edu.cn/rump_frontend/access_forbidden/"
+        }
+      ]
+    },
+    {
+      "url": "https://career.nankai.edu.cn/correcruit/content/id/120061.html",
+      "finalUrl": "https://career.nankai.edu.cn/correcruit/content/id/120061.html",
+      "jobIds": [
+        "J047"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html; charset=utf-8",
+      "textHash": "e7da5418ee81acba7ff02f81bef762f551f969f5a3a10371eaae9a6ac074efaa",
+      "previousTextHash": "db80422a60ccfab31cf74fc466059f43ac7c6126ac250ee3c6f0fe0e17c4b9ea",
+      "contentChanged": true,
+      "diff": {
+        "kind": "changed",
+        "previousCharacters": 1198,
+        "characters": 1198
+      },
+      "error": null,
+      "elapsedMs": 2963,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://job.usth.edu.cn/detail/career?id=694460",
+      "finalUrl": "https://job.usth.edu.cn/detail/career?id=694460",
+      "jobIds": [
+        "NI038"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html; charset=UTF-8",
+      "textHash": "74a8f210a68e237e608b71c55a3e55c650f2138f0290bb59c96c3fb0f0fce4b9",
+      "previousTextHash": "d7795621ad6d8bb49e0089f14fe82e2240278eeb38b25e45b1a0cfa3f6e6e2d5",
+      "contentChanged": true,
+      "diff": {
+        "kind": "changed",
+        "previousCharacters": 1851,
+        "characters": 1850
+      },
+      "error": null,
+      "elapsedMs": 2533,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://career.nankai.edu.cn/correcruit/content/id/118802.html",
+      "finalUrl": "https://career.nankai.edu.cn/correcruit/content/id/118802.html",
+      "jobIds": [
+        "NI064"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html; charset=utf-8",
+      "textHash": "17cdf10db195549ef89348ce014df856501fdbde650da93553cecfbccc43d786",
+      "previousTextHash": "9a732400d254185b9daad65553d23dd51d6d75c3f00958c343d1dfb8f1031d72",
+      "contentChanged": true,
+      "diff": {
+        "kind": "changed",
+        "previousCharacters": 2413,
+        "characters": 2413
+      },
+      "error": null,
+      "elapsedMs": 1479,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://career.hebut.edu.cn/home/correcruit/content/id/80134.html",
+      "finalUrl": "https://career.hebut.edu.cn/rump_frontend/access_forbidden/",
+      "jobIds": [
+        "NI040"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 403,
+      "reachable": true,
+      "bodyFetched": false,
+      "contentType": "text/html; charset=UTF-8",
+      "textHash": "a0f2c644f4dddc046ef3ee513dd36439d3fec3b4d8affed52092b9310ac119ac",
+      "previousTextHash": "a0f2c644f4dddc046ef3ee513dd36439d3fec3b4d8affed52092b9310ac119ac",
+      "contentChanged": false,
+      "diff": {
+        "kind": "fetch_failed",
+        "previousCharacters": 3772,
+        "characters": null
+      },
+      "error": "http_status",
+      "elapsedMs": 1721,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": [
+        {
+          "url": "https://career.hebut.edu.cn/home/correcruit/content/id/80134.html",
+          "httpStatus": 302,
+          "location": "https://career.hebut.edu.cn/rump_frontend/access_forbidden/"
+        }
+      ]
+    },
+    {
+      "url": "https://job.tju.edu.cn/recruitment/content/type/2/id/6537.html",
+      "finalUrl": "https://job.tju.edu.cn/recruitment/content/type/2/id/6537.html",
+      "jobIds": [
+        "NI101"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html; charset=utf-8",
+      "textHash": "298a6202eea0610b39cff32cf7f0be4aa9f59a6352b2806a03833f2e13141b40",
+      "previousTextHash": "f2504c8cb797012bb4b1311cdbf3d6017855286b08e6910dfe2a58288304c6d8",
+      "contentChanged": true,
+      "diff": {
+        "kind": "changed",
+        "previousCharacters": 3385,
+        "characters": 3385
+      },
+      "error": null,
+      "elapsedMs": 2795,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://iga.cas.cn/temp/zp/202610/t20261028_8299875.html",
+      "finalUrl": "https://iga.cas.cn/temp/zp/202610/t20261028_8299875.html",
+      "jobIds": [
+        "NR619",
+        "NR620",
+        "NR621",
+        "NR622",
+        "NR623"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html",
+      "textHash": "c987b8fbc3542d5a8c229b2e01974df28c77e2afa669112570eec16a0992fa69",
+      "previousTextHash": "c987b8fbc3542d5a8c229b2e01974df28c77e2afa669112570eec16a0992fa69",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 2826,
+        "characters": 2826
+      },
+      "error": null,
+      "elapsedMs": 2539,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://career.cup.edu.cn/company/view/id/405434",
+      "finalUrl": "https://career.cup.edu.cn/user/login?referer=/company/view/id/405434",
+      "jobIds": [
+        "NI118"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html;charset=utf-8",
+      "textHash": "3c5be5dbcb02db1c4d2a580b2925f88e1da57d3a1f7e458ad7f82eb0ecbbdfa2",
+      "previousTextHash": "94ef6fd481753cff41b817cb938c4f46c0a2249796bac92246dd171ebeabeb32",
+      "contentChanged": true,
+      "diff": {
+        "kind": "changed",
+        "previousCharacters": 685,
+        "characters": 527
+      },
+      "error": null,
+      "elapsedMs": 3201,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": [
+        {
+          "url": "https://career.cup.edu.cn/company/view/id/405434",
+          "httpStatus": 302,
+          "location": "https://career.cup.edu.cn/user/login?referer=/company/view/id/405434"
+        }
+      ]
+    },
+    {
+      "url": "https://jdjyw.jlu.edu.cn/portal/jyzp/recruit/details?id=a61677638d3449d18933a78d450bf6fd",
+      "finalUrl": "https://jdjyw.jlu.edu.cn/portal/jyzp/recruit/details?id=a61677638d3449d18933a78d450bf6fd",
+      "jobIds": [
+        "NI006"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html;charset=UTF-8",
+      "textHash": "b9e089c6380ad20d523ef2249c2181967771367a3ecd9a1afd430435492941e8",
+      "previousTextHash": "b9e089c6380ad20d523ef2249c2181967771367a3ecd9a1afd430435492941e8",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 2548,
+        "characters": 2548
+      },
+      "error": null,
+      "elapsedMs": 2218,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://dhxy.aust.edu.cn/info/1358/9264.htm",
+      "finalUrl": "https://dhxy.aust.edu.cn/info/1358/9264.htm",
+      "jobIds": [
+        "NI026"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html",
+      "textHash": "dd6a6d9518fe3ef35bb5930cdd142bf958bfa9c2c154f47ff751317ff35261b2",
+      "previousTextHash": "dd6a6d9518fe3ef35bb5930cdd142bf958bfa9c2c154f47ff751317ff35261b2",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 3456,
+        "characters": 3456
+      },
+      "error": null,
+      "elapsedMs": 2852,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://job.henu.edu.cn/module/campustalkdetail/id-6aa2347ab314d85b779da158/nid-2570",
+      "finalUrl": "https://job.henu.edu.cn/module/campustalkdetail/id-6aa2347ab314d85b779da158/nid-2570",
+      "jobIds": [
+        "NI021"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html; charset=utf-8",
+      "textHash": "8eb03872eb79e56bc680da001e24266ac087d0223751cfb2c9b17d1b7f8e7ab3",
+      "previousTextHash": "93a83659904dd489a20497c737235c6ebf8e622e77d19c52bb32f8c66bf7e32f",
+      "contentChanged": true,
+      "diff": {
+        "kind": "changed",
+        "previousCharacters": 3657,
+        "characters": 3657
+      },
+      "error": null,
+      "elapsedMs": 2807,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://job.hust.edu.cn/extxjh/971789883632717.do",
+      "finalUrl": "https://job.hust.edu.cn/extxjh/971789883632717.do",
+      "jobIds": [
+        "NI016"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html;charset=UTF-8",
+      "textHash": "9d927cb01a4b6929698f08cbad67873225e9cd66a8ab08a15fd41a3f9d79ac3c",
+      "previousTextHash": "9d927cb01a4b6929698f08cbad67873225e9cd66a8ab08a15fd41a3f9d79ac3c",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 1233,
+        "characters": 1233
+      },
+      "error": null,
+      "elapsedMs": 1210,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://hr.tcu.edu.cn/zpsys/",
+      "finalUrl": "https://hr.tcu.edu.cn/zpsys/",
+      "jobIds": [
+        "NA027"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": null,
+      "reachable": false,
+      "bodyFetched": false,
+      "contentType": "",
+      "textHash": "b512e5b9c2ba3175094839e8acd76b425b946ce57dc2e68e2844ea036cf87ad9",
+      "previousTextHash": "b512e5b9c2ba3175094839e8acd76b425b946ce57dc2e68e2844ea036cf87ad9",
+      "contentChanged": false,
+      "diff": {
+        "kind": "fetch_failed",
+        "previousCharacters": 188,
+        "characters": null
+      },
+      "error": "TimeoutError",
+      "elapsedMs": 15018,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://rccp.jtzyzg.org.cn/",
+      "finalUrl": "https://rccp.jtzyzg.org.cn/",
+      "jobIds": [
+        "NR021"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html;charset=UTF-8",
+      "textHash": "050d521f68705395703872972d71e91d982430062129c235b260bbf73ddb67bb",
+      "previousTextHash": "61f3f3dad117fee0ded3a448322704edb05e70e955125e9a7c1f23503bfa46c8",
+      "contentChanged": true,
+      "diff": {
+        "kind": "changed",
+        "previousCharacters": 682,
+        "characters": 662
+      },
+      "error": null,
+      "elapsedMs": 1508,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://cosl.zhiye.com/custom/campus?hideAll=true",
+      "finalUrl": "https://cosl.zhiye.com/custom/campus?hideAll=true",
+      "jobIds": [
+        "NI090"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html; charset=utf-8",
+      "textHash": "6ba840cfd373487a62356e2dbeefc05e1bd9c99b6c534df59fbff856ce07e66c",
+      "previousTextHash": "6ba840cfd373487a62356e2dbeefc05e1bd9c99b6c534df59fbff856ce07e66c",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 12,
+        "characters": 12
+      },
+      "error": null,
+      "elapsedMs": 1892,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://jobs.tiangong.edu.cn/recruitment/content/type/2/id/2745.html",
+      "finalUrl": "https://jobs.tiangong.edu.cn/recruitment/content/type/2/id/2745.html",
+      "jobIds": [
+        "NI024"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html; charset=utf-8",
+      "textHash": "9ae2f8a653571565dc895ea1280a023ad1aa51431ccbf4e4fa73f45ecb453c74",
+      "previousTextHash": "99517781f7a71cbb83fb49b5a3ae28c42ee0f9bbaf6b1bb65cc0534b416c7c0d",
+      "contentChanged": true,
+      "diff": {
+        "kind": "changed",
+        "previousCharacters": 2500,
+        "characters": 2500
+      },
+      "error": null,
+      "elapsedMs": 2871,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://nxny.chinalco.com.cn/xwzx/ywdt/202609/t20260912_177748.html",
+      "finalUrl": "https://nxny.chinalco.com.cn/xwzx/ywdt/202609/t20260912_177748.html",
+      "jobIds": [
+        "NI037"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html",
+      "textHash": "8cbed4b73f670a1f51b3cfc21b3f499b21ae60e169dceb9f8d15cebbcbe6da08",
+      "previousTextHash": "8cbed4b73f670a1f51b3cfc21b3f499b21ae60e169dceb9f8d15cebbcbe6da08",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 521,
+        "characters": 521
+      },
+      "error": null,
+      "elapsedMs": 2555,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://rsc.aust.edu.cn/info/1146/3286.htm",
+      "finalUrl": "https://rsc.aust.edu.cn/info/1146/3286.htm",
+      "jobIds": [
+        "NA036"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html",
+      "textHash": "4053f54dfe1783a88ed3ee178cc77f832b5d885436c4b9965016eafcb33ac4d0",
+      "previousTextHash": "4053f54dfe1783a88ed3ee178cc77f832b5d885436c4b9965016eafcb33ac4d0",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 484,
+        "characters": 484
+      },
+      "error": null,
+      "elapsedMs": 2217,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://sft.sdu.edu.cn/info/1131/2187.htm",
+      "finalUrl": "https://sft.sdu.edu.cn/info/1131/2187.htm",
+      "jobIds": [
+        "AUTO-19da33616ebe8cbe"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html",
+      "textHash": "e59a49db8aa0261774d5f10b84f742cda18986c8d401b8b83dc4d01373ae4420",
+      "previousTextHash": "e59a49db8aa0261774d5f10b84f742cda18986c8d401b8b83dc4d01373ae4420",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 1995,
+        "characters": 1995
+      },
+      "error": null,
+      "elapsedMs": 1697,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://crrc-sfs.hotjob.cn/",
+      "finalUrl": "https://crrc-sfs.hotjob.cn/",
+      "jobIds": [
+        "NI023"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html; charset=utf-8",
+      "textHash": "5edd1234fab1a2a94506ff74a5b7e4920fb215d906773d5c06c4142a7a0ed066",
+      "previousTextHash": "5edd1234fab1a2a94506ff74a5b7e4920fb215d906773d5c06c4142a7a0ed066",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 4,
+        "characters": 4
+      },
+      "error": null,
+      "elapsedMs": 1172,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://www.gaodun.com/jr/1798726.html",
+      "finalUrl": "https://www.gaodun.com/jr/1798726.html",
+      "jobIds": [
+        "NI028"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html; charset=utf-8",
+      "textHash": "50f87435fefb2fe66baa497275fac8ca560b1024155e983f6d1fa95d48e5db62",
+      "previousTextHash": "50f87435fefb2fe66baa497275fac8ca560b1024155e983f6d1fa95d48e5db62",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 7273,
+        "characters": 7273
+      },
+      "error": null,
+      "elapsedMs": 823,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://mkzn.tyut.edu.cn/info/1021/1832.htm",
+      "finalUrl": "https://mkzn.tyut.edu.cn/info/1021/1832.htm",
+      "jobIds": [
+        "NA034"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html",
+      "textHash": "d07fce5445eeef53a785807618fafc865cce9d3ad2846a7ce3b1365e17662ae7",
+      "previousTextHash": "d07fce5445eeef53a785807618fafc865cce9d3ad2846a7ce3b1365e17662ae7",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 2737,
+        "characters": 2737
+      },
+      "error": null,
+      "elapsedMs": 3219,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://3y.nuc.edu.cn/info/1553/20108.htm",
+      "finalUrl": "https://3y.nuc.edu.cn/info/1553/20108.htm",
+      "jobIds": [
+        "NI042"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html",
+      "textHash": "0b1be501a9cc1bfb7d7d765c1460a054ea3d9ee13d5f315cf5d5d290bea5887f",
+      "previousTextHash": "0b1be501a9cc1bfb7d7d765c1460a054ea3d9ee13d5f315cf5d5d290bea5887f",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 4289,
+        "characters": 4289
+      },
+      "error": null,
+      "elapsedMs": 3814,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://civil.sysu.edu.cn/career",
+      "finalUrl": "https://civil.sysu.edu.cn/career",
+      "jobIds": [
+        "NA005"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html",
+      "textHash": "113f58aa7a822c6f1bd4d1c56cd03f34f323e9db3b67f3fc95f218c057560694",
+      "previousTextHash": "113f58aa7a822c6f1bd4d1c56cd03f34f323e9db3b67f3fc95f218c057560694",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 1551,
+        "characters": 1551
+      },
+      "error": null,
+      "elapsedMs": 2387,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://gzpi.hotjob.cn/",
+      "finalUrl": "https://gzpi.hotjob.cn/",
+      "jobIds": [
+        "NI100"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html; charset=utf-8",
+      "textHash": "5edd1234fab1a2a94506ff74a5b7e4920fb215d906773d5c06c4142a7a0ed066",
+      "previousTextHash": "5edd1234fab1a2a94506ff74a5b7e4920fb215d906773d5c06c4142a7a0ed066",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 4,
+        "characters": 4
+      },
+      "error": null,
+      "elapsedMs": 1046,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://career.nankai.edu.cn/correcruit/content/id/119896.html",
+      "finalUrl": "https://career.nankai.edu.cn/correcruit/content/id/119896.html",
+      "jobIds": [
+        "NI120",
+        "NI121"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html; charset=utf-8",
+      "textHash": "e0bba8b365e4dd6b4352156a66bec8a46611ad86347a847e732ab0c27b8bcbf7",
+      "previousTextHash": "0e2faa820617877ce0d2699e1f0c52ee9a19f64e271ab5521cce285e3012982e",
+      "contentChanged": true,
+      "diff": {
+        "kind": "changed",
+        "previousCharacters": 4800,
+        "characters": 4800
+      },
+      "error": null,
+      "elapsedMs": 1441,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://career.tjcu.edu.cn/recruitment/content/type/2/id/911.html",
+      "finalUrl": "https://career.tjcu.edu.cn/recruitment/content/type/2/id/911.html",
+      "jobIds": [
+        "NI122"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html; charset=utf-8",
+      "textHash": "fdea17fba4de47a5f31629703bebfefbb2e8bce7505efb26b80b1b78750e40cd",
+      "previousTextHash": "66a1c36dd1a22522cb05120704b146d98eb23500988f9fbfffea71c110d86d67",
+      "contentChanged": true,
+      "diff": {
+        "kind": "changed",
+        "previousCharacters": 3882,
+        "characters": 3882
+      },
+      "error": null,
+      "elapsedMs": 2340,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://www.ahua.edu.cn/jyw/2026/1030/c254a49934/page.htm",
+      "finalUrl": "https://www.ahua.edu.cn/jyw/2026/1030/c254a49934/page.htm",
+      "jobIds": [
+        "NI107"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html",
+      "textHash": "74cca16714af0701bdff03504f30c7b9fdde398c41b3a9d6e428b06de86b0a7e",
+      "previousTextHash": "74cca16714af0701bdff03504f30c7b9fdde398c41b3a9d6e428b06de86b0a7e",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 2572,
+        "characters": 2572
+      },
+      "error": null,
+      "elapsedMs": 1872,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://career.gdut.edu.cn/campus/view/id/1020741",
+      "finalUrl": "https://career.gdut.edu.cn/campus/view/id/1020741",
+      "jobIds": [
+        "NI008"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": null,
+      "reachable": false,
+      "bodyFetched": false,
+      "contentType": "",
+      "textHash": "411d0034eec232688f1eee9d868dfd4999a8f18f6f24d1d05eae0e86226c9468",
+      "previousTextHash": "411d0034eec232688f1eee9d868dfd4999a8f18f6f24d1d05eae0e86226c9468",
+      "contentChanged": false,
+      "diff": {
+        "kind": "fetch_failed",
+        "previousCharacters": 308,
+        "characters": null
+      },
+      "error": "TimeoutError",
+      "elapsedMs": 4000,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://www.gxu.edu.cn/system/_content/download.jsp?owner=1556120285&urltype=news.DownloadAttachUrl&wbfileid=14929619",
+      "finalUrl": "https://www.gxu.edu.cn/system/_content/download.jsp?owner=1556120285&urltype=news.DownloadAttachUrl&wbfileid=14929619",
+      "jobIds": [
+        "NR601"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": false,
+      "contentType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "textHash": null,
+      "previousTextHash": null,
+      "contentChanged": false,
+      "diff": {
+        "kind": "fetch_failed",
+        "previousCharacters": null,
+        "characters": null
+      },
+      "error": "unsupported_content_type",
+      "elapsedMs": 2830,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://www.hubwd.com/upload/2026/1002/2106001352101597184.docx",
+      "finalUrl": "https://www.hubwd.com/upload/2026/1002/2106001352101597184.docx",
+      "jobIds": [
+        "NI045",
+        "NI046",
+        "NI047",
+        "NI048",
+        "NI049",
+        "NI050",
+        "NI051",
+        "NI052",
+        "NI053",
+        "NI054"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": false,
+      "contentType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "textHash": null,
+      "previousTextHash": null,
+      "contentChanged": false,
+      "diff": {
+        "kind": "fetch_failed",
+        "previousCharacters": null,
+        "characters": null
+      },
+      "error": "unsupported_content_type",
+      "elapsedMs": 1383,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://xjrsks.zfoline.net/",
+      "finalUrl": "https://xjrsks.zfoline.net/",
+      "jobIds": [
+        "NR625"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html",
+      "textHash": "67a0b8f1569f71ea7308cb8abd10084a400ca837cd415fee8937e0e2f3e95e8d",
+      "previousTextHash": "67a0b8f1569f71ea7308cb8abd10084a400ca837cd415fee8937e0e2f3e95e8d",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 8,
+        "characters": 8
+      },
+      "error": null,
+      "elapsedMs": 1049,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://career.hebut.edu.cn/recruitment/content/type/2/id/5169.html",
+      "finalUrl": "https://career.hebut.edu.cn/rump_frontend/access_forbidden/",
+      "jobIds": [
+        "NI031"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 403,
+      "reachable": true,
+      "bodyFetched": false,
+      "contentType": "text/html; charset=UTF-8",
+      "textHash": "4673ecc7c66b2c9e37879c72df9b4e12fa2885627db93b83eb8cf0819cca508c",
+      "previousTextHash": "4673ecc7c66b2c9e37879c72df9b4e12fa2885627db93b83eb8cf0819cca508c",
+      "contentChanged": false,
+      "diff": {
+        "kind": "fetch_failed",
+        "previousCharacters": 3494,
+        "characters": null
+      },
+      "error": "http_status",
+      "elapsedMs": 1680,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": [
+        {
+          "url": "https://career.hebut.edu.cn/recruitment/content/type/2/id/5169.html",
+          "httpStatus": 302,
+          "location": "https://career.hebut.edu.cn/rump_frontend/access_forbidden/"
+        }
+      ]
+    },
+    {
+      "url": "https://zhaopin.cnpc.com.cn/",
+      "finalUrl": "https://zhaopin.cnpc.com.cn/",
+      "jobIds": [
+        "NI035",
+        "NI036"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 412,
+      "reachable": true,
+      "bodyFetched": false,
+      "contentType": "text/html; charset=utf-8",
+      "textHash": null,
+      "previousTextHash": null,
+      "contentChanged": false,
+      "diff": {
+        "kind": "fetch_failed",
+        "previousCharacters": null,
+        "characters": null
+      },
+      "error": "http_status",
+      "elapsedMs": 2455,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://naoce.sjtu.edu.cn/bshou/14759.html",
+      "finalUrl": "https://naoce.sjtu.edu.cn/bshou/14759.html",
+      "jobIds": [
+        "AUTO-1ef3f2be016c331a"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html; charset=UTF-8",
+      "textHash": "3b44ef64a96071504f197a39bcb7900b24af330c2a492a3aa13b214f20407a87",
+      "previousTextHash": "6e0538c355c4e783e75faf0c13b0002e6bf7bbcebb8a11363c9a951b7aba0391",
+      "contentChanged": true,
+      "diff": {
+        "kind": "changed",
+        "previousCharacters": 1500,
+        "characters": 1500
+      },
+      "error": null,
+      "elapsedMs": 1872,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://career.hebut.edu.cn/home/company/index/id/9825.html",
+      "finalUrl": "https://career.hebut.edu.cn/rump_frontend/access_forbidden/",
+      "jobIds": [
+        "NI103"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 403,
+      "reachable": true,
+      "bodyFetched": false,
+      "contentType": "text/html; charset=UTF-8",
+      "textHash": "0e70004f8a026df6a3c9cb2a90ad4940a3d3774210e94601442ae84a6c2d77e1",
+      "previousTextHash": "0e70004f8a026df6a3c9cb2a90ad4940a3d3774210e94601442ae84a6c2d77e1",
+      "contentChanged": false,
+      "diff": {
+        "kind": "fetch_failed",
+        "previousCharacters": 1467,
+        "characters": null
+      },
+      "error": "http_status",
+      "elapsedMs": 3719,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": [
+        {
+          "url": "https://career.hebut.edu.cn/home/company/index/id/9825.html",
+          "httpStatus": 302,
+          "location": "https://career.hebut.edu.cn/rump_frontend/access_forbidden/"
+        }
+      ]
+    },
+    {
+      "url": "https://career.nankai.edu.cn/correcruit/content/id/119091.html",
+      "finalUrl": "https://career.nankai.edu.cn/correcruit/content/id/119091.html",
+      "jobIds": [
+        "NI027"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html; charset=utf-8",
+      "textHash": "55f35777efe5e389575b433a102028dfd2018598d9912bd211377404b914d9ce",
+      "previousTextHash": "55f35777efe5e389575b433a102028dfd2018598d9912bd211377404b914d9ce",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 34,
+        "characters": 34
+      },
+      "error": null,
+      "elapsedMs": 1124,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://gcjs.ncu.edu.cn/copy_1_article.jsp?urltype=news.NewsContentUrl&wbnewsid=25901&wbtreeid=14811",
+      "finalUrl": "https://gcjs.ncu.edu.cn/copy_1_article.jsp?urltype=news.NewsContentUrl&wbnewsid=25901&wbtreeid=14811",
+      "jobIds": [
+        "NA038"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html;charset=UTF-8",
+      "textHash": "65dde92d47c25fefb6317c37a2da933291a42dc72b229fdb3d69195f0da6e26e",
+      "previousTextHash": "65dde92d47c25fefb6317c37a2da933291a42dc72b229fdb3d69195f0da6e26e",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 3016,
+        "characters": 3016
+      },
+      "error": null,
+      "elapsedMs": 3053,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "[rejected-url]",
+      "finalUrl": "[rejected-url]",
+      "jobIds": [
+        "J106"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": null,
+      "reachable": false,
+      "bodyFetched": false,
+      "contentType": "",
+      "textHash": null,
+      "previousTextHash": null,
+      "contentChanged": false,
+      "diff": {
+        "kind": "fetch_failed",
+        "previousCharacters": null,
+        "characters": null
+      },
+      "error": "ValueError",
+      "elapsedMs": null,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "[rejected-url]",
+      "finalUrl": "[rejected-url]",
+      "jobIds": [
+        "J107"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": null,
+      "reachable": false,
+      "bodyFetched": false,
+      "contentType": "",
+      "textHash": null,
+      "previousTextHash": null,
+      "contentChanged": false,
+      "diff": {
+        "kind": "fetch_failed",
+        "previousCharacters": null,
+        "characters": null
+      },
+      "error": "ValueError",
+      "elapsedMs": null,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "[rejected-url]",
+      "finalUrl": "[rejected-url]",
+      "jobIds": [
+        "J049"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": null,
+      "reachable": false,
+      "bodyFetched": false,
+      "contentType": "",
+      "textHash": null,
+      "previousTextHash": null,
+      "contentChanged": false,
+      "diff": {
+        "kind": "fetch_failed",
+        "previousCharacters": null,
+        "characters": null
+      },
+      "error": "ValueError",
+      "elapsedMs": null,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://career.hebut.edu.cn/correcruit/content/id/79911.html",
+      "finalUrl": "https://career.hebut.edu.cn/rump_frontend/access_forbidden/",
+      "jobIds": [
+        "J101"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 403,
+      "reachable": true,
+      "bodyFetched": false,
+      "contentType": "text/html; charset=UTF-8",
+      "textHash": "2abb2269ed5db4a24ba96c42fb3a3edee09e6081089f6db9bcb01a3d15cbc3b2",
+      "previousTextHash": "2abb2269ed5db4a24ba96c42fb3a3edee09e6081089f6db9bcb01a3d15cbc3b2",
+      "contentChanged": false,
+      "diff": {
+        "kind": "fetch_failed",
+        "previousCharacters": 1681,
+        "characters": null
+      },
+      "error": "http_status",
+      "elapsedMs": 1687,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": [
+        {
+          "url": "https://career.hebut.edu.cn/correcruit/content/id/79911.html",
+          "httpStatus": 302,
+          "location": "https://career.hebut.edu.cn/rump_frontend/access_forbidden/"
+        }
+      ]
+    },
+    {
+      "url": "https://career.hebut.edu.cn/home/correcruit/content/id/82056.html",
+      "finalUrl": "https://career.hebut.edu.cn/rump_frontend/access_forbidden/",
+      "jobIds": [
+        "NI103"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 403,
+      "reachable": true,
+      "bodyFetched": false,
+      "contentType": "text/html; charset=UTF-8",
+      "textHash": "a1b5814a7f4c7c30962e16dfce8b113bfa8a112f1f73caeadd5fcdc26cfc55eb",
+      "previousTextHash": "a1b5814a7f4c7c30962e16dfce8b113bfa8a112f1f73caeadd5fcdc26cfc55eb",
+      "contentChanged": false,
+      "diff": {
+        "kind": "fetch_failed",
+        "previousCharacters": 3936,
+        "characters": null
+      },
+      "error": "http_status",
+      "elapsedMs": 2124,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": [
+        {
+          "url": "https://career.hebut.edu.cn/home/correcruit/content/id/82056.html",
+          "httpStatus": 302,
+          "location": "https://career.hebut.edu.cn/rump_frontend/access_forbidden/"
+        }
+      ]
+    },
+    {
+      "url": "https://career.hebut.edu.cn/recruitment/content/type/2/id/5149.html",
+      "finalUrl": "https://career.hebut.edu.cn/rump_frontend/access_forbidden/",
+      "jobIds": [
+        "J084"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 403,
+      "reachable": true,
+      "bodyFetched": false,
+      "contentType": "text/html; charset=UTF-8",
+      "textHash": "0f9ad304175e580f77599c6756112a886eed5460d0f3773acb96b7c6f5580192",
+      "previousTextHash": "0f9ad304175e580f77599c6756112a886eed5460d0f3773acb96b7c6f5580192",
+      "contentChanged": false,
+      "diff": {
+        "kind": "fetch_failed",
+        "previousCharacters": 2929,
+        "characters": null
+      },
+      "error": "http_status",
+      "elapsedMs": 1727,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": [
+        {
+          "url": "https://career.hebut.edu.cn/recruitment/content/type/2/id/5149.html",
+          "httpStatus": 302,
+          "location": "https://career.hebut.edu.cn/rump_frontend/access_forbidden/"
+        }
+      ]
+    },
+    {
+      "url": "https://postd.sjtu.edu.cn/info/1086/7235.htm",
+      "finalUrl": "https://postd.sjtu.edu.cn/info/1086/7235.htm",
+      "jobIds": [
+        "AUTO-6eb3a10bba10ec63"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html",
+      "textHash": "2acf392f5b1410aeb885f1bf2708fc3491067c48eb909a79cd09d3511e24ece4",
+      "previousTextHash": "d638108cb7461dbd974683408b969cb0ba76a223089b95f90a1f0f53c1e08d7b",
+      "contentChanged": true,
+      "diff": {
+        "kind": "changed",
+        "previousCharacters": 1492,
+        "characters": 1484
+      },
+      "error": null,
+      "elapsedMs": 2444,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://rczp.nju.edu.cn//glgwjqt/20261201/i433144.html",
+      "finalUrl": "https://rczp.nju.edu.cn//glgwjqt/20261201/i433144.html",
+      "jobIds": [
+        "AUTO-9811ab9a7ae91ba0"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html; charset=utf-8",
+      "textHash": "667f3e214b98f8df5e7776c7705bcffe7a50fbb40b93a17a9ebda329f3b3ab84",
+      "previousTextHash": "667f3e214b98f8df5e7776c7705bcffe7a50fbb40b93a17a9ebda329f3b3ab84",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 995,
+        "characters": 995
+      },
+      "error": null,
+      "elapsedMs": 2319,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://rczp.nju.edu.cn//yjxlhbsh/trxl/bshgwlb/20261130/i432939.html",
+      "finalUrl": "https://rczp.nju.edu.cn/",
+      "jobIds": [
+        "AUTO-40dadbd43ee5349d"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html; charset=utf-8",
+      "textHash": "aea014368cb6667ce2d647bfd232e9f5482423c66ebb673bfe3a6db1e47abab2",
+      "previousTextHash": "04fccee097e8c52e6062a4ad61fa5e0c01d4d7404289140afea98f10ea629a3b",
+      "contentChanged": true,
+      "diff": {
+        "kind": "changed",
+        "previousCharacters": 638,
+        "characters": 1310
+      },
+      "error": null,
+      "elapsedMs": 3277,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": [
+        {
+          "url": "https://rczp.nju.edu.cn//yjxlhbsh/trxl/bshgwlb/20261130/i432939.html",
+          "httpStatus": 302,
+          "location": "http://rczp.nju.edu.cn/"
+        },
+        {
+          "url": "http://rczp.nju.edu.cn/",
+          "httpStatus": 302,
+          "location": "https://rczp.nju.edu.cn/"
+        }
+      ]
+    },
+    {
+      "url": "https://www.slrsks.cn/slgg/MzdbSRSSMG",
+      "finalUrl": "https://www.slrsks.cn/slgg/MzdbSRSSMG",
+      "jobIds": [
+        "AUTO-83e4505824adde7a"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html; charset=utf-8",
+      "textHash": "786a31aca49abc329dec3509d18d3692ae4e99492de547c7eb3e9e0df1b6f82c",
+      "previousTextHash": "786a31aca49abc329dec3509d18d3692ae4e99492de547c7eb3e9e0df1b6f82c",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 4798,
+        "characters": 4798
+      },
+      "error": null,
+      "elapsedMs": 2695,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://www.slrsks.cn/slgg/RlzUcjOF1",
+      "finalUrl": "https://www.slrsks.cn/slgg/RlzUcjOF1",
+      "jobIds": [
+        "AUTO-fcc128ef8baa8f91"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html; charset=utf-8",
+      "textHash": "035fb65308ff00b5eb04c02d7ff2972d4ff12f2643dce7fb98fa29d36a9e256f",
+      "previousTextHash": "035fb65308ff00b5eb04c02d7ff2972d4ff12f2643dce7fb98fa29d36a9e256f",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 3514,
+        "characters": 3514
+      },
+      "error": null,
+      "elapsedMs": 2893,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://www.slrsks.cn/slgg/S00GMvOp4",
+      "finalUrl": "https://www.slrsks.cn/slgg/S00GMvOp4",
+      "jobIds": [
+        "AUTO-0812984ee142b562"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html; charset=utf-8",
+      "textHash": "e758afd4b34042ea3a1b0913da7d821a24a91703e488b1125c42c8770b10886c",
+      "previousTextHash": "e758afd4b34042ea3a1b0913da7d821a24a91703e488b1125c42c8770b10886c",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 5126,
+        "characters": 5126
+      },
+      "error": null,
+      "elapsedMs": 2927,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://www.slrsks.cn/slgg/ahCSoqmna",
+      "finalUrl": "https://www.slrsks.cn/slgg/ahCSoqmna",
+      "jobIds": [
+        "AUTO-a584e1ee7a24a41b"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html; charset=utf-8",
+      "textHash": "2b61c35ea3762ee4a7a9545ab1eb6b74b2d2c0f03fb67de15c005f63c10563f3",
+      "previousTextHash": "2b61c35ea3762ee4a7a9545ab1eb6b74b2d2c0f03fb67de15c005f63c10563f3",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 3716,
+        "characters": 3716
+      },
+      "error": null,
+      "elapsedMs": 2369,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://www.slrsks.cn/slgg/jFAG6mJk5",
+      "finalUrl": "https://www.slrsks.cn/slgg/jFAG6mJk5",
+      "jobIds": [
+        "AUTO-c6e6ecefb545651e"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html; charset=utf-8",
+      "textHash": "23e85dc8844611c629267afe25d0b11e65340907b7e4e5893528269601d15a96",
+      "previousTextHash": "23e85dc8844611c629267afe25d0b11e65340907b7e4e5893528269601d15a96",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 5988,
+        "characters": 5988
+      },
+      "error": null,
+      "elapsedMs": 2252,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://www.slrsks.cn/slgg/tWm6WCvUp",
+      "finalUrl": "https://www.slrsks.cn/slgg/tWm6WCvUp",
+      "jobIds": [
+        "AUTO-1907aa7e8554403a"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html; charset=utf-8",
+      "textHash": "97997606bf0e01148231aa25a33198d2f700aaab3ce2787acac0650520753d13",
+      "previousTextHash": "97997606bf0e01148231aa25a33198d2f700aaab3ce2787acac0650520753d13",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 3894,
+        "characters": 3894
+      },
+      "error": null,
+      "elapsedMs": 2115,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://www.slrsks.cn/slgg/wDqu404y9o",
+      "finalUrl": "https://www.slrsks.cn/slgg/wDqu404y9o",
+      "jobIds": [
+        "AUTO-d387f23f290668f8"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html; charset=utf-8",
+      "textHash": "3e8325a543b878cd70c441ee2f34f7e7bfd6318a14584d0a793aa76f1fc169a4",
+      "previousTextHash": "3e8325a543b878cd70c441ee2f34f7e7bfd6318a14584d0a793aa76f1fc169a4",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 6124,
+        "characters": 6124
+      },
+      "error": null,
+      "elapsedMs": 2362,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://career.nankai.edu.cn/correcruit/content/id/116718.html",
+      "finalUrl": "https://career.nankai.edu.cn/correcruit/content/id/116718.html",
+      "jobIds": [
+        "J105"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html; charset=utf-8",
+      "textHash": "469af866846978a12c9578e9c48602531048537d5d0ffd2ce9c569e4be63ef13",
+      "previousTextHash": "f65da7713737d249dd9bb0288e04d12b3abe9bb61479c7fbdeb87c3caa4f0f6f",
+      "contentChanged": true,
+      "diff": {
+        "kind": "changed",
+        "previousCharacters": 4457,
+        "characters": 4457
+      },
+      "error": null,
+      "elapsedMs": 1991,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://career.nankai.edu.cn/correcruit/content/id/117558.html",
+      "finalUrl": "https://career.nankai.edu.cn/correcruit/content/id/117558.html",
+      "jobIds": [
+        "J098"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": null,
+      "reachable": false,
+      "bodyFetched": false,
+      "contentType": "",
+      "textHash": "8b000ae04d29328f2330ee3ed897dbeb4a30d1e6601280f86766b4ff8a03f696",
+      "previousTextHash": "8b000ae04d29328f2330ee3ed897dbeb4a30d1e6601280f86766b4ff8a03f696",
+      "contentChanged": false,
+      "diff": {
+        "kind": "fetch_failed",
+        "previousCharacters": 3255,
+        "characters": null
+      },
+      "error": "TimeoutError",
+      "elapsedMs": 15019,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://career.nankai.edu.cn/correcruit/content/id/117622.html",
+      "finalUrl": "https://career.nankai.edu.cn/correcruit/content/id/117622.html",
+      "jobIds": [
+        "J100"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 404,
+      "reachable": true,
+      "bodyFetched": false,
+      "contentType": "text/html",
+      "textHash": null,
+      "previousTextHash": null,
+      "contentChanged": false,
+      "diff": {
+        "kind": "fetch_failed",
+        "previousCharacters": null,
+        "characters": null
+      },
+      "error": "http_status",
+      "elapsedMs": 1158,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://cctegjob.iguopin.com/campus",
+      "finalUrl": "https://cctegjob.iguopin.com/campus",
+      "jobIds": [
+        "J096"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html",
+      "textHash": "5edd1234fab1a2a94506ff74a5b7e4920fb215d906773d5c06c4142a7a0ed066",
+      "previousTextHash": "5edd1234fab1a2a94506ff74a5b7e4920fb215d906773d5c06c4142a7a0ed066",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 4,
+        "characters": 4
+      },
+      "error": null,
+      "elapsedMs": 1175,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://cfmoto.zhiye.com/",
+      "finalUrl": "https://cfmoto.zhiye.com/",
+      "jobIds": [
+        "J102"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html; charset=utf-8",
+      "textHash": "ae4a5f28f55fb3ef65c52e95406346fa18b12d0a74e00d114e6078fb0dfe6513",
+      "previousTextHash": "ae4a5f28f55fb3ef65c52e95406346fa18b12d0a74e00d114e6078fb0dfe6513",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 6,
+        "characters": 6
+      },
+      "error": null,
+      "elapsedMs": 1477,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://civil.sysu.edu.cn/teacher/511",
+      "finalUrl": "https://civil.sysu.edu.cn/teacher/511",
+      "jobIds": [
+        "NA005"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html",
+      "textHash": "95246c7414f6ac428b1d26e74adf3caf9279342539ae778a128213c1c562cf81",
+      "previousTextHash": "101b795e6b6c925b86f0fe903d84e0ae0f8970d90747dd579abaac30ceebd6cd",
+      "contentChanged": true,
+      "diff": {
+        "kind": "changed",
+        "previousCharacters": 23398,
+        "characters": 23432
+      },
+      "error": null,
+      "elapsedMs": 2691,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://cj.zjsru.edu.cn/",
+      "finalUrl": "https://cj.zjsru.edu.cn/",
+      "jobIds": [
+        "J065"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html",
+      "textHash": "3c03bb581ea7bd7763b91fffd4720f018f2e659ce6da2644f7ee680ad780da99",
+      "previousTextHash": "77f1a557ddf8ba946f3ab67339c6077cc7f239df270be9f6b2b4c3400b5531aa",
+      "contentChanged": true,
+      "diff": {
+        "kind": "changed",
+        "previousCharacters": 2779,
+        "characters": 2765
+      },
+      "error": null,
+      "elapsedMs": 4558,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://cms.cugb.edu.cn/rscnew/c/2026-03-26/846356.shtml",
+      "finalUrl": "https://cms.cugb.edu.cn/rscnew/c/2026-03-26/846356.shtml",
+      "jobIds": [
+        "NA020"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html",
+      "textHash": "ef20bb18b94a8bcb4034d7f77620d0576e785ef2b3294ab6a7c71f36fd7c14d0",
+      "previousTextHash": "ef20bb18b94a8bcb4034d7f77620d0576e785ef2b3294ab6a7c71f36fd7c14d0",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 1546,
+        "characters": 1546
+      },
+      "error": null,
+      "elapsedMs": 1934,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://cms.cugb.edu.cn/rscnew/c/2026-09-04/856399.shtml",
+      "finalUrl": "https://cms.cugb.edu.cn/rscnew/c/2026-09-04/856399.shtml",
+      "jobIds": [
+        "NA020"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html",
+      "textHash": "ffbfbcbd2fabd9b1d6d9719a343bb7b4d1fd0713ef831f8424cd561aa24ee656",
+      "previousTextHash": "ffbfbcbd2fabd9b1d6d9719a343bb7b4d1fd0713ef831f8424cd561aa24ee656",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 1562,
+        "characters": 1562
+      },
+      "error": null,
+      "elapsedMs": 951,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://cnnc.zhiye.com/xiaoyuan2025?c=&k=&p=3-1%2C1%5E9",
+      "finalUrl": "https://cnnc.zhiye.com/xiaoyuan2025?c=&k=&p=3-1%2C1%5E9",
+      "jobIds": [
+        "J059"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html; charset=utf-8",
+      "textHash": "67d193338d407ea50b2fe3f89b62ea5699bb6e28097132da8ffd4e7bc5182643",
+      "previousTextHash": "67d193338d407ea50b2fe3f89b62ea5699bb6e28097132da8ffd4e7bc5182643",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 9,
+        "characters": 9
+      },
+      "error": null,
+      "elapsedMs": 1969,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://cnnc.zhiye.com/zwlb/?PageIndex=1&class=2&p=3%5E-1%2C1%5E681",
+      "finalUrl": "https://cnnc.zhiye.com/zwlb/?PageIndex=1&class=2&p=3%5E-1%2C1%5E681",
+      "jobIds": [
+        "J059"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html; charset=utf-8",
+      "textHash": "67d193338d407ea50b2fe3f89b62ea5699bb6e28097132da8ffd4e7bc5182643",
+      "previousTextHash": "67d193338d407ea50b2fe3f89b62ea5699bb6e28097132da8ffd4e7bc5182643",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 9,
+        "characters": 9
+      },
+      "error": null,
+      "elapsedMs": 1979,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://dhxy.aust.edu.cn/info/1358/9130.htm",
+      "finalUrl": "https://dhxy.aust.edu.cn/info/1358/9130.htm",
+      "jobIds": [
+        "NA041"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html",
+      "textHash": "96cb4cae3fac95b871513ffed2bf8c69ef0bd7d1c4a3c6d6f0a9dcaaad33e386",
+      "previousTextHash": "96cb4cae3fac95b871513ffed2bf8c69ef0bd7d1c4a3c6d6f0a9dcaaad33e386",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 2178,
+        "characters": 2178
+      },
+      "error": null,
+      "elapsedMs": 1575,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://dzj.hubei.gov.cn/qd/xwzx/tzgg/202411/t20241127_5429230.shtml",
+      "finalUrl": "https://dzj.hubei.gov.cn/qd/xwzx/tzgg/202411/t20241127_5429230.shtml",
+      "jobIds": [
+        "NR604"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html",
+      "textHash": "094ce7620c0f704efbe22f7380d62b73814d2833b9eb353132883292962f00f9",
+      "previousTextHash": "2fe5a8f055a7b45c683e43d3cc7a06fb7ec6dc127b29cd4eec66f3af31bddab4",
+      "contentChanged": true,
+      "diff": {
+        "kind": "changed",
+        "previousCharacters": 1777,
+        "characters": 1776
+      },
+      "error": null,
+      "elapsedMs": 1422,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://es.nju.edu.cn/9e/3c/c65402a826940/pagem9.htm",
+      "finalUrl": "https://es.nju.edu.cn/9e/3c/c65402a826940/pagem9.htm",
+      "jobIds": [
+        "NA057"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html",
+      "textHash": "ae11adfb6253d484c338a56288e881cde715cd2a3acecf5f58be60f210a807fe",
+      "previousTextHash": "ae11adfb6253d484c338a56288e881cde715cd2a3acecf5f58be60f210a807fe",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 1808,
+        "characters": 1808
+      },
+      "error": null,
+      "elapsedMs": 1788,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://es.nju.edu.cn/de/d9/c22835a843481/pagem.htm",
+      "finalUrl": "https://es.nju.edu.cn/de/d9/c22835a843481/pagem.htm",
+      "jobIds": [
+        "NA006"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html",
+      "textHash": "eb301f5865c82ebb67d32fc8cd691f4d2081871c3841f7b7b94c054c6be80a4b",
+      "previousTextHash": "eb301f5865c82ebb67d32fc8cd691f4d2081871c3841f7b7b94c054c6be80a4b",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 1720,
+        "characters": 1720
+      },
+      "error": null,
+      "elapsedMs": 1827,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://feid.cumtb.edu.cn/info/1053/1959.htm",
+      "finalUrl": "https://feid.cumtb.edu.cn/info/1053/1959.htm",
+      "jobIds": [
+        "NA055"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 404,
+      "reachable": true,
+      "bodyFetched": false,
+      "contentType": "text/html",
+      "textHash": null,
+      "previousTextHash": null,
+      "contentChanged": false,
+      "diff": {
+        "kind": "fetch_failed",
+        "previousCharacters": null,
+        "characters": null
+      },
+      "error": "http_status",
+      "elapsedMs": 1393,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://gcjsxy.swu.edu.cn/system/_content/download.jsp?owner=1914454771&urltype=news.DownloadAttachUrl&wbfileid=7C09A65E5C86AE85D5B304C921DE0ACF",
+      "finalUrl": "https://gcjsxy.swu.edu.cn/system/_content/download.jsp?owner=1914454771&urltype=news.DownloadAttachUrl&wbfileid=7C09A65E5C86AE85D5B304C921DE0ACF",
+      "jobIds": [
+        "NA071"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html;charset=UTF-8",
+      "textHash": "b6e006dd45ea7eb317ff98ff3ccdeb5dae716b075e4ffa6c23d3bdfa0ffba07d",
+      "previousTextHash": "b6e006dd45ea7eb317ff98ff3ccdeb5dae716b075e4ffa6c23d3bdfa0ffba07d",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 15,
+        "characters": 15
+      },
+      "error": null,
+      "elapsedMs": 1817,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://gcjsxy.swu.edu.cn/system/_content/download.jsp?owner=1914454771&urltype=news.DownloadAttachUrl&wbfileid=8C2E936FF4C4638B1E377CE10406CF36",
+      "finalUrl": "https://gcjsxy.swu.edu.cn/system/_content/download.jsp?owner=1914454771&urltype=news.DownloadAttachUrl&wbfileid=8C2E936FF4C4638B1E377CE10406CF36",
+      "jobIds": [
+        "NA071"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html;charset=UTF-8",
+      "textHash": "b6e006dd45ea7eb317ff98ff3ccdeb5dae716b075e4ffa6c23d3bdfa0ffba07d",
+      "previousTextHash": "b6e006dd45ea7eb317ff98ff3ccdeb5dae716b075e4ffa6c23d3bdfa0ffba07d",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 15,
+        "characters": 15
+      },
+      "error": null,
+      "elapsedMs": 1834,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://gwy.zjks.gov.cn/",
+      "finalUrl": "https://gwy.zjks.gov.cn/",
+      "jobIds": [
+        "NR627"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": null,
+      "reachable": false,
+      "bodyFetched": false,
+      "contentType": "",
+      "textHash": null,
+      "previousTextHash": null,
+      "contentChanged": false,
+      "diff": {
+        "kind": "fetch_failed",
+        "previousCharacters": null,
+        "characters": null
+      },
+      "error": "SSLCertVerificationError",
+      "elapsedMs": 870,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://hdec.zhiye.com/campus/jobs?2=id21label",
+      "finalUrl": "https://hdec.zhiye.com/campus/jobs?2=id21label",
+      "jobIds": [
+        "NI112"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html; charset=utf-8",
+      "textHash": "4cce81ea695ffdc78b2314feed4f75b42bdbf55374aff4199174da031f55514e",
+      "previousTextHash": "4cce81ea695ffdc78b2314feed4f75b42bdbf55374aff4199174da031f55514e",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 21,
+        "characters": 21
+      },
+      "error": null,
+      "elapsedMs": 1496,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://hr.600496.com/index.php/home/campus/index.html?type_id=2",
+      "finalUrl": "https://hr.600496.com/index.php/home/campus/index.html?type_id=2",
+      "jobIds": [
+        "J095"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": null,
+      "reachable": false,
+      "bodyFetched": false,
+      "contentType": "",
+      "textHash": "0e5ad0518812f03cb95c87866a6977f42237e84e1503e7eae92fb984c2f673b9",
+      "previousTextHash": "0e5ad0518812f03cb95c87866a6977f42237e84e1503e7eae92fb984c2f673b9",
+      "contentChanged": false,
+      "diff": {
+        "kind": "fetch_failed",
+        "previousCharacters": 1385,
+        "characters": null
+      },
+      "error": "SSLCertVerificationError",
+      "elapsedMs": 782,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://hr.cdut.edu.cn/",
+      "finalUrl": "https://hr.cdut.edu.cn/",
+      "jobIds": [
+        "NA023"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 412,
+      "reachable": true,
+      "bodyFetched": false,
+      "contentType": "text/html; charset=utf-8",
+      "textHash": null,
+      "previousTextHash": null,
+      "contentChanged": false,
+      "diff": {
+        "kind": "fetch_failed",
+        "previousCharacters": null,
+        "characters": null
+      },
+      "error": "http_status",
+      "elapsedMs": 2012,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://hr.cscec.com/api/short_url?id=8a5nq",
+      "finalUrl": "https://recruit.cscec.com/recruit",
+      "jobIds": [
+        "J084"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html; charset=utf-8",
+      "textHash": "0bc61ce3e8f58c5efdcccd575ace0945d0522b81ebd0a1db1aca67b426faa3f2",
+      "previousTextHash": "0bc61ce3e8f58c5efdcccd575ace0945d0522b81ebd0a1db1aca67b426faa3f2",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 8,
+        "characters": 8
+      },
+      "error": null,
+      "elapsedMs": 2984,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": [
+        {
+          "url": "https://hr.cscec.com/api/short_url?id=8a5nq",
+          "httpStatus": 302,
+          "location": "https://recruit.cscec.com/recruit"
+        }
+      ]
+    },
+    {
+      "url": "https://hr.cumt.edu.cn/info/1060/4593.htm",
+      "finalUrl": "https://hr.cumt.edu.cn/info/1060/4593.htm",
+      "jobIds": [
+        "AUTO-79de5af252ffb220"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html",
+      "textHash": "40952c071a79232b73f4a63581a183304b8796e8fb209493f23914bbfc5a3cf2",
+      "previousTextHash": "40952c071a79232b73f4a63581a183304b8796e8fb209493f23914bbfc5a3cf2",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 1808,
+        "characters": 1808
+      },
+      "error": null,
+      "elapsedMs": 1511,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://hr.nju.edu.cn/a2/b4/c6655a434868/page.htm",
+      "finalUrl": "https://hr.nju.edu.cn/a2/b4/c6655a434868/page.htm",
+      "jobIds": [
+        "NA006"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html",
+      "textHash": "fa5d79f96a9dca088c403d782a51627e1a9ee95e1224d53e972efedfa376afb1",
+      "previousTextHash": "fa5d79f96a9dca088c403d782a51627e1a9ee95e1224d53e972efedfa376afb1",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 599,
+        "characters": 599
+      },
+      "error": null,
+      "elapsedMs": 1443,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://hzau.91wllm.cn/campus/view/id/1000953",
+      "finalUrl": "https://www.91wllm.cn/user/student?fu=hzau.91wllm.cn&code=eQkGVsAw28L0oPcffgGhTsbf6TTZw8Y0f1PYtgFO44E",
+      "jobIds": [
+        "NI007"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html; charset=UTF-8",
+      "textHash": "f88c75ab4c3ccb2f10b4406b7463e60d723aa29b05d3701305f330cf8319fa2f",
+      "previousTextHash": "a81437c1ff654617bb711f5e2611f40db3c6c2f6cd2c92aef651312b92565dff",
+      "contentChanged": true,
+      "diff": {
+        "kind": "changed",
+        "previousCharacters": 554,
+        "characters": 23516
+      },
+      "error": null,
+      "elapsedMs": 5430,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": [
+        {
+          "url": "https://hzau.91wllm.cn/campus/view/id/1000953",
+          "httpStatus": 302,
+          "location": "https://hzau.91wllm.cn/user/login?referer=/campus/view/id/1000953"
+        },
+        {
+          "url": "https://hzau.91wllm.cn/user/login?referer=/campus/view/id/1000953",
+          "httpStatus": 302,
+          "location": "https://www.91wllm.cn/user/student?fu=hzau.91wllm.cn&code=eQkGVsAw28L0oPcffgGhTsbf6TTZw8Y0f1PYtgFO44E"
+        }
+      ]
+    },
+    {
+      "url": "https://ideal.51job.com/xbyzp/campus.html",
+      "finalUrl": "https://ideal.51job.com/xbyzp/campus.html",
+      "jobIds": [
+        "NI116",
+        "NI117"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html",
+      "textHash": "12180f2c84e11bc88b50ad20ddfa5b32abe08ce305a448dd62205c6b5c29da3f",
+      "previousTextHash": "12180f2c84e11bc88b50ad20ddfa5b32abe08ce305a448dd62205c6b5c29da3f",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 148,
+        "characters": 148
+      },
+      "error": null,
+      "elapsedMs": 1700,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://jdjyw.jlu.edu.cn/portal/recruit/details?id=f2356568a9e2492fbbbb65700272e3ca",
+      "finalUrl": "https://jdjyw.jlu.edu.cn/portal/recruit/details?id=f2356568a9e2492fbbbb65700272e3ca",
+      "jobIds": [
+        "J103"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html;charset=UTF-8",
+      "textHash": "bdaa5810ea6167bf3b704f93443cc080bdfcab798f9b3667c2140f9b8bdfce51",
+      "previousTextHash": "bdaa5810ea6167bf3b704f93443cc080bdfcab798f9b3667c2140f9b8bdfce51",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 1718,
+        "characters": 1718
+      },
+      "error": null,
+      "elapsedMs": 1631,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://job.hust.edu.cn/extxjh/871759131324927.do",
+      "finalUrl": "https://job.hust.edu.cn/extxjh/871759131324927.do",
+      "jobIds": [
+        "J029"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html;charset=UTF-8",
+      "textHash": "84f04281eff6881eeb626ffe4a98df13dd059cc1d9db2f4f088827c3623362dd",
+      "previousTextHash": "84f04281eff6881eeb626ffe4a98df13dd059cc1d9db2f4f088827c3623362dd",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 2952,
+        "characters": 2952
+      },
+      "error": null,
+      "elapsedMs": 1509,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://job.hust.edu.cn/zpinfo1/2411999.htm",
+      "finalUrl": "https://job.hust.edu.cn/zpinfo1/2411999.htm",
+      "jobIds": [
+        "J100"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html;charset=UTF-8",
+      "textHash": "6ba4525aef710668fcf414c8ce0d94986bf87f21ee0a55edfb84cfd5cefe5006",
+      "previousTextHash": "6ba4525aef710668fcf414c8ce0d94986bf87f21ee0a55edfb84cfd5cefe5006",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 3440,
+        "characters": 3440
+      },
+      "error": null,
+      "elapsedMs": 1537,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://job.hust.edu.cn/zpinfo1/2413593.htm",
+      "finalUrl": "https://job.hust.edu.cn/zpinfo1/2413593.htm",
+      "jobIds": [
+        "J104"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html;charset=UTF-8",
+      "textHash": "95f0b72c681ae8edcfc1f22ed6df152d2bc7bccda4c1ad915edde9c761b43709",
+      "previousTextHash": "95f0b72c681ae8edcfc1f22ed6df152d2bc7bccda4c1ad915edde9c761b43709",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 1731,
+        "characters": 1731
+      },
+      "error": null,
+      "elapsedMs": 1234,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://job.hust.edu.cn/zpinfo1/2431405.htm",
+      "finalUrl": "https://job.hust.edu.cn/zpinfo1/2431405.htm",
+      "jobIds": [
+        "J086"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html;charset=UTF-8",
+      "textHash": "ea0479d28f317555ba476651b1c5cbc22804b3f445b99b21cb70d695db5fd5cb",
+      "previousTextHash": "ea0479d28f317555ba476651b1c5cbc22804b3f445b99b21cb70d695db5fd5cb",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 4338,
+        "characters": 4338
+      },
+      "error": null,
+      "elapsedMs": 1501,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://job.hust.edu.cn/zpinfo1/2433650.htm",
+      "finalUrl": "https://job.hust.edu.cn/zpinfo1/2433650.htm",
+      "jobIds": [
+        "J114"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html;charset=UTF-8",
+      "textHash": "8280dfc975a9b1ca23e9f72526c533dbf9ce38754c7081aa2dbbcb7937c22154",
+      "previousTextHash": "8280dfc975a9b1ca23e9f72526c533dbf9ce38754c7081aa2dbbcb7937c22154",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 2440,
+        "characters": 2440
+      },
+      "error": null,
+      "elapsedMs": 2347,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://job.tju.edu.cn/recruitment/content/type/2/id/6172.html",
+      "finalUrl": "https://job.tju.edu.cn/recruitment/content/type/2/id/6172.html",
+      "jobIds": [
+        "NI116",
+        "NI117"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html; charset=utf-8",
+      "textHash": "5e6f685a8ec019f06f9c1c7cd2c6e2f0b82171569afb35f9926d643a91c0581b",
+      "previousTextHash": "d762d127f754a9dc12bd261f7e0fd0ef50b462c653538f9a996432b6fbed5432",
+      "contentChanged": true,
+      "diff": {
+        "kind": "changed",
+        "previousCharacters": 3278,
+        "characters": 3316
+      },
+      "error": null,
+      "elapsedMs": 1733,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://job.tju.edu.cn/recruitment/content/type/2/id/6287.html",
+      "finalUrl": "https://job.tju.edu.cn/recruitment/content/type/2/id/6287.html",
+      "jobIds": [
+        "NI029"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html; charset=utf-8",
+      "textHash": "81726f7dd6944cf2ed320242476b74c648a84d7ff993ca747696a084306855f4",
+      "previousTextHash": "1b9b17ca6e55dbda91fb3849d0f3f64b09f0f1c85fab085fa9963cf22d3ae3bd",
+      "contentChanged": true,
+      "diff": {
+        "kind": "changed",
+        "previousCharacters": 2331,
+        "characters": 2369
+      },
+      "error": null,
+      "elapsedMs": 1784,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://job.tju.edu.cn/recruitment/content/type/2/id/6491.html",
+      "finalUrl": "https://job.tju.edu.cn/recruitment/content/type/2/id/6491.html",
+      "jobIds": [
+        "J100"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 404,
+      "reachable": true,
+      "bodyFetched": false,
+      "contentType": "text/html; charset=UTF-8",
+      "textHash": null,
+      "previousTextHash": null,
+      "contentChanged": false,
+      "diff": {
+        "kind": "fetch_failed",
+        "previousCharacters": null,
+        "characters": null
+      },
+      "error": "http_status",
+      "elapsedMs": 1509,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://job.ucas.ac.cn/frontpage/ucas/html/newsDetail.html?id=396236a9030b49cfa31502c8d377b7fb",
+      "finalUrl": "https://job.ucas.ac.cn/frontpage/ucas/html/newsDetail.html?id=396236a9030b49cfa31502c8d377b7fb",
+      "jobIds": [
+        "NR599"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html;charset=UTF-8",
+      "textHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "previousTextHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 0,
+        "characters": 0
+      },
+      "error": null,
+      "elapsedMs": 1346,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://job.wzu.edu.cn/campus/view/id/494916",
+      "finalUrl": "https://job.wzu.edu.cn/campus/view/id/494916",
+      "jobIds": [
+        "J102"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html;charset=utf-8",
+      "textHash": "9c1199228d32a453aa6c5fa2b613a0006c241b5348a5bfe0fd6872bced0cc7bb",
+      "previousTextHash": "4f1eb57f09fd9ef060aa9ab376a48331fa5773f0be0e1e3c664d07504fda994c",
+      "contentChanged": true,
+      "diff": {
+        "kind": "changed",
+        "previousCharacters": 726,
+        "characters": 7
+      },
+      "error": null,
+      "elapsedMs": 2788,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://job.xidian.edu.cn/attachment/xidian/ueditor/file/20261008/9370_02.%EF%BC%88%E5%8F%91%E5%B8%83%EF%BC%89%E9%BB%91%E9%BE%99%E6%B1%9F%E7%9C%812027%E5%B9%B4%E5%BA%A6%E5%AE%9A%E5%90%91%E6%8B%9B%E5%BD%95%E9%80%89%E8%B0%83%E7%94%9F%E5%B2%97%E4%BD%8D%E8%AE%A1%E5%88%92%E8%A1%A8%EF%BC%88%E7%9C%81%E7%9B%B4%EF%BC%89.xlsx",
+      "finalUrl": "https://job.xidian.edu.cn/attachment/xidian/ueditor/file/20261008/9370_02.%EF%BC%88%E5%8F%91%E5%B8%83%EF%BC%89%E9%BB%91%E9%BE%99%E6%B1%9F%E7%9C%812027%E5%B9%B4%E5%BA%A6%E5%AE%9A%E5%90%91%E6%8B%9B%E5%BD%95%E9%80%89%E8%B0%83%E7%94%9F%E5%B2%97%E4%BD%8D%E8%AE%A1%E5%88%92%E8%A1%A8%EF%BC%88%E7%9C%81%E7%9B%B4%EF%BC%89.xlsx",
+      "jobIds": [
+        "NR169",
+        "NR336",
+        "NR337",
+        "NR338",
+        "NR339",
+        "NR340",
+        "NR341",
+        "NR342",
+        "NR343",
+        "NR344",
+        "NR345",
+        "NR346"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": false,
+      "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "textHash": null,
+      "previousTextHash": null,
+      "contentChanged": false,
+      "diff": {
+        "kind": "fetch_failed",
+        "previousCharacters": null,
+        "characters": null
+      },
+      "error": "unsupported_content_type",
+      "elapsedMs": 1071,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://job.xidian.edu.cn/news/view/aid/338429/tag/tzgg",
+      "finalUrl": "https://job.xidian.edu.cn/news/view/aid/338429/tag/tzgg",
+      "jobIds": [
+        "NR169",
+        "NR170",
+        "NR171",
+        "NR172",
+        "NR173",
+        "NR174",
+        "NR175",
+        "NR176",
+        "NR177",
+        "NR178",
+        "NR179",
+        "NR180",
+        "NR181",
+        "NR182",
+        "NR183",
+        "NR184",
+        "NR185",
+        "NR186",
+        "NR187",
+        "NR188",
+        "NR189",
+        "NR190",
+        "NR191",
+        "NR192",
+        "NR193",
+        "NR194",
+        "NR195",
+        "NR196",
+        "NR197",
+        "NR198",
+        "NR199",
+        "NR200",
+        "NR201",
+        "NR202",
+        "NR203",
+        "NR204",
+        "NR205",
+        "NR206",
+        "NR207",
+        "NR208",
+        "NR209",
+        "NR210",
+        "NR211",
+        "NR212",
+        "NR213",
+        "NR214",
+        "NR215",
+        "NR216",
+        "NR217",
+        "NR218",
+        "NR219",
+        "NR220",
+        "NR221",
+        "NR222",
+        "NR223",
+        "NR224",
+        "NR225",
+        "NR226",
+        "NR227",
+        "NR228",
+        "NR229",
+        "NR230",
+        "NR231",
+        "NR232",
+        "NR233",
+        "NR234",
+        "NR235",
+        "NR236",
+        "NR237",
+        "NR238",
+        "NR239",
+        "NR240",
+        "NR241",
+        "NR242",
+        "NR243",
+        "NR244",
+        "NR245",
+        "NR246",
+        "NR247",
+        "NR248",
+        "NR249",
+        "NR250",
+        "NR251",
+        "NR252",
+        "NR253",
+        "NR254",
+        "NR255",
+        "NR256",
+        "NR257",
+        "NR258",
+        "NR259",
+        "NR260",
+        "NR261",
+        "NR262",
+        "NR263",
+        "NR264",
+        "NR265",
+        "NR266",
+        "NR267",
+        "NR268",
+        "NR269",
+        "NR270",
+        "NR271",
+        "NR272",
+        "NR273",
+        "NR274",
+        "NR275",
+        "NR276",
+        "NR277",
+        "NR278",
+        "NR279",
+        "NR280",
+        "NR281",
+        "NR282",
+        "NR283",
+        "NR284",
+        "NR285",
+        "NR286",
+        "NR287",
+        "NR288",
+        "NR289",
+        "NR290",
+        "NR291",
+        "NR292",
+        "NR293",
+        "NR294",
+        "NR295",
+        "NR296",
+        "NR297",
+        "NR298",
+        "NR299",
+        "NR300",
+        "NR301",
+        "NR302",
+        "NR303",
+        "NR304",
+        "NR305",
+        "NR306",
+        "NR307",
+        "NR308",
+        "NR309",
+        "NR310",
+        "NR311",
+        "NR312",
+        "NR313",
+        "NR314",
+        "NR315",
+        "NR316",
+        "NR317",
+        "NR318",
+        "NR319",
+        "NR320",
+        "NR321",
+        "NR322",
+        "NR323",
+        "NR324",
+        "NR325",
+        "NR326",
+        "NR327",
+        "NR328",
+        "NR329",
+        "NR330",
+        "NR331",
+        "NR332",
+        "NR333",
+        "NR334",
+        "NR335",
+        "NR336",
+        "NR337",
+        "NR338",
+        "NR339",
+        "NR340",
+        "NR341",
+        "NR342",
+        "NR343",
+        "NR344",
+        "NR345",
+        "NR346"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html;charset=utf-8",
+      "textHash": "cd38e3e8e0c9485c591acc4e8bfe1f97befe175bb0430dcf7f8d65dc875315b1",
+      "previousTextHash": "c99b781c299728a229fd2649badf9102b61236d950738363dba41efdace6df32",
+      "contentChanged": true,
+      "diff": {
+        "kind": "changed",
+        "previousCharacters": 378,
+        "characters": 378
+      },
+      "error": null,
+      "elapsedMs": 1737,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://job.zzu.edu.cn/teachin/view/id/191183",
+      "finalUrl": "https://job.zzu.edu.cn/teachin/view/id/191183",
+      "jobIds": [
+        "NI109"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": null,
+      "reachable": false,
+      "bodyFetched": false,
+      "contentType": "",
+      "textHash": "8ea2bc1d7aa02b4a8e49cc88975bee399a527ca86be02cd8cabb7f9806a79c12",
+      "previousTextHash": "8ea2bc1d7aa02b4a8e49cc88975bee399a527ca86be02cd8cabb7f9806a79c12",
+      "contentChanged": false,
+      "diff": {
+        "kind": "fetch_failed",
+        "previousCharacters": 1150,
+        "characters": null
+      },
+      "error": "TimeoutError",
+      "elapsedMs": 4001,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://jobs.tiangong.edu.cn/correcruit/content/id/55679.html",
+      "finalUrl": "https://jobs.tiangong.edu.cn/correcruit/content/id/55679.html",
+      "jobIds": [
+        "J113"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html; charset=utf-8",
+      "textHash": "5556704aecd4f827592ddba5e2c837178cf57822dbf75054d55cd7ca313cf1d6",
+      "previousTextHash": "5556704aecd4f827592ddba5e2c837178cf57822dbf75054d55cd7ca313cf1d6",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 2533,
+        "characters": 2533
+      },
+      "error": null,
+      "elapsedMs": 2828,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://jobs.tiangong.edu.cn/correcruit/content/id/56164.html",
+      "finalUrl": "https://jobs.tiangong.edu.cn/correcruit/content/id/56164.html",
+      "jobIds": [
+        "J109"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html; charset=utf-8",
+      "textHash": "361b55fa3f76b1f09f9cfdb607f2f4cce80b58c86c4290872e1fa3152d3bae9f",
+      "previousTextHash": "361b55fa3f76b1f09f9cfdb607f2f4cce80b58c86c4290872e1fa3152d3bae9f",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 2482,
+        "characters": 2482
+      },
+      "error": null,
+      "elapsedMs": 2808,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    },
+    {
+      "url": "https://jobs.tiangong.edu.cn/correcruit/content/id/56282.html",
+      "finalUrl": "https://jobs.tiangong.edu.cn/correcruit/content/id/56282.html",
+      "jobIds": [
+        "J116"
+      ],
+      "checkedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "reachable": true,
+      "bodyFetched": true,
+      "contentType": "text/html; charset=utf-8",
+      "textHash": "22aa9818bbd497722e004103b3676709f3cec96ea2f335a082ad7b63d28886a9",
+      "previousTextHash": "22aa9818bbd497722e004103b3676709f3cec96ea2f335a082ad7b63d28886a9",
+      "contentChanged": false,
+      "diff": {
+        "kind": "unchanged",
+        "previousCharacters": 1037,
+        "characters": 1037
+      },
+      "error": null,
+      "elapsedMs": 2493,
+      "scope": "fetch_and_normalized_text_hash_only",
+      "redirects": []
+    }
+  ],
+  "expiredJobIds": [
+    "AUTO-d2cea678e2ef946f",
+    "AUTO-cdaa52a716e2016c",
+    "AUTO-02a1563f9e85a199",
+    "AUTO-db2d991ed4314c6d"
+  ],
+  "newCandidateIds": [
+    "CLOUD-6f706ddf8e6d62f9",
+    "CLOUD-9aa19939cd3b70de",
+    "CLOUD-dd8af199daa1a836",
+    "CLOUD-95436f53fd8bfe00",
+    "CLOUD-61acaf3534bf6ca9",
+    "CLOUD-1bd0663d0db15060"
+  ],
+  "inputSha256": "59860716a1edca7bbff4e1ecf0dfd9e4e33a178322f63b514cb88b10838df245",
+  "attachments": [],
+  "archivedCandidateIds": [
+    "CLOUD-95436f53fd8bfe00",
+    "CLOUD-9aa19939cd3b70de"
+  ],
+  "detailAttempts": [
+    {
+      "url": "https://rczp.nju.edu.cn//glgwjqt/20261215/i433875.html",
+      "candidateId": "CLOUD-1bd0663d0db15060",
+      "attemptedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "success": true,
+      "textHash": "af78e6caa4921f05ce0a2909f18722c16a2e622daeb663d9ae6645de868ce2f3",
+      "jobId": "AUTO-1bd0663d0db15060"
+    },
+    {
+      "url": "https://rczp.nju.edu.cn//yjxlhbsh/trxl/bshgwlb/20261215/i433867.html",
+      "candidateId": "CLOUD-61acaf3534bf6ca9",
+      "attemptedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "success": true,
+      "textHash": "4ef635931f66443e5cafe47ac90b2a38c10f4101bc74c4c83a8f08b1a7ec643e",
+      "jobId": "AUTO-61acaf3534bf6ca9"
+    },
+    {
+      "url": "https://rczp.nju.edu.cn//yjxlhbsh/trxl/bshgwlb/20261215/i433868.html",
+      "candidateId": "CLOUD-95436f53fd8bfe00",
+      "attemptedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "success": false,
+      "error": "unrelated_body"
+    },
+    {
+      "url": "https://rczp.nju.edu.cn//yjxlhbsh/trxl/bshgwlb/20261215/i433891.html",
+      "candidateId": "CLOUD-dd8af199daa1a836",
+      "attemptedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "success": true,
+      "textHash": "ccae7040b4cb373ae22be9140c938ea1002582717cbd72487d68394a040ac374",
+      "jobId": "AUTO-dd8af199daa1a836"
+    },
+    {
+      "url": "https://rczp.nju.edu.cn//yjxlhbsh/trxl/bshgwlb/20261215/i433892.html",
+      "candidateId": "CLOUD-9aa19939cd3b70de",
+      "attemptedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "success": false,
+      "error": "unrelated_body"
+    },
+    {
+      "url": "https://rczp.nju.edu.cn//yjxlhbsh/trxl/trxlgwlb/20261214/i433824.html",
+      "candidateId": "CLOUD-6f706ddf8e6d62f9",
+      "attemptedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "success": true,
+      "textHash": "bb72350bf520d606f3812af9dffc363f5036cf86617a8510bc71a26b49e0fc74",
+      "jobId": "AUTO-6f706ddf8e6d62f9"
+    },
+    {
+      "url": "https://naoce.sjtu.edu.cn/bshou/15318.html",
+      "candidateId": "AUTO-25f7ee8e39d0be5a",
+      "attemptedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "success": true,
+      "textHash": "f080662f90245f16ae44452f00899bbca4f1ebba054a5bf794fbb68df151dad4",
+      "jobId": "AUTO-25f7ee8e39d0be5a"
+    },
+    {
+      "url": "https://naoce.sjtu.edu.cn/bshou/15710.html",
+      "candidateId": "AUTO-6e3728d9f195d1a9",
+      "attemptedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "success": true,
+      "textHash": "e9184c86d7e95a14cbe595ee9bdfe371346d98813a8fa2690f780a64329c4643",
+      "jobId": "AUTO-6e3728d9f195d1a9"
+    },
+    {
+      "url": "https://postd.sjtu.edu.cn/info/1086/7205.htm",
+      "candidateId": "AUTO-eabc7d5245f0f144",
+      "attemptedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "success": true,
+      "textHash": "09abb29a6e4f2a59e66f4f5f0f961d109751db360bd76069d56a0a4907bd802e",
+      "jobId": "AUTO-eabc7d5245f0f144"
+    },
+    {
+      "url": "https://postd.sjtu.edu.cn/info/1086/7305.htm",
+      "candidateId": "AUTO-aaeb1d70f2961ed8",
+      "attemptedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "success": true,
+      "textHash": "2b65cb0919bc2c8cfdfdc9c09996ce3521e09325f42a4fbbdd8455f7de60a2c0",
+      "jobId": "AUTO-aaeb1d70f2961ed8"
+    },
+    {
+      "url": "https://rsc.chd.edu.cn/info/1001/3201.htm",
+      "candidateId": "AUTO-bec76d7fb8fde06a",
+      "attemptedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "success": true,
+      "textHash": "2a6402cbf34a5d7ab5590c91ac6f068e1d24a705eab18a5b713ffb9bda350e0b",
+      "jobId": "AUTO-bec76d7fb8fde06a"
+    },
+    {
+      "url": "https://rsc.hqu.edu.cn/info/1491/21291.htm",
+      "candidateId": "AUTO-b6448cb9ee714d8f",
+      "attemptedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "success": true,
+      "textHash": "0b1e4795c81b8f5d46e20b5d7528306091250ed96ac80725d2d1164f627e8bbb",
+      "jobId": "AUTO-b6448cb9ee714d8f"
+    },
+    {
+      "url": "https://rsc.xauat.edu.cn/info/1275/1936.htm",
+      "candidateId": "AUTO-e5f7cb270469be81",
+      "attemptedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "success": true,
+      "textHash": "51ba3bd38d1a3c8a14d7c420f16cad67c14ec2d201a1daa210327c320882d160",
+      "jobId": "AUTO-e5f7cb270469be81"
+    },
+    {
+      "url": "https://sft.sdu.edu.cn/info/1131/1482.htm",
+      "candidateId": "AUTO-b84daa38454e54a3",
+      "attemptedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "success": true,
+      "textHash": "23801e047f22acb72eff080116917a63140f6eb616bc14a1a032c9cd0cca06e7",
+      "jobId": "AUTO-b84daa38454e54a3"
+    },
+    {
+      "url": "https://www.senergy.sjtu.edu.cn/index/rencaizhaopin/4013.html",
+      "candidateId": "AUTO-130c800bdcf58a54",
+      "attemptedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 404,
+      "success": false,
+      "error": "fetch_failed_or_untrusted_redirect"
+    },
+    {
+      "url": "https://www.senergy.sjtu.edu.cn/index/rencaizhaopin/4024.html",
+      "candidateId": "AUTO-e371b656c3a99366",
+      "attemptedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 404,
+      "success": false,
+      "error": "fetch_failed_or_untrusted_redirect"
+    },
+    {
+      "url": "https://www.senergy.sjtu.edu.cn/index/rencaizhaopin/4025.html",
+      "candidateId": "AUTO-2fb35eff07efb594",
+      "attemptedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 404,
+      "success": false,
+      "error": "fetch_failed_or_untrusted_redirect"
+    },
+    {
+      "url": "https://www.senergy.sjtu.edu.cn/index/rencaizhaopin/4026.html",
+      "candidateId": "AUTO-ddc49770bfbff291",
+      "attemptedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 404,
+      "success": false,
+      "error": "fetch_failed_or_untrusted_redirect"
+    },
+    {
+      "url": "https://www.senergy.sjtu.edu.cn/index/tongzhigonggao/4124.html",
+      "candidateId": "AUTO-0e35da789e3fd6ab",
+      "attemptedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 404,
+      "success": false,
+      "error": "fetch_failed_or_untrusted_redirect"
+    },
+    {
+      "url": "https://www.slrsks.cn/slgg/AQvlvjgGE",
+      "candidateId": "AUTO-8ed2449bbf4b3a44",
+      "attemptedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "success": true,
+      "textHash": "568094a7965f00a177403ace8b7b528da872c97c0cf1c18b5db93a0762ed11c1",
+      "jobId": "AUTO-8ed2449bbf4b3a44"
+    },
+    {
+      "url": "https://www.slrsks.cn/slgg/MzdbSRSSMG",
+      "candidateId": "AUTO-83e4505824adde7a",
+      "attemptedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "success": true,
+      "textHash": "7c1f61c1b6f17d8f6c5dafaedc3162da4f5ae54618941e63d4e68b8c6929783f",
+      "jobId": "AUTO-83e4505824adde7a"
+    },
+    {
+      "url": "https://www.slrsks.cn/slgg/RlzUcjOF1",
+      "candidateId": "AUTO-fcc128ef8baa8f91",
+      "attemptedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "success": true,
+      "textHash": "864638e7a7d54d0e083cc286666e39be0700f6e2faa36bbc4ddc61ea74fbc97b",
+      "jobId": "AUTO-fcc128ef8baa8f91"
+    },
+    {
+      "url": "https://heusp.hrbeu.edu.cn/_upload/article/files/8d/a6/7e9b903445a3be3c5d1f010c1162/0cf05535-39dc-45de-b9ea-050627cf1825.doc",
+      "candidateId": "CLOUD-94d4cc108a8540a7",
+      "attemptedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": null,
+      "success": false,
+      "error": "fetch_failed_or_untrusted_redirect"
+    },
+    {
+      "url": "https://rsc.nuist.edu.cn/_upload/article/files/be/43/7ded7fe9496fb82f2c438c9023d9/72dfe158-5780-418b-85f3-498261144cd0.pdf",
+      "candidateId": "CLOUD-8be63c84f26d3dd5",
+      "attemptedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": null,
+      "success": false,
+      "error": "fetch_failed_or_untrusted_redirect"
+    },
+    {
+      "url": "https://news.zstu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2054510245&wbfileid=17899486",
+      "candidateId": "CLOUD-55f99dd553a2b95a",
+      "attemptedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "success": false,
+      "error": "incomplete_body"
+    },
+    {
+      "url": "https://news.zstu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2054510245&wbfileid=17899487",
+      "candidateId": "CLOUD-2780a1531ca767fd",
+      "attemptedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "success": false,
+      "error": "incomplete_body"
+    },
+    {
+      "url": "https://postdocs.pku.edu.cn/bshxm/gjlhbsh/index.htm",
+      "candidateId": "CLOUD-2c9d6006388de850",
+      "attemptedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "success": false,
+      "error": "incomplete_body"
+    },
+    {
+      "url": "https://postdocs.pku.edu.cn/bshxm/index.htm",
+      "candidateId": "CLOUD-235be079ce402008",
+      "attemptedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "success": false,
+      "error": "incomplete_body"
+    },
+    {
+      "url": "https://postdocs.pku.edu.cn/gk/bshbgs/index.htm",
+      "candidateId": "CLOUD-f67371dce45db0c0",
+      "attemptedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "success": false,
+      "error": "incomplete_body"
+    },
+    {
+      "url": "https://rczp.nju.edu.cn//glgwjqt/20261124/i432728.html",
+      "candidateId": "AUTO-a26f562182e6af98",
+      "attemptedAt": "2026-12-16T03:45:49+08:00",
+      "httpStatus": 200,
+      "success": true,
+      "textHash": "e33f07ed5d2e90354c2e24732aae6ac04842132939748aa542d78f6db34481cb",
+      "jobId": "AUTO-a26f562182e6af98"
+    }
+  ],
+  "autoAddedJobIds": [
+    "AUTO-1bd0663d0db15060",
+    "AUTO-61acaf3534bf6ca9",
+    "AUTO-dd8af199daa1a836",
+    "AUTO-6f706ddf8e6d62f9"
+  ],
+  "autoUpdatedJobIds": [],
+  "autoArchivedJobIds": []
+}
