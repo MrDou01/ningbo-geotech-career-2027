@@ -22,6 +22,16 @@
   "updates": [
     {
       "date": "2026-12-17",
+      "type": "自动更新",
+      "target": "公告未明确/自动提取未取得｜研究系列（含博士后）岗位列表",
+      "priority": "B",
+      "jobId": "AUTO-01b65221f896da6a",
+      "summary": "自动采集：相关招聘正文已入库，开放窗口或部分条件未明确",
+      "url": "https://rczp.nju.edu.cn//yjxlhbsh/trxl/index.html",
+      "ingestionMode": "automatic"
+    },
+    {
+      "date": "2026-12-17",
       "type": "自动纠错归档",
       "target": "南京大学人才招聘网",
       "priority": "B",
@@ -6066,14 +6076,14 @@
       "sourceTrust": "mixed",
       "sourceHealth": "reachable",
       "cloudMonitor": {
-        "checkedAt": "2026-12-09T19:52:18+08:00",
+        "checkedAt": "2026-12-17T21:55:21+08:00",
         "scope": "自动抓取，不是人工全文/资格核验",
         "sources": {
           "https://www.gaoxiaojob.com/announcement/detail/178039.html": {
-            "checkedAt": "2026-12-08T19:09:54+08:00",
+            "checkedAt": "2026-12-17T21:55:21+08:00",
             "httpStatus": 200,
             "bodyFetched": true,
-            "textHash": "d8c16fcd0efe45876432726b523e81a33bda0a34d60d80126d4570e9866fe080",
+            "textHash": "f7aee4bfe8a8044b5356b3b8146dccbffd9429eb84774eb88789975d7c716e89",
             "contentChanged": true,
             "error": null
           },
@@ -6326,14 +6336,14 @@
       "sourceTrust": "secondary",
       "sourceHealth": "reachable",
       "cloudMonitor": {
-        "checkedAt": "2026-12-09T19:52:18+08:00",
+        "checkedAt": "2026-12-17T21:55:21+08:00",
         "scope": "自动抓取，不是人工全文/资格核验",
         "sources": {
           "https://www.gaoxiaojob.com/announcement/detail/422420.html": {
-            "checkedAt": "2026-12-08T19:09:54+08:00",
+            "checkedAt": "2026-12-17T21:55:21+08:00",
             "httpStatus": 200,
             "bodyFetched": true,
-            "textHash": "e4a158306683b51d9d6fbc9d5550a78dbd4ff28e1291c855f8e3a3cf7173d73b",
+            "textHash": "1963b95bb4cde27236472b15284bc1160a5bc765041783c571581fbdea22168f",
             "contentChanged": true,
             "error": null
           },
@@ -7996,7 +8006,7 @@
       "sourceTrust": "official_platform",
       "sourceHealth": "reachable",
       "cloudMonitor": {
-        "checkedAt": "2026-12-17T14:24:57+08:00",
+        "checkedAt": "2026-12-17T21:55:21+08:00",
         "scope": "自动抓取，不是人工全文/资格核验",
         "sources": {
           "https://www.cncico.com/content/82659": {
@@ -8008,7 +8018,7 @@
             "error": null
           },
           "[rejected-url]": {
-            "checkedAt": "2026-12-17T14:24:57+08:00",
+            "checkedAt": "2026-12-17T21:55:21+08:00",
             "httpStatus": null,
             "bodyFetched": false,
             "textHash": null,
@@ -8595,7 +8605,7 @@
       "sourceTrust": "secondary",
       "sourceHealth": "reachable",
       "cloudMonitor": {
-        "checkedAt": "2026-12-16T19:52:53+08:00",
+        "checkedAt": "2026-12-17T21:55:21+08:00",
         "scope": "自动抓取，不是人工全文/资格核验",
         "sources": {
           "https://rizt.zju.edu.cn/": {
@@ -8607,10 +8617,10 @@
             "error": null
           },
           "https://www.gaoxiaojob.com/announcement/detail/384100.html": {
-            "checkedAt": "2026-12-08T19:09:54+08:00",
+            "checkedAt": "2026-12-17T21:55:21+08:00",
             "httpStatus": 200,
             "bodyFetched": true,
-            "textHash": "80408c0325ebff544f8ac37240803725c184bb28f67e16484f4e217fb0119361",
+            "textHash": "6d9c8491320b04a2e51ff9fc7563fb5459b28c3b668fa7f41dccc6517b472349",
             "contentChanged": true,
             "error": null
           }
@@ -11886,7 +11896,7 @@
       "sourceTrust": "official_platform",
       "sourceHealth": "reachable",
       "cloudMonitor": {
-        "checkedAt": "2026-12-16T03:45:49+08:00",
+        "checkedAt": "2026-12-17T21:55:21+08:00",
         "scope": "自动抓取，不是人工全文/资格核验",
         "sources": {
           "https://hr.600496.com/index.php/home/campus/index.html?type_id=2": {
@@ -11898,7 +11908,7 @@
             "error": "SSLCertVerificationError"
           },
           "https://www.gbstech.cn/join": {
-            "checkedAt": "2026-12-08T19:09:54+08:00",
+            "checkedAt": "2026-12-17T21:55:21+08:00",
             "httpStatus": 200,
             "bodyFetched": true,
             "textHash": "636afe228dc2d0abcba9f244b3a9d83ecf748f5655ac13033f1f733f3f04186f",
@@ -12765,7 +12775,7 @@
       "sourceTrust": "official_platform",
       "sourceHealth": "reachable",
       "cloudMonitor": {
-        "checkedAt": "2026-12-16T03:45:49+08:00",
+        "checkedAt": "2026-12-17T21:55:21+08:00",
         "scope": "自动抓取，不是人工全文/资格核验",
         "sources": {
           "https://career.nankai.edu.cn/correcruit/content/id/116718.html": {
@@ -12777,7 +12787,7 @@
             "error": null
           },
           "https://www.hzcctech.com/JoinUs/index.aspx": {
-            "checkedAt": "2026-12-08T19:09:54+08:00",
+            "checkedAt": "2026-12-17T21:55:21+08:00",
             "httpStatus": 200,
             "bodyFetched": true,
             "textHash": "dd5facad3a3ac96c53ad5e8cce851da4405150dc7d9abac7e3bb8d79f7edd8a7",
@@ -12850,11 +12860,11 @@
       "sourceTrust": "official_platform",
       "sourceHealth": "reachable",
       "cloudMonitor": {
-        "checkedAt": "2026-12-17T14:24:57+08:00",
+        "checkedAt": "2026-12-17T21:55:21+08:00",
         "scope": "自动抓取，不是人工全文/资格核验",
         "sources": {
           "[rejected-url]": {
-            "checkedAt": "2026-12-17T14:24:57+08:00",
+            "checkedAt": "2026-12-17T21:55:21+08:00",
             "httpStatus": null,
             "bodyFetched": false,
             "textHash": null,
@@ -12945,11 +12955,11 @@
       "sourceTrust": "official_platform",
       "sourceHealth": "reachable",
       "cloudMonitor": {
-        "checkedAt": "2026-12-17T14:24:57+08:00",
+        "checkedAt": "2026-12-17T21:55:21+08:00",
         "scope": "自动抓取，不是人工全文/资格核验",
         "sources": {
           "[rejected-url]": {
-            "checkedAt": "2026-12-17T14:24:57+08:00",
+            "checkedAt": "2026-12-17T21:55:21+08:00",
             "httpStatus": null,
             "bodyFetched": false,
             "textHash": null,
@@ -13119,7 +13129,7 @@
       "sourceTrust": "official_platform",
       "sourceHealth": "reachable",
       "cloudMonitor": {
-        "checkedAt": "2026-12-16T03:45:49+08:00",
+        "checkedAt": "2026-12-17T21:55:21+08:00",
         "scope": "自动抓取，不是人工全文/资格核验",
         "sources": {
           "https://jobs.tiangong.edu.cn/correcruit/content/id/56164.html": {
@@ -13131,7 +13141,7 @@
             "error": null
           },
           "https://www.fenbi.com/page/exam-information-detail/469103817022464": {
-            "checkedAt": "2026-12-08T19:09:54+08:00",
+            "checkedAt": "2026-12-17T21:55:21+08:00",
             "httpStatus": 200,
             "bodyFetched": true,
             "textHash": "252da364bf80300f0542e480b27abd9ab0fcccf51d597b5e4ae59c6706524eac",
@@ -13609,7 +13619,7 @@
       "sourceTrust": "official_platform",
       "sourceHealth": "reachable",
       "cloudMonitor": {
-        "checkedAt": "2026-12-16T03:45:49+08:00",
+        "checkedAt": "2026-12-17T21:55:21+08:00",
         "scope": "自动抓取，不是人工全文/资格核验",
         "sources": {
           "https://jobs.tiangong.edu.cn/correcruit/content/id/56282.html": {
@@ -13621,7 +13631,7 @@
             "error": null
           },
           "https://www.fpi-inc.com/ab_join.html": {
-            "checkedAt": "2026-12-08T19:09:54+08:00",
+            "checkedAt": "2026-12-17T21:55:21+08:00",
             "httpStatus": 200,
             "bodyFetched": true,
             "textHash": "10065155100d381cd740dc598c37badac6d3b6a35f0f54283f4b54d8951cf120",
@@ -19099,15 +19109,15 @@
       "sourceTrust": "official_platform",
       "sourceHealth": "reachable",
       "cloudMonitor": {
-        "checkedAt": "2026-12-16T19:52:53+08:00",
+        "checkedAt": "2026-12-17T21:55:21+08:00",
         "scope": "自动抓取，不是人工全文/资格核验",
         "sources": {
           "https://mkzn.tyut.edu.cn/info/1021/1832.htm": {
-            "checkedAt": "2026-12-16T03:45:49+08:00",
+            "checkedAt": "2026-12-17T21:55:21+08:00",
             "httpStatus": 200,
             "bodyFetched": true,
-            "textHash": "d07fce5445eeef53a785807618fafc865cce9d3ad2846a7ce3b1365e17662ae7",
-            "contentChanged": false,
+            "textHash": "44a7ba6598363e86ed02d8468278220ca4202a773e37cc2f647227e4c6647060",
+            "contentChanged": true,
             "error": null
           },
           "https://zpxt.tyut.edu.cn/indexzpw.aspx": {
@@ -22862,14 +22872,14 @@
       "sourceTrust": "official_platform",
       "sourceHealth": "not_checked",
       "cloudMonitor": {
-        "checkedAt": "2026-12-12T22:59:56+08:00",
+        "checkedAt": "2026-12-17T21:55:21+08:00",
         "scope": "自动抓取，不是人工全文/资格核验",
         "sources": {
           "https://job.hdu.edu.cn/campus/view?id=10055": {
-            "checkedAt": "2026-12-09T19:52:18+08:00",
+            "checkedAt": "2026-12-17T21:55:21+08:00",
             "httpStatus": 200,
             "bodyFetched": true,
-            "textHash": "666883969a858ef3fe2227490e71e92873e69a6e4ef13f0d168b44620d12903a",
+            "textHash": "48eb4965433e20b2ea26b925ffc1d662265a1d9dac1aa2ed48c9709fbce5e7b3",
             "contentChanged": true,
             "error": null
           },
@@ -22969,14 +22979,14 @@
       "sourceTrust": "official_platform",
       "sourceHealth": "not_checked",
       "cloudMonitor": {
-        "checkedAt": "2026-12-12T22:59:56+08:00",
+        "checkedAt": "2026-12-17T21:55:21+08:00",
         "scope": "自动抓取，不是人工全文/资格核验",
         "sources": {
           "https://job.hdu.edu.cn/campus/view?id=10055": {
-            "checkedAt": "2026-12-09T19:52:18+08:00",
+            "checkedAt": "2026-12-17T21:55:21+08:00",
             "httpStatus": 200,
             "bodyFetched": true,
-            "textHash": "666883969a858ef3fe2227490e71e92873e69a6e4ef13f0d168b44620d12903a",
+            "textHash": "48eb4965433e20b2ea26b925ffc1d662265a1d9dac1aa2ed48c9709fbce5e7b3",
             "contentChanged": true,
             "error": null
           },
@@ -23327,7 +23337,7 @@
       "sourceTrust": "official_platform",
       "sourceHealth": "reachable",
       "cloudMonitor": {
-        "checkedAt": "2026-12-16T19:52:53+08:00",
+        "checkedAt": "2026-12-17T21:55:21+08:00",
         "scope": "自动抓取，不是人工全文/资格核验",
         "sources": {
           "https://career.gdut.edu.cn/campus/view/id/1020741": {
@@ -23347,7 +23357,7 @@
             "error": "TimeoutError"
           },
           "https://careers.oppo.com/campus": {
-            "checkedAt": "2026-12-13T21:45:39+08:00",
+            "checkedAt": "2026-12-17T21:55:21+08:00",
             "httpStatus": 200,
             "bodyFetched": true,
             "textHash": "0b17e860e45f3111ada6afe7ce6e44f0ab2d298620667069672f440e34e464c8",
@@ -25035,11 +25045,11 @@
       "sourceTrust": "official_platform",
       "sourceHealth": "reachable",
       "cloudMonitor": {
-        "checkedAt": "2026-12-16T19:52:53+08:00",
+        "checkedAt": "2026-12-17T21:55:21+08:00",
         "scope": "自动抓取，不是人工全文/资格核验",
         "sources": {
           "https://www.chng.com.cn/detail_zpxx/-/article/YjJqG0pRRQU6/v/1325989.html": {
-            "checkedAt": "2026-12-14T22:44:52+08:00",
+            "checkedAt": "2026-12-17T21:55:21+08:00",
             "httpStatus": null,
             "bodyFetched": false,
             "textHash": "8bd82e1e2d7016077fbde69bd79c285fd64923755b58490d82e1c7706dbaa7ce",
@@ -25431,7 +25441,7 @@
       "sourceTrust": "official_platform",
       "sourceHealth": "reachable",
       "cloudMonitor": {
-        "checkedAt": "2026-12-17T14:24:57+08:00",
+        "checkedAt": "2026-12-17T21:55:21+08:00",
         "scope": "自动抓取，不是人工全文/资格核验",
         "sources": {
           "https://job.hust.edu.cn/zpinfo1/2433933.htm": {
@@ -25443,7 +25453,7 @@
             "error": null
           },
           "https://www.iguopin.com/company?id=10685374849647460": {
-            "checkedAt": "2026-12-10T22:46:10+08:00",
+            "checkedAt": "2026-12-17T21:55:21+08:00",
             "httpStatus": 200,
             "bodyFetched": true,
             "textHash": "c325e198a837ed1767e4effc91640d8d18e07a9818d33c925782ac7acc450325",
@@ -26402,11 +26412,11 @@
       "sourceTrust": "official_platform",
       "sourceHealth": "reachable",
       "cloudMonitor": {
-        "checkedAt": "2026-12-16T19:52:53+08:00",
+        "checkedAt": "2026-12-17T21:55:21+08:00",
         "scope": "自动抓取，不是人工全文/资格核验",
         "sources": {
           "https://3y.nuc.edu.cn/info/1553/20108.htm": {
-            "checkedAt": "2026-12-16T03:45:49+08:00",
+            "checkedAt": "2026-12-17T21:55:21+08:00",
             "httpStatus": 200,
             "bodyFetched": true,
             "textHash": "0b1be501a9cc1bfb7d7d765c1460a054ea3d9ee13d5f315cf5d5d290bea5887f",
@@ -26669,11 +26679,11 @@
       "sourceTrust": "official_platform",
       "sourceHealth": "not_checked",
       "cloudMonitor": {
-        "checkedAt": "2026-12-17T14:24:57+08:00",
+        "checkedAt": "2026-12-17T21:55:21+08:00",
         "scope": "自动抓取，不是人工全文/资格核验",
         "sources": {
           "https://www.hubwd.com/upload/2026/1002/2106001352101597184.docx": {
-            "checkedAt": "2026-12-16T03:45:49+08:00",
+            "checkedAt": "2026-12-17T21:55:21+08:00",
             "httpStatus": 200,
             "bodyFetched": false,
             "textHash": null,
@@ -26765,11 +26775,11 @@
       "sourceTrust": "official_platform",
       "sourceHealth": "not_checked",
       "cloudMonitor": {
-        "checkedAt": "2026-12-17T14:24:57+08:00",
+        "checkedAt": "2026-12-17T21:55:21+08:00",
         "scope": "自动抓取，不是人工全文/资格核验",
         "sources": {
           "https://www.hubwd.com/upload/2026/1002/2106001352101597184.docx": {
-            "checkedAt": "2026-12-16T03:45:49+08:00",
+            "checkedAt": "2026-12-17T21:55:21+08:00",
             "httpStatus": 200,
             "bodyFetched": false,
             "textHash": null,
@@ -26861,11 +26871,11 @@
       "sourceTrust": "official_platform",
       "sourceHealth": "not_checked",
       "cloudMonitor": {
-        "checkedAt": "2026-12-17T14:24:57+08:00",
+        "checkedAt": "2026-12-17T21:55:21+08:00",
         "scope": "自动抓取，不是人工全文/资格核验",
         "sources": {
           "https://www.hubwd.com/upload/2026/1002/2106001352101597184.docx": {
-            "checkedAt": "2026-12-16T03:45:49+08:00",
+            "checkedAt": "2026-12-17T21:55:21+08:00",
             "httpStatus": 200,
             "bodyFetched": false,
             "textHash": null,
@@ -26956,11 +26966,11 @@
       "sourceTrust": "official_platform",
       "sourceHealth": "not_checked",
       "cloudMonitor": {
-        "checkedAt": "2026-12-17T14:24:57+08:00",
+        "checkedAt": "2026-12-17T21:55:21+08:00",
         "scope": "自动抓取，不是人工全文/资格核验",
         "sources": {
           "https://www.hubwd.com/upload/2026/1002/2106001352101597184.docx": {
-            "checkedAt": "2026-12-16T03:45:49+08:00",
+            "checkedAt": "2026-12-17T21:55:21+08:00",
             "httpStatus": 200,
             "bodyFetched": false,
             "textHash": null,
@@ -27052,11 +27062,11 @@
       "sourceTrust": "official_platform",
       "sourceHealth": "not_checked",
       "cloudMonitor": {
-        "checkedAt": "2026-12-17T14:24:57+08:00",
+        "checkedAt": "2026-12-17T21:55:21+08:00",
         "scope": "自动抓取，不是人工全文/资格核验",
         "sources": {
           "https://www.hubwd.com/upload/2026/1002/2106001352101597184.docx": {
-            "checkedAt": "2026-12-16T03:45:49+08:00",
+            "checkedAt": "2026-12-17T21:55:21+08:00",
             "httpStatus": 200,
             "bodyFetched": false,
             "textHash": null,
@@ -27148,11 +27158,11 @@
       "sourceTrust": "official_platform",
       "sourceHealth": "not_checked",
       "cloudMonitor": {
-        "checkedAt": "2026-12-17T14:24:57+08:00",
+        "checkedAt": "2026-12-17T21:55:21+08:00",
         "scope": "自动抓取，不是人工全文/资格核验",
         "sources": {
           "https://www.hubwd.com/upload/2026/1002/2106001352101597184.docx": {
-            "checkedAt": "2026-12-16T03:45:49+08:00",
+            "checkedAt": "2026-12-17T21:55:21+08:00",
             "httpStatus": 200,
             "bodyFetched": false,
             "textHash": null,
@@ -27243,11 +27253,11 @@
       "sourceTrust": "official_platform",
       "sourceHealth": "not_checked",
       "cloudMonitor": {
-        "checkedAt": "2026-12-17T14:24:57+08:00",
+        "checkedAt": "2026-12-17T21:55:21+08:00",
         "scope": "自动抓取，不是人工全文/资格核验",
         "sources": {
           "https://www.hubwd.com/upload/2026/1002/2106001352101597184.docx": {
-            "checkedAt": "2026-12-16T03:45:49+08:00",
+            "checkedAt": "2026-12-17T21:55:21+08:00",
             "httpStatus": 200,
             "bodyFetched": false,
             "textHash": null,
@@ -27339,11 +27349,11 @@
       "sourceTrust": "official_platform",
       "sourceHealth": "not_checked",
       "cloudMonitor": {
-        "checkedAt": "2026-12-17T14:24:57+08:00",
+        "checkedAt": "2026-12-17T21:55:21+08:00",
         "scope": "自动抓取，不是人工全文/资格核验",
         "sources": {
           "https://www.hubwd.com/upload/2026/1002/2106001352101597184.docx": {
-            "checkedAt": "2026-12-16T03:45:49+08:00",
+            "checkedAt": "2026-12-17T21:55:21+08:00",
             "httpStatus": 200,
             "bodyFetched": false,
             "textHash": null,
@@ -27434,11 +27444,11 @@
       "sourceTrust": "official_platform",
       "sourceHealth": "not_checked",
       "cloudMonitor": {
-        "checkedAt": "2026-12-17T14:24:57+08:00",
+        "checkedAt": "2026-12-17T21:55:21+08:00",
         "scope": "自动抓取，不是人工全文/资格核验",
         "sources": {
           "https://www.hubwd.com/upload/2026/1002/2106001352101597184.docx": {
-            "checkedAt": "2026-12-16T03:45:49+08:00",
+            "checkedAt": "2026-12-17T21:55:21+08:00",
             "httpStatus": 200,
             "bodyFetched": false,
             "textHash": null,
@@ -27529,11 +27539,11 @@
       "sourceTrust": "official_platform",
       "sourceHealth": "not_checked",
       "cloudMonitor": {
-        "checkedAt": "2026-12-17T14:24:57+08:00",
+        "checkedAt": "2026-12-17T21:55:21+08:00",
         "scope": "自动抓取，不是人工全文/资格核验",
         "sources": {
           "https://www.hubwd.com/upload/2026/1002/2106001352101597184.docx": {
-            "checkedAt": "2026-12-16T03:45:49+08:00",
+            "checkedAt": "2026-12-17T21:55:21+08:00",
             "httpStatus": 200,
             "bodyFetched": false,
             "textHash": null,
@@ -33157,11 +33167,11 @@
       "sourceTrust": "official_platform",
       "sourceHealth": "not_checked",
       "cloudMonitor": {
-        "checkedAt": "2026-12-16T19:52:53+08:00",
+        "checkedAt": "2026-12-17T21:55:21+08:00",
         "scope": "自动抓取，不是人工全文/资格核验",
         "sources": {
           "https://career.csu.edu.cn/campus/view/id/590707": {
-            "checkedAt": "2026-12-14T22:44:52+08:00",
+            "checkedAt": "2026-12-17T21:55:21+08:00",
             "httpStatus": 200,
             "bodyFetched": true,
             "textHash": "ba0ec4726f4b6809e6dca9f84b49dae03dc293e9b8dddc9a356114bac3b5d23e",
@@ -33839,7 +33849,7 @@
       "sourceTrust": "official_platform",
       "sourceHealth": "not_checked",
       "cloudMonitor": {
-        "checkedAt": "2026-12-16T19:52:53+08:00",
+        "checkedAt": "2026-12-17T21:55:21+08:00",
         "scope": "自动抓取，不是人工全文/资格核验",
         "sources": {
           "https://career.gdut.edu.cn/campus/view/id/1020879": {
@@ -33851,7 +33861,7 @@
             "error": "TimeoutError"
           },
           "https://gdadri.zhiye.com/": {
-            "checkedAt": "2026-12-12T22:59:56+08:00",
+            "checkedAt": "2026-12-17T21:55:21+08:00",
             "httpStatus": 200,
             "bodyFetched": true,
             "textHash": "9743d1057f25ed131b4e60f74029b647adc6d1cd6eec0aebde71d0133190c564",
@@ -34136,11 +34146,11 @@
       "sourceTrust": "official_platform",
       "sourceHealth": "not_checked",
       "cloudMonitor": {
-        "checkedAt": "2026-12-17T14:24:57+08:00",
+        "checkedAt": "2026-12-17T21:55:21+08:00",
         "scope": "自动抓取，不是人工全文/资格核验",
         "sources": {
           "[rejected-url]": {
-            "checkedAt": "2026-12-17T14:24:57+08:00",
+            "checkedAt": "2026-12-17T21:55:21+08:00",
             "httpStatus": null,
             "bodyFetched": false,
             "textHash": null,
@@ -34503,11 +34513,11 @@
       "sourceTrust": "official_platform",
       "sourceHealth": "not_checked",
       "cloudMonitor": {
-        "checkedAt": "2026-12-17T14:24:57+08:00",
+        "checkedAt": "2026-12-17T21:55:21+08:00",
         "scope": "自动抓取，不是人工全文/资格核验",
         "sources": {
           "[rejected-url]": {
-            "checkedAt": "2026-12-17T14:24:57+08:00",
+            "checkedAt": "2026-12-17T21:55:21+08:00",
             "httpStatus": null,
             "bodyFetched": false,
             "textHash": null,
@@ -34600,11 +34610,11 @@
       "sourceTrust": "official_platform",
       "sourceHealth": "not_checked",
       "cloudMonitor": {
-        "checkedAt": "2026-12-17T14:24:57+08:00",
+        "checkedAt": "2026-12-17T21:55:21+08:00",
         "scope": "自动抓取，不是人工全文/资格核验",
         "sources": {
           "[rejected-url]": {
-            "checkedAt": "2026-12-17T14:24:57+08:00",
+            "checkedAt": "2026-12-17T21:55:21+08:00",
             "httpStatus": null,
             "bodyFetched": false,
             "textHash": null,
@@ -35092,11 +35102,11 @@
       "sourceTrust": "official_platform",
       "sourceHealth": "not_checked",
       "cloudMonitor": {
-        "checkedAt": "2026-12-16T19:52:53+08:00",
+        "checkedAt": "2026-12-17T21:55:21+08:00",
         "scope": "自动抓取，不是人工全文/资格核验",
         "sources": {
           "https://career.nankai.edu.cn/company/index/id/35624.html": {
-            "checkedAt": "2026-12-14T22:44:52+08:00",
+            "checkedAt": "2026-12-17T21:55:21+08:00",
             "httpStatus": 200,
             "bodyFetched": true,
             "textHash": "def0fe8f696bbf42fdb59861daf6c5d883e266020d6434987d4c2fe6ec18a0cb",
@@ -35200,11 +35210,11 @@
       "sourceTrust": "official_platform",
       "sourceHealth": "not_checked",
       "cloudMonitor": {
-        "checkedAt": "2026-12-16T19:52:53+08:00",
+        "checkedAt": "2026-12-17T21:55:21+08:00",
         "scope": "自动抓取，不是人工全文/资格核验",
         "sources": {
           "https://career.nankai.edu.cn/company/index/id/35624.html": {
-            "checkedAt": "2026-12-14T22:44:52+08:00",
+            "checkedAt": "2026-12-17T21:55:21+08:00",
             "httpStatus": 200,
             "bodyFetched": true,
             "textHash": "def0fe8f696bbf42fdb59861daf6c5d883e266020d6434987d4c2fe6ec18a0cb",
@@ -35311,11 +35321,11 @@
       "sourceTrust": "official_platform",
       "sourceHealth": "not_checked",
       "cloudMonitor": {
-        "checkedAt": "2026-12-16T19:52:53+08:00",
+        "checkedAt": "2026-12-17T21:55:21+08:00",
         "scope": "自动抓取，不是人工全文/资格核验",
         "sources": {
           "https://career.hebut.edu.cn/recruitment/content/type/2/id/5379.html": {
-            "checkedAt": "2026-12-14T22:44:52+08:00",
+            "checkedAt": "2026-12-17T21:55:21+08:00",
             "httpStatus": 403,
             "bodyFetched": false,
             "textHash": "e0175bce7672f406066d7650bf69b768be9d46337f92db2e3cdbd4ada41702e3",
@@ -122714,7 +122724,7 @@
       "sourceTrust": "official_platform",
       "sourceHealth": "not_checked",
       "cloudMonitor": {
-        "checkedAt": "2026-12-17T14:24:57+08:00",
+        "checkedAt": "2026-12-17T21:55:21+08:00",
         "scope": "自动抓取，不是人工全文/资格核验",
         "sources": {
           "https://rst.xinjiang.gov.cn/xjrst/c112746/202611/313dbbdd7f354ac58590f0c249f751e3.shtml": {
@@ -122726,7 +122736,7 @@
             "error": null
           },
           "https://rst.xinjiang.gov.cn/xjrst/c112746/202611/313dbbdd7f354ac58590f0c249f751e3/files/1.%E9%80%89%E8%B0%83%E9%AB%98%E6%A0%A1%E8%8C%83%E5%9B%B4.doc": {
-            "checkedAt": "2026-12-10T22:46:10+08:00",
+            "checkedAt": "2026-12-17T21:55:21+08:00",
             "httpStatus": 200,
             "bodyFetched": false,
             "textHash": null,
@@ -125857,7 +125867,7 @@
         "verifiedAt": null
       },
       "verifiedAt": "",
-      "sourceCheckedAt": "2026-12-11T23:36:43+08:00",
+      "sourceCheckedAt": "2026-12-17T21:55:21+08:00",
       "autoCollectedAt": "2026-11-20T14:46:18+08:00",
       "ingestionMode": "automatic",
       "ingestionMethod": "official_body_rules_v3",
@@ -125883,17 +125893,17 @@
           "organization": {
             "value": "中国矿业大学",
             "quote": "中国矿业大学沐乐院士领衔城乡发展与绿色转型研究中心(URGT) 具有海外学术背景博士后招聘启事",
-            "observedAt": "2026-12-11T23:36:43+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           },
           "education": {
             "value": "申请人已获得城市研究、城乡规划、建筑学或城市地理学等相关专业博士学位",
             "quote": "申请人已获得城市研究、城乡规划、建筑学或城市地理学等相关专业博士学位",
-            "observedAt": "2026-12-11T23:36:43+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           },
           "requirements": {
             "value": "一、研究方向与申请要求；申请条件：申请人已获得城市研究、城乡规划、建筑学或城市地理学等相关专业博士学位，熟悉中国及全球范围内的城市更新、乡村振兴和/或遗产保护领域，并在气候变化背景下的绿色转型策略方面具有专长；申请条件：申请人已获得环境研究、城乡规划、建筑学、景观规划或地理学等相关专业博士学位，熟悉中国城乡绿色转型实践，并了解国内外关于气候变化背景下绿色转型及其对城乡发展影响的学术研究与前沿动态；二、岗位职责；主要研究方向包括：（1）可持续城市更新与乡村振兴——聚焦绿色转型背景下的城市更新、乡村振兴、城乡遗产保护及城乡融合发展研究；研究中心另设综合性理论研究方向，聚焦可持续城乡发展、城市更新及城市绿色转型的理论与概念建构",
             "quote": "一、研究方向与申请要求；申请条件：申请人已获得城市研究、城乡规划、建筑学或城市地理学等相关专业博士学位，熟悉中国及全球范围内的城市更新、乡村振兴和/或遗产保护领域，并在气候变化背景下的绿色转型策略方面具有专长；申请条件：申请人已获得环境研究、城乡规划、建筑学、景观规划或地理学等相关专业博士学位，熟悉中国城乡绿色转型实践，并了解国内外关于气候变化背景下绿色转型及其对城乡发展影响的学术研究与前沿动态；二、岗位职责；主要研究方向包括：（1）可持续城市更新与乡村振兴——聚焦绿色转型背",
-            "observedAt": "2026-12-11T23:36:43+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           }
         },
         "uncertainties": [
@@ -126016,7 +126026,7 @@
         "verifiedAt": null
       },
       "verifiedAt": "",
-      "sourceCheckedAt": "2026-12-11T23:36:43+08:00",
+      "sourceCheckedAt": "2026-12-17T21:55:21+08:00",
       "autoCollectedAt": "2026-11-20T14:46:18+08:00",
       "ingestionMode": "automatic",
       "ingestionMethod": "official_body_rules_v3",
@@ -126042,17 +126052,17 @@
           "organization": {
             "value": "中国矿业大学",
             "quote": "中国矿业大学沐乐院士领衔城乡发展与绿色转型研究中心(URGT)博士后招聘启事",
-            "observedAt": "2026-12-11T23:36:43+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           },
           "education": {
             "value": "申请人已获得城乡规划、城市地理等相关专业博士学位",
             "quote": "申请人已获得城乡规划、城市地理等相关专业博士学位",
-            "observedAt": "2026-12-11T23:36:43+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           },
           "requirements": {
             "value": "一、研究方向与申请条件；申请条件：申请人已获得城乡规划、城市地理等相关专业博士学位，熟悉城市更新、乡村振兴和/或遗产保护领域，并在城市更新和/或乡村振兴区域的绿色转型策略方面具备专长；申请条件：申请人已获得城市经济学、经济地理学等相关专业博士学位，熟悉城市更新、乡村振兴和/或遗产保护的经济维度，并对绿色转型的经济机制有深入研究；申请条件：申请人已获得城市社会学、社会地理学等相关专业博士学位，熟悉城市更新、乡村振兴和/或遗产保护的社会维度，并对绿色转型的社会影响与机制有深入研究；申请条件：申请人已获得环境规划、景观规划或地理学等相关专业博士学位，熟悉中国绿色转型实践，并在城市更新与乡村振兴区域的景观规划及发展战略方面具备专长；申请条件：申请人已获得城乡规划、环境规划、风景园林规划或地理学等相关专业的博士学位，熟悉中国绿色转型及其对城市更新与乡村振兴的要求，了解国内外相关领域的学术动态与研究现状；申请条件：申请人已获得建筑学、城市能源规划或电气工程等相关专业的博士学位，熟悉中国绿色转型及其对城市更新与乡村振兴的要求，了解国内外相关领域的学术动态与研究现状；申请条件：申请人已获得建筑学等相关专业博士学位，研究方向为地下空间规划与开发；申请条件：申请人已获得土木工程、地质学等相关专业博士学位，研究方向为深层地下空间规划开发及碳封存技术挑战；二、岗位职责；主要研究方向包括：（1）可持续城市更新与乡村振兴——聚焦绿色转型背景下的城市更新、乡村振兴、城乡遗产保护及城乡融合发展研究；研究中心另设综合性理论研究方向，聚焦可持续城乡发展、城市更新及城市绿色转型的理论与概念建构",
             "quote": "一、研究方向与申请条件；申请条件：申请人已获得城乡规划、城市地理等相关专业博士学位，熟悉城市更新、乡村振兴和/或遗产保护领域，并在城市更新和/或乡村振兴区域的绿色转型策略方面具备专长；申请条件：申请人已获得城市经济学、经济地理学等相关专业博士学位，熟悉城市更新、乡村振兴和/或遗产保护的经济维度，并对绿色转型的经济机制有深入研究；申请条件：申请人已获得城市社会学、社会地理学等相关专业博士学位，熟悉城市更新、乡村振兴和/或遗产保护的社会维度，并对绿色转型的社会影响与机制有深入研究",
-            "observedAt": "2026-12-11T23:36:43+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           }
         },
         "uncertainties": [
@@ -126965,11 +126975,11 @@
         "identityHash": "8f88586936bfbec8bae1721f4a94ce3609f957ea6c3092ab41b34cf1af0b40b6"
       },
       "cloudMonitor": {
-        "checkedAt": "2026-12-08T19:09:54+08:00",
+        "checkedAt": "2026-12-17T21:55:21+08:00",
         "scope": "自动抓取，不是人工全文/资格核验",
         "sources": {
           "https://www.fheb.cn/html/renliziyuan/rczp//2021/xyzp_1227/4774.shtml": {
-            "checkedAt": "2026-12-08T19:09:54+08:00",
+            "checkedAt": "2026-12-17T21:55:21+08:00",
             "httpStatus": 200,
             "bodyFetched": true,
             "textHash": "33cc8471c3598b1bdd5e820648da95d1065fac176c458dd06f2de0f85bc29ee3",
@@ -127694,7 +127704,7 @@
         "verifiedAt": null
       },
       "verifiedAt": "",
-      "sourceCheckedAt": "2026-12-11T23:36:43+08:00",
+      "sourceCheckedAt": "2026-12-17T21:55:21+08:00",
       "autoCollectedAt": "2026-11-20T15:17:18+08:00",
       "ingestionMode": "automatic",
       "ingestionMethod": "official_body_rules_v3",
@@ -127714,23 +127724,23 @@
         "sourceJobIds": [
           "NA051"
         ],
-        "textHash": "36e6ef302c730291882d26655fb3c34101a3b07e77da592c099b4044df2a4f74",
+        "textHash": "4eaf15d03f11563570c0423c359d4c0926caac84b5f75a738dbc9d78a09944ff",
         "extractionVersion": "official_body_rules_v3",
         "fields": {
           "organization": {
             "value": "上海交通大学船舶海洋与建筑工程学院",
             "quote": "上海交通大学船舶海洋与建筑工程学院喻国良团队博士后招聘启事-上海交通大学船舶海洋与建筑工程学院",
-            "observedAt": "2026-12-11T23:36:43+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           },
           "education": {
             "value": "已获得博士学位，或已通过博士学位",
             "quote": "已获得博士学位，或已通过博士学位",
-            "observedAt": "2026-12-11T23:36:43+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           },
           "requirements": {
             "value": "岗位职责",
             "quote": "岗位职责",
-            "observedAt": "2026-12-11T23:36:43+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           }
         },
         "uncertainties": [
@@ -127805,7 +127815,7 @@
         "verifiedAt": null
       },
       "verifiedAt": "",
-      "sourceCheckedAt": "2026-12-11T23:36:43+08:00",
+      "sourceCheckedAt": "2026-12-17T21:55:21+08:00",
       "autoCollectedAt": "2026-11-20T15:17:18+08:00",
       "ingestionMode": "automatic",
       "ingestionMethod": "official_body_rules_v3",
@@ -127825,23 +127835,23 @@
         "sourceJobIds": [
           "NA051"
         ],
-        "textHash": "29aedfed7c6e24985d2016a50413d2383a62fc93d658f694196bb8737fce3438",
+        "textHash": "ae829e5970bfb86cc7067053cccd2323ddeb6be3a2457d637c12f6b20716293c",
         "extractionVersion": "official_body_rules_v3",
         "fields": {
           "organization": {
             "value": "上海交通大学船舶海洋与建筑工程学院",
             "quote": "上海交通大学船舶海洋与建筑工程学院水声工程团队博士后招聘启事-上海交通大学船舶海洋与建筑工程学院",
-            "observedAt": "2026-12-11T23:36:43+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           },
           "education": {
             "value": "已获得或即将获得声学、机械、流体力学、人工智能及相关专业博士学位",
             "quote": "已获得或即将获得声学、机械、流体力学、人工智能及相关专业博士学位",
-            "observedAt": "2026-12-11T23:36:43+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           },
           "requirements": {
             "value": "1、已获得或即将获得声学、机械、流体力学、人工智能及相关专业博士学位，年龄不超过35周岁；2、研究方向包括但不限于结构振动与声辐射、振动噪声控制、阵列信号处理、水声信号处理及系统应用、计算声学、人工智能+、水声工程、海洋技术、海洋水声通信等；岗位职责；1、针对团队当前重点研究方向，包括声传播特性、地声反演、水中目标探测与识别、回波特征模拟等领域，在以下方向中选择1-2个方向开展研究(鼓励交叉融合)：(1)水声信号处理相关的理论研究 (2)算法设计 (3)实验验证与技术应用 (4)开发声学信号处理算法和软件界面 (5)回波特征模拟器软硬件开发",
             "quote": "1、已获得或即将获得声学、机械、流体力学、人工智能及相关专业博士学位，年龄不超过35周岁；2、研究方向包括但不限于结构振动与声辐射、振动噪声控制、阵列信号处理、水声信号处理及系统应用、计算声学、人工智能+、水声工程、海洋技术、海洋水声通信等；岗位职责；1、针对团队当前重点研究方向，包括声传播特性、地声反演、水中目标探测与识别、回波特征模拟等领域，在以下方向中选择1-2个方向开展研究(鼓励交叉融合)：(1)水声信号处理相关的理论研究 (2)算法设计 (3)实验验证与技术应用 (",
-            "observedAt": "2026-12-11T23:36:43+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           }
         },
         "uncertainties": [
@@ -127883,14 +127893,13 @@
       "match": "专业相关（自动提取）",
       "priority": "B",
       "researchTags": [
+        "力学",
         "工程",
         "仿真",
-        "能源",
-        "数值模拟",
-        "力学"
+        "数值模拟"
       ],
       "education": "已取得或即将取得大气科学、气候科学、地球系统科学、计算机科学或相关领域博士学位",
-      "requirements": "该岗位主要从事艺术学相关领域研究，研究方向包括：艺术史与艺术批评、艺术传播、艺术教育或新兴交叉学科相关领域研究（研究方向包括：数字艺术学、人工智能艺术、生态艺术疗愈与美育），协助相应教学和社会服务工作等；3、研究方向；1. 围绕团队在有机半导体与有机无机杂化半导体材料、新型光电器件、柔性电子等方面的研究方向，结合个人研究基础制定并实施博士后研究计划，独立开展样品制备、器件加工与性能表征等科研工作；持续跟踪T细胞免疫与治疗领域的前沿进展，为项目组研究方向提供前瞻性建议；1、岗位职责；主要研究方向包括但不限于；岗位职责；1、撰写课题组研究方向相关的高水平学术论文；2、参与课题组研究方向相关的科研课题申报、实施等工作",
+      "requirements": "该岗位主要从事艺术学相关领域研究，研究方向包括：艺术史与艺术批评、艺术传播、艺术教育或新兴交叉学科相关领域研究（研究方向包括：数字艺术学、人工智能艺术、生态艺术疗愈与美育），协助相应教学和社会服务工作等；3、研究方向；课题组研究方向为量子光学和量子信息，聚焦集成光量子信息技术、光量子计算、量子通信和量子传感等方面的理论和实验研究，承担多项国家、省和校级科研项目，科研任务重，需要招聘博士后协助完成科研项目并进一步发展课题组的研究队伍和研究能力；根据课题组研究方向发展需求，拟新增1名博士后；1. 围绕团队在有机半导体与有机无机杂化半导体材料、新型光电器件、柔性电子等方面的研究方向，结合个人研究基础制定并实施博士后研究计划，独立开展样品制备、器件加工与性能表征等科研工作；1、岗位职责；主要研究方向包括但不限于；岗位职责；1、撰写课题组研究方向相关的高水平学术论文；2、参与课题组研究方向相关的科研课题申报、实施等工作",
       "eligibility2027": "公告未明确2027届资格/自动提取未取得",
       "eligibility": "uncertain",
       "eligibilityCode": "uncertain",
@@ -127918,7 +127927,7 @@
         "verifiedAt": null
       },
       "verifiedAt": "",
-      "sourceCheckedAt": "2026-12-11T23:36:43+08:00",
+      "sourceCheckedAt": "2026-12-17T21:55:21+08:00",
       "autoCollectedAt": "2026-11-20T15:17:18+08:00",
       "ingestionMode": "automatic",
       "ingestionMethod": "official_body_rules_v3",
@@ -127939,28 +127948,28 @@
           "NA067",
           "NA068"
         ],
-        "textHash": "1749dbd8f539249a14bbccfd0f287898c15b35ee0a0a473317f6e8b38368313f",
+        "textHash": "2d9e5214d017e7d1fdc9a82e3a53cde1b1e90ceec5d35d044f9c60c89d89d5f1",
         "extractionVersion": "official_body_rules_v3",
         "fields": {
           "region": {
             "value": "南京大学苏州校区（中国苏州）",
             "quote": "工作地点：南京大学苏州校区（中国苏州）",
-            "observedAt": "2026-12-11T23:36:43+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           },
           "province": {
             "value": "江苏",
             "quote": "工作地点：南京大学苏州校区（中国苏州）",
-            "observedAt": "2026-12-11T23:36:43+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           },
           "education": {
             "value": "已取得或即将取得大气科学、气候科学、地球系统科学、计算机科学或相关领域博士学位",
             "quote": "已取得或即将取得大气科学、气候科学、地球系统科学、计算机科学或相关领域博士学位",
-            "observedAt": "2026-12-11T23:36:43+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           },
           "requirements": {
-            "value": "该岗位主要从事艺术学相关领域研究，研究方向包括：艺术史与艺术批评、艺术传播、艺术教育或新兴交叉学科相关领域研究（研究方向包括：数字艺术学、人工智能艺术、生态艺术疗愈与美育），协助相应教学和社会服务工作等；3、研究方向；1. 围绕团队在有机半导体与有机无机杂化半导体材料、新型光电器件、柔性电子等方面的研究方向，结合个人研究基础制定并实施博士后研究计划，独立开展样品制备、器件加工与性能表征等科研工作；持续跟踪T细胞免疫与治疗领域的前沿进展，为项目组研究方向提供前瞻性建议；1、岗位职责；主要研究方向包括但不限于；岗位职责；1、撰写课题组研究方向相关的高水平学术论文；2、参与课题组研究方向相关的科研课题申报、实施等工作",
-            "quote": "该岗位主要从事艺术学相关领域研究，研究方向包括：艺术史与艺术批评、艺术传播、艺术教育或新兴交叉学科相关领域研究（研究方向包括：数字艺术学、人工智能艺术、生态艺术疗愈与美育），协助相应教学和社会服务工作等；3、研究方向；1. 围绕团队在有机半导体与有机无机杂化半导体材料、新型光电器件、柔性电子等方面的研究方向，结合个人研究基础制定并实施博士后研究计划，独立开展样品制备、器件加工与性能表征等科研工作；持续跟踪T细胞免疫与治疗领域的前沿进展，为项目组研究方向提供前瞻性建议；1、岗位",
-            "observedAt": "2026-12-11T23:36:43+08:00"
+            "value": "该岗位主要从事艺术学相关领域研究，研究方向包括：艺术史与艺术批评、艺术传播、艺术教育或新兴交叉学科相关领域研究（研究方向包括：数字艺术学、人工智能艺术、生态艺术疗愈与美育），协助相应教学和社会服务工作等；3、研究方向；课题组研究方向为量子光学和量子信息，聚焦集成光量子信息技术、光量子计算、量子通信和量子传感等方面的理论和实验研究，承担多项国家、省和校级科研项目，科研任务重，需要招聘博士后协助完成科研项目并进一步发展课题组的研究队伍和研究能力；根据课题组研究方向发展需求，拟新增1名博士后；1. 围绕团队在有机半导体与有机无机杂化半导体材料、新型光电器件、柔性电子等方面的研究方向，结合个人研究基础制定并实施博士后研究计划，独立开展样品制备、器件加工与性能表征等科研工作；1、岗位职责；主要研究方向包括但不限于；岗位职责；1、撰写课题组研究方向相关的高水平学术论文；2、参与课题组研究方向相关的科研课题申报、实施等工作",
+            "quote": "该岗位主要从事艺术学相关领域研究，研究方向包括：艺术史与艺术批评、艺术传播、艺术教育或新兴交叉学科相关领域研究（研究方向包括：数字艺术学、人工智能艺术、生态艺术疗愈与美育），协助相应教学和社会服务工作等；3、研究方向；课题组研究方向为量子光学和量子信息，聚焦集成光量子信息技术、光量子计算、量子通信和量子传感等方面的理论和实验研究，承担多项国家、省和校级科研项目，科研任务重，需要招聘博士后协助完成科研项目并进一步发展课题组的研究队伍和研究能力；根据课题组研究方向发展需求，拟新增",
+            "observedAt": "2026-12-17T21:55:21+08:00"
           }
         },
         "uncertainties": [
@@ -127969,7 +127978,7 @@
           "deadline",
           "eligibility2027"
         ],
-        "identityHash": "2733ca6e027a710a8a49787d67650c56838cfa3f31ad6eee4947f82d103483cb"
+        "identityHash": "fe0a9fe391065bcd7264ed38df37bdba5829847f4b87f8497471f2eab2e7a0a9"
       },
       "cloudMonitor": {
         "checkedAt": "2026-12-09T19:52:18+08:00",
@@ -128171,6 +128180,70 @@
               "eligibility2027"
             ],
             "identityHash": "73bf54527535eab450cc5fea9cbdc9d11eb1d6f4d3cadf3b6f85153f49709114"
+          }
+        },
+        {
+          "at": "2026-12-17T21:55:21+08:00",
+          "changes": {
+            "requirements": {
+              "before": "该岗位主要从事艺术学相关领域研究，研究方向包括：艺术史与艺术批评、艺术传播、艺术教育或新兴交叉学科相关领域研究（研究方向包括：数字艺术学、人工智能艺术、生态艺术疗愈与美育），协助相应教学和社会服务工作等；3、研究方向；1. 围绕团队在有机半导体与有机无机杂化半导体材料、新型光电器件、柔性电子等方面的研究方向，结合个人研究基础制定并实施博士后研究计划，独立开展样品制备、器件加工与性能表征等科研工作；持续跟踪T细胞免疫与治疗领域的前沿进展，为项目组研究方向提供前瞻性建议；1、岗位职责；主要研究方向包括但不限于；岗位职责；1、撰写课题组研究方向相关的高水平学术论文；2、参与课题组研究方向相关的科研课题申报、实施等工作",
+              "after": "该岗位主要从事艺术学相关领域研究，研究方向包括：艺术史与艺术批评、艺术传播、艺术教育或新兴交叉学科相关领域研究（研究方向包括：数字艺术学、人工智能艺术、生态艺术疗愈与美育），协助相应教学和社会服务工作等；3、研究方向；课题组研究方向为量子光学和量子信息，聚焦集成光量子信息技术、光量子计算、量子通信和量子传感等方面的理论和实验研究，承担多项国家、省和校级科研项目，科研任务重，需要招聘博士后协助完成科研项目并进一步发展课题组的研究队伍和研究能力；根据课题组研究方向发展需求，拟新增1名博士后；1. 围绕团队在有机半导体与有机无机杂化半导体材料、新型光电器件、柔性电子等方面的研究方向，结合个人研究基础制定并实施博士后研究计划，独立开展样品制备、器件加工与性能表征等科研工作；1、岗位职责；主要研究方向包括但不限于；岗位职责；1、撰写课题组研究方向相关的高水平学术论文；2、参与课题组研究方向相关的科研课题申报、实施等工作"
+            },
+            "researchTags": {
+              "before": [
+                "工程",
+                "仿真",
+                "能源",
+                "数值模拟",
+                "力学"
+              ],
+              "after": [
+                "力学",
+                "工程",
+                "仿真",
+                "数值模拟"
+              ]
+            }
+          },
+          "sourceUrl": "https://rczp.nju.edu.cn//yjxlhbsh/trxl/index.html",
+          "previousEvidence": {
+            "url": "https://rczp.nju.edu.cn//yjxlhbsh/trxl/index.html",
+            "discoverySourceUrl": "https://rczp.nju.edu.cn/yjxlhbsh/trxl/index.html",
+            "sourceJobIds": [
+              "NA067",
+              "NA068"
+            ],
+            "textHash": "1749dbd8f539249a14bbccfd0f287898c15b35ee0a0a473317f6e8b38368313f",
+            "extractionVersion": "official_body_rules_v3",
+            "fields": {
+              "region": {
+                "value": "南京大学苏州校区（中国苏州）",
+                "quote": "工作地点：南京大学苏州校区（中国苏州）",
+                "observedAt": "2026-12-11T23:36:43+08:00"
+              },
+              "province": {
+                "value": "江苏",
+                "quote": "工作地点：南京大学苏州校区（中国苏州）",
+                "observedAt": "2026-12-11T23:36:43+08:00"
+              },
+              "education": {
+                "value": "已取得或即将取得大气科学、气候科学、地球系统科学、计算机科学或相关领域博士学位",
+                "quote": "已取得或即将取得大气科学、气候科学、地球系统科学、计算机科学或相关领域博士学位",
+                "observedAt": "2026-12-11T23:36:43+08:00"
+              },
+              "requirements": {
+                "value": "该岗位主要从事艺术学相关领域研究，研究方向包括：艺术史与艺术批评、艺术传播、艺术教育或新兴交叉学科相关领域研究（研究方向包括：数字艺术学、人工智能艺术、生态艺术疗愈与美育），协助相应教学和社会服务工作等；3、研究方向；1. 围绕团队在有机半导体与有机无机杂化半导体材料、新型光电器件、柔性电子等方面的研究方向，结合个人研究基础制定并实施博士后研究计划，独立开展样品制备、器件加工与性能表征等科研工作；持续跟踪T细胞免疫与治疗领域的前沿进展，为项目组研究方向提供前瞻性建议；1、岗位职责；主要研究方向包括但不限于；岗位职责；1、撰写课题组研究方向相关的高水平学术论文；2、参与课题组研究方向相关的科研课题申报、实施等工作",
+                "quote": "该岗位主要从事艺术学相关领域研究，研究方向包括：艺术史与艺术批评、艺术传播、艺术教育或新兴交叉学科相关领域研究（研究方向包括：数字艺术学、人工智能艺术、生态艺术疗愈与美育），协助相应教学和社会服务工作等；3、研究方向；1. 围绕团队在有机半导体与有机无机杂化半导体材料、新型光电器件、柔性电子等方面的研究方向，结合个人研究基础制定并实施博士后研究计划，独立开展样品制备、器件加工与性能表征等科研工作；持续跟踪T细胞免疫与治疗领域的前沿进展，为项目组研究方向提供前瞻性建议；1、岗位",
+                "observedAt": "2026-12-11T23:36:43+08:00"
+              }
+            },
+            "uncertainties": [
+              "organization",
+              "sourcePublishedAt",
+              "deadline",
+              "eligibility2027"
+            ],
+            "identityHash": "2733ca6e027a710a8a49787d67650c56838cfa3f31ad6eee4947f82d103483cb"
           }
         }
       ]
@@ -130873,7 +130946,7 @@
         "verifiedAt": null
       },
       "verifiedAt": "",
-      "sourceCheckedAt": "2026-12-12T22:59:56+08:00",
+      "sourceCheckedAt": "2026-12-17T21:55:21+08:00",
       "autoCollectedAt": "2026-11-21T15:36:29+08:00",
       "ingestionMode": "automatic",
       "ingestionMethod": "official_body_rules_v3",
@@ -130899,22 +130972,22 @@
           "region": {
             "value": "珠海校区，按照学校规定享受珠海校区补贴",
             "quote": "（四）工作地点为珠海校区，按照学校规定享受珠海校区补贴",
-            "observedAt": "2026-12-12T22:59:56+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           },
           "province": {
             "value": "广东",
             "quote": "（四）工作地点为珠海校区，按照学校规定享受珠海校区补贴",
-            "observedAt": "2026-12-12T22:59:56+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           },
           "requirements": {
             "value": "（五）符合相应岗位的招聘条件，具体详见附件《中山大学专业技术人员岗位职责和招聘条件说明表》（见附件1）；附件1-中山大学专业技术人员岗位职责和招聘条件说明表.pdf",
             "quote": "（五）符合相应岗位的招聘条件，具体详见附件《中山大学专业技术人员岗位职责和招聘条件说明表》（见附件1）；附件1-中山大学专业技术人员岗位职责和招聘条件说明表.pdf",
-            "observedAt": "2026-12-12T22:59:56+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           },
           "sourcePublishedAt": {
             "value": "2025-06-04",
             "quote": "发布日期：2025-06-04",
-            "observedAt": "2026-12-12T22:59:56+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           }
         },
         "uncertainties": [
@@ -130988,7 +131061,7 @@
         "verifiedAt": null
       },
       "verifiedAt": "",
-      "sourceCheckedAt": "2026-12-12T22:59:56+08:00",
+      "sourceCheckedAt": "2026-12-17T21:55:21+08:00",
       "autoCollectedAt": "2026-11-21T15:36:29+08:00",
       "ingestionMode": "automatic",
       "ingestionMethod": "official_body_rules_v3",
@@ -131014,22 +131087,22 @@
           "organization": {
             "value": "中山大学土木工程学院",
             "quote": "中山大学土木工程学院黄鹏副教授课题组诚聘博士后研究人员 | 中山大学土木工程学院",
-            "observedAt": "2026-12-12T22:59:56+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           },
           "education": {
             "value": "获得博士学位",
             "quote": "获得博士学位",
-            "observedAt": "2026-12-12T22:59:56+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           },
           "requirements": {
             "value": "一、研究方向与内容；在绿色基础设施研究方向围绕“城市水循环系统韧性提升”主题，开展“河流潜流带生态净水”、“海绵城市透水铺装”和“智慧水务”等方面研究，取得了一系列研究成果；四、应聘条件",
             "quote": "一、研究方向与内容；在绿色基础设施研究方向围绕“城市水循环系统韧性提升”主题，开展“河流潜流带生态净水”、“海绵城市透水铺装”和“智慧水务”等方面研究，取得了一系列研究成果；四、应聘条件",
-            "observedAt": "2026-12-12T22:59:56+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           },
           "sourcePublishedAt": {
             "value": "2025-07-20",
             "quote": "发布日期：2025-07-20",
-            "observedAt": "2026-12-12T22:59:56+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           }
         },
         "uncertainties": [
@@ -131324,7 +131397,7 @@
         "verifiedAt": null
       },
       "verifiedAt": "",
-      "sourceCheckedAt": "2026-12-12T22:59:56+08:00",
+      "sourceCheckedAt": "2026-12-17T21:55:21+08:00",
       "autoCollectedAt": "2026-11-21T15:36:29+08:00",
       "ingestionMode": "automatic",
       "ingestionMethod": "official_body_rules_v3",
@@ -131350,17 +131423,17 @@
           "organization": {
             "value": "中山大学土木工程学院",
             "quote": "中山大学土木工程学院全球招聘逸仙博士后 | 中山大学土木工程学院",
-            "observedAt": "2026-12-12T22:59:56+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           },
           "education": {
             "value": "须在国内外知名高校、研究机构获得博士学位",
             "quote": "须在国内外知名高校、研究机构获得博士学位",
-            "observedAt": "2026-12-12T22:59:56+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           },
           "sourcePublishedAt": {
             "value": "2024-04-17",
             "quote": "发布日期：2024-04-17",
-            "observedAt": "2026-12-12T22:59:56+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           }
         },
         "uncertainties": [
@@ -131432,7 +131505,7 @@
         "verifiedAt": null
       },
       "verifiedAt": "",
-      "sourceCheckedAt": "2026-12-12T22:59:56+08:00",
+      "sourceCheckedAt": "2026-12-17T21:55:21+08:00",
       "autoCollectedAt": "2026-11-21T15:36:29+08:00",
       "ingestionMode": "automatic",
       "ingestionMethod": "official_body_rules_v3",
@@ -131458,37 +131531,37 @@
           "organization": {
             "value": "江苏省地质调查研究院",
             "quote": "江苏省地质调查研究院2027年度博士后研究人员招收公告",
-            "observedAt": "2026-12-12T22:59:56+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           },
           "region": {
             "value": "南京市",
             "quote": "工作地点：南京市",
-            "observedAt": "2026-12-12T22:59:56+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           },
           "province": {
             "value": "江苏",
             "quote": "工作地点：南京市",
-            "observedAt": "2026-12-12T22:59:56+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           },
           "education": {
             "value": "须于2027年12月31日前取得博士研究生学历及博士学位",
             "quote": "须于2027年12月31日前取得博士研究生学历及博士学位",
-            "observedAt": "2026-12-12T22:59:56+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           },
           "requirements": {
             "value": "6.个人进站研究规划与我院重点科研课题、核心研究方向高度契合，能够有效支撑我院科研项目落地与技术创新",
             "quote": "6.个人进站研究规划与我院重点科研课题、核心研究方向高度契合，能够有效支撑我院科研项目落地与技术创新",
-            "observedAt": "2026-12-12T22:59:56+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           },
           "eligibility2027": {
             "value": "2.须于2027年12月31日前取得博士研究生学历及博士学位",
             "quote": "2.须于2027年12月31日前取得博士研究生学历及博士学位",
-            "observedAt": "2026-12-12T22:59:56+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           },
           "sourcePublishedAt": {
             "value": "2026-11-11",
             "quote": "发布时间：2026-11-11",
-            "observedAt": "2026-12-12T22:59:56+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           }
         },
         "uncertainties": [
@@ -131558,7 +131631,7 @@
         "verifiedAt": null
       },
       "verifiedAt": "",
-      "sourceCheckedAt": "2026-12-12T22:59:56+08:00",
+      "sourceCheckedAt": "2026-12-17T21:55:21+08:00",
       "autoCollectedAt": "2026-11-21T15:36:29+08:00",
       "ingestionMode": "automatic",
       "ingestionMethod": "official_body_rules_v3",
@@ -131584,37 +131657,37 @@
           "organization": {
             "value": "江苏省地质调查研究院",
             "quote": "江苏省地质调查研究院2027年度博士后研究人员招收公告",
-            "observedAt": "2026-12-12T22:59:56+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           },
           "region": {
             "value": "南京市",
             "quote": "工作地点：南京市",
-            "observedAt": "2026-12-12T22:59:56+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           },
           "province": {
             "value": "江苏",
             "quote": "工作地点：南京市",
-            "observedAt": "2026-12-12T22:59:56+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           },
           "education": {
             "value": "须于2027年12月31日前取得博士研究生学历及博士学位",
             "quote": "须于2027年12月31日前取得博士研究生学历及博士学位",
-            "observedAt": "2026-12-12T22:59:56+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           },
           "requirements": {
             "value": "6. 个人进站研究规划与我院重点科研课题、核心研究方向高度契合，能够有效支撑我院科研项目落地与技术创新",
             "quote": "6. 个人进站研究规划与我院重点科研课题、核心研究方向高度契合，能够有效支撑我院科研项目落地与技术创新",
-            "observedAt": "2026-12-12T22:59:56+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           },
           "eligibility2027": {
             "value": "2. 须于2027年12月31日前取得博士研究生学历及博士学位",
             "quote": "2. 须于2027年12月31日前取得博士研究生学历及博士学位",
-            "observedAt": "2026-12-12T22:59:56+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           },
           "sourcePublishedAt": {
             "value": "2026-11-10",
             "quote": "发布时间：2026-11-10",
-            "observedAt": "2026-12-12T22:59:56+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           }
         },
         "uncertainties": [
@@ -131682,7 +131755,7 @@
         "verifiedAt": null
       },
       "verifiedAt": "",
-      "sourceCheckedAt": "2026-12-12T22:59:56+08:00",
+      "sourceCheckedAt": "2026-12-17T21:55:21+08:00",
       "autoCollectedAt": "2026-11-21T15:36:29+08:00",
       "ingestionMode": "automatic",
       "ingestionMethod": "official_body_rules_v3",
@@ -131708,12 +131781,12 @@
           "organization": {
             "value": "长安大学",
             "quote": "长安大学2027年专职辅导员招聘公告",
-            "observedAt": "2026-12-12T22:59:56+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           },
           "eligibility2027": {
             "value": "4.应届毕业（出站）时间：硕士研究生、博士研究生于2026年9月1日至2027年8月31日期间取得学历、学位证书，非定向出站博士后应未办理出站调动手续且于2027年8月31日前出站",
             "quote": "4.应届毕业（出站）时间：硕士研究生、博士研究生于2026年9月1日至2027年8月31日期间取得学历、学位证书，非定向出站博士后应未办理出站调动手续且于2027年8月31日前出站",
-            "observedAt": "2026-12-12T22:59:56+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           }
         },
         "uncertainties": [
@@ -136403,7 +136476,7 @@
         "verifiedAt": null
       },
       "verifiedAt": "",
-      "sourceCheckedAt": "2026-12-11T23:36:43+08:00",
+      "sourceCheckedAt": "2026-12-17T21:55:21+08:00",
       "autoCollectedAt": "2026-11-27T16:57:08+08:00",
       "ingestionMode": "automatic",
       "ingestionMethod": "official_body_rules_v3",
@@ -136423,23 +136496,23 @@
         "sourceJobIds": [
           "AUTO-d54b2697d200d49f"
         ],
-        "textHash": "935b32cd8367492ef7b227fcae031a5d4eed39d4ffdd3bb56ea1e1a917e78789",
+        "textHash": "d711fccb421313d8b83bf0af5f41e60c7e70a14e727b59976ff3c531e0eec414",
         "extractionVersion": "official_body_rules_v3",
         "fields": {
           "organization": {
             "value": "上海交通大学船舶海洋与建筑工程学院",
             "quote": "上海交通大学船舶海洋与建筑工程学院张宇课题组博士后招聘启事-上海交通大学船舶海洋与建筑工程学院",
-            "observedAt": "2026-12-11T23:36:43+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           },
           "education": {
             "value": "已获得博士学位，或已通过博士学位",
             "quote": "已获得博士学位，或已通过博士学位",
-            "observedAt": "2026-12-11T23:36:43+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           },
           "requirements": {
             "value": "2、研究方向包括水声工程、声学、声学材料、仿生机器人等；岗位职责",
             "quote": "2、研究方向包括水声工程、声学、声学材料、仿生机器人等；岗位职责",
-            "observedAt": "2026-12-11T23:36:43+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           }
         },
         "uncertainties": [
@@ -136513,7 +136586,7 @@
         "verifiedAt": null
       },
       "verifiedAt": "",
-      "sourceCheckedAt": "2026-12-11T23:36:43+08:00",
+      "sourceCheckedAt": "2026-12-17T21:55:21+08:00",
       "autoCollectedAt": "2026-11-28T16:18:14+08:00",
       "ingestionMode": "automatic",
       "ingestionMethod": "official_body_rules_v3",
@@ -136533,23 +136606,23 @@
         "sourceJobIds": [
           "AUTO-9d409fa028a7df69"
         ],
-        "textHash": "a04a4e6ac6819051c07f8e30cf897b3e556c87ceecb4aece0c04f5fac4aa632b",
+        "textHash": "cb9f08ce3d2f69b24c75541fdc1837f62d22218c6bf04b9ed0fcdf1b3f8bc4b8",
         "extractionVersion": "official_body_rules_v3",
         "fields": {
           "organization": {
             "value": "上海交通大学船舶海洋与建筑工程学院",
             "quote": "上海交通大学船舶海洋与建筑工程学院王德禹教授课题组博士后招聘启事-上海交通大学船舶海洋与建筑工程学院",
-            "observedAt": "2026-12-11T23:36:43+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           },
           "education": {
             "value": "已获得博士学位，或已通过博士学位",
             "quote": "已获得博士学位，或已通过博士学位",
-            "observedAt": "2026-12-11T23:36:43+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           },
           "requirements": {
             "value": "招聘研究方向：载荷反演、复合材料结构安全、流固耦合分析、结构非线性力学性能分析、变形场重构、拓扑优化、虚实融合、损伤识别等；岗位职责",
             "quote": "招聘研究方向：载荷反演、复合材料结构安全、流固耦合分析、结构非线性力学性能分析、变形场重构、拓扑优化、虚实融合、损伤识别等；岗位职责",
-            "observedAt": "2026-12-11T23:36:43+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           }
         },
         "uncertainties": [
@@ -137718,7 +137791,7 @@
         "verifiedAt": null
       },
       "verifiedAt": "",
-      "sourceCheckedAt": "2026-12-11T23:36:43+08:00",
+      "sourceCheckedAt": "2026-12-17T21:55:21+08:00",
       "autoCollectedAt": "2026-12-04T09:22:28+08:00",
       "ingestionMode": "automatic",
       "ingestionMethod": "official_body_rules_v3",
@@ -137738,23 +137811,23 @@
         "sourceJobIds": [
           "AUTO-db6facf60aee252e"
         ],
-        "textHash": "cea768baf73060a3a73389becb1faf83ad45cd7f0d6182056c67b099d4159757",
+        "textHash": "c7e2b29ca6b3bf0cfb6c87609ff0497d488ae70e1c28ae4018c723b269845e95",
         "extractionVersion": "official_body_rules_v3",
         "fields": {
           "organization": {
             "value": "上海交通大学船舶海洋与建筑工程学院",
             "quote": "上海交通大学船舶海洋与建筑工程学院张璐璐课题组博士后招聘启事-上海交通大学船舶海洋与建筑工程学院",
-            "observedAt": "2026-12-11T23:36:43+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           },
           "education": {
             "value": "已获得或即将获得博士学位",
             "quote": "已获得或即将获得博士学位",
-            "observedAt": "2026-12-11T23:36:43+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           },
           "requirements": {
             "value": "2、研究方向：地质灾害、海洋岩土工程、人工智能和传感技术在岩土工程中应用等；岗位职责",
             "quote": "2、研究方向：地质灾害、海洋岩土工程、人工智能和传感技术在岩土工程中应用等；岗位职责",
-            "observedAt": "2026-12-11T23:36:43+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           }
         },
         "uncertainties": [
@@ -137826,7 +137899,7 @@
         "verifiedAt": null
       },
       "verifiedAt": "",
-      "sourceCheckedAt": "2026-12-11T23:36:43+08:00",
+      "sourceCheckedAt": "2026-12-17T21:55:21+08:00",
       "autoCollectedAt": "2026-12-04T09:22:28+08:00",
       "ingestionMode": "automatic",
       "ingestionMethod": "official_body_rules_v3",
@@ -137852,17 +137925,17 @@
           "education": {
             "value": "已获得博士学位，或应届博士毕业生（进站前须取得博士学位",
             "quote": "已获得博士学位，或应届博士毕业生（进站前须取得博士学位",
-            "observedAt": "2026-12-11T23:36:43+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           },
           "requirements": {
             "value": "各单位具体招聘岗位、研究方向、任职要求、薪酬待遇及；2、已获得博士学位，或应届博士毕业生（进站前须取得博士学位），所学专业与招聘岗位需求匹配",
             "quote": "各单位具体招聘岗位、研究方向、任职要求、薪酬待遇及；2、已获得博士学位，或应届博士毕业生（进站前须取得博士学位），所学专业与招聘岗位需求匹配",
-            "observedAt": "2026-12-11T23:36:43+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           },
           "sourcePublishedAt": {
             "value": "2026-09-30",
             "quote": "发布时间：2026/9/30",
-            "observedAt": "2026-12-11T23:36:43+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           }
         },
         "uncertainties": [
@@ -137936,7 +138009,7 @@
         "verifiedAt": null
       },
       "verifiedAt": "",
-      "sourceCheckedAt": "2026-12-11T23:36:43+08:00",
+      "sourceCheckedAt": "2026-12-17T21:55:21+08:00",
       "autoCollectedAt": "2026-12-05T16:15:35+08:00",
       "ingestionMode": "automatic",
       "ingestionMethod": "official_body_rules_v3",
@@ -137956,23 +138029,23 @@
         "sourceJobIds": [
           "AUTO-1ef3f2be016c331a"
         ],
-        "textHash": "9271c3343d2e9a315397c26442f9c07f2135f2ec800a52c8d557e6100a6b3fc4",
+        "textHash": "9d86f79056df0e9fa746fa99b4afc1444c95666f759a260375623719c0e5b17b",
         "extractionVersion": "official_body_rules_v3",
         "fields": {
           "organization": {
             "value": "上海交通大学船舶海洋与建筑工程学院",
             "quote": "上海交通大学船舶海洋与建筑工程学院王嘉松课题组博士后招聘启事-上海交通大学船舶海洋与建筑工程学院",
-            "observedAt": "2026-12-11T23:36:43+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           },
           "education": {
             "value": "已获得博士学位，或已通过博士学位",
             "quote": "已获得博士学位，或已通过博士学位",
-            "observedAt": "2026-12-11T23:36:43+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           },
           "requirements": {
             "value": "3、研究方向：流固耦合力学、流致振动与控制、水动力学噪声、非线性力学分析、水槽/水池试验、数值计算等；岗位职责",
             "quote": "3、研究方向：流固耦合力学、流致振动与控制、水动力学噪声、非线性力学分析、水槽/水池试验、数值计算等；岗位职责",
-            "observedAt": "2026-12-11T23:36:43+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           }
         },
         "uncertainties": [
@@ -138043,7 +138116,7 @@
         "verifiedAt": null
       },
       "verifiedAt": "",
-      "sourceCheckedAt": "2026-12-11T23:36:43+08:00",
+      "sourceCheckedAt": "2026-12-17T21:55:21+08:00",
       "autoCollectedAt": "2026-12-05T16:15:35+08:00",
       "ingestionMode": "automatic",
       "ingestionMethod": "official_body_rules_v3",
@@ -138069,22 +138142,22 @@
           "organization": {
             "value": "上海交通大学化学化工学院",
             "quote": "上海交通大学化学化工学院麦亦勇教授招收博士后",
-            "observedAt": "2026-12-11T23:36:43+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           },
           "education": {
             "value": "具有博士学位",
             "quote": "具有博士学位",
-            "observedAt": "2026-12-11T23:36:43+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           },
           "requirements": {
             "value": "2、多孔材料、光学超材料、聚合物合成相关专业背景：有机/高分子合成、分子自组装、多孔材料等研究背景；岗位职责；5. 部分研究方向与德国德累斯顿工业大学/马普所冯新亮教授联合招聘，申请人有机会到德国从事博士后研究",
             "quote": "2、多孔材料、光学超材料、聚合物合成相关专业背景：有机/高分子合成、分子自组装、多孔材料等研究背景；岗位职责；5. 部分研究方向与德国德累斯顿工业大学/马普所冯新亮教授联合招聘，申请人有机会到德国从事博士后研究",
-            "observedAt": "2026-12-11T23:36:43+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           },
           "sourcePublishedAt": {
             "value": "2026-09-29",
             "quote": "发布时间：2026/9/29",
-            "observedAt": "2026-12-11T23:36:43+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           }
         },
         "uncertainties": [
@@ -138156,7 +138229,7 @@
         "verifiedAt": null
       },
       "verifiedAt": "",
-      "sourceCheckedAt": "2026-12-12T22:59:56+08:00",
+      "sourceCheckedAt": "2026-12-17T21:55:21+08:00",
       "autoCollectedAt": "2026-12-06T16:00:12+08:00",
       "ingestionMode": "automatic",
       "ingestionMethod": "official_body_rules_v3",
@@ -138176,18 +138249,18 @@
         "sourceJobIds": [
           "AUTO-e894ba5e4ac5da82"
         ],
-        "textHash": "179768f9836f0cb2c2bcb2f64da3432aab80c09d0803f4aaa4c65c4e77152958",
+        "textHash": "f85c9d8091398d7b22e0a6d0b518a1f8e7e570c5bc0b8d6bb12f50bf74d3d727",
         "extractionVersion": "official_body_rules_v3",
         "fields": {
           "organization": {
             "value": "上海交通大学船舶海洋与建筑工程学院",
             "quote": "上海交通大学船舶海洋与建筑工程学院赵敏课题组博士后招聘启事-上海交通大学船舶海洋与建筑工程学院",
-            "observedAt": "2026-12-12T22:59:56+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           },
           "requirements": {
             "value": "2、研究方向：水下机器人技术（总体设计、目标感知、自主导航、具身智能、集群规划与协同控制等）领域；岗位职责",
             "quote": "2、研究方向：水下机器人技术（总体设计、目标感知、自主导航、具身智能、集群规划与协同控制等）领域；岗位职责",
-            "observedAt": "2026-12-12T22:59:56+08:00"
+            "observedAt": "2026-12-17T21:55:21+08:00"
           }
         },
         "uncertainties": [
@@ -157215,7 +157288,7 @@
       "eligibility2027": "尚未核验，不代表2027届可投",
       "sourceKind": "same_host_link_from_recorded_official_source",
       "notes": "仅发现链接；未读取候选正文，未确认新发日期、现有名额、岗位资格或单位性质。",
-      "lastDetailAttemptAt": "2026-12-11T23:36:43+08:00",
+      "lastDetailAttemptAt": "2026-12-17T21:55:21+08:00",
       "lastDetailError": "fetch_failed_or_untrusted_redirect"
     },
     {
@@ -157233,7 +157306,7 @@
       "eligibility2027": "尚未核验，不代表2027届可投",
       "sourceKind": "same_host_link_from_recorded_official_source",
       "notes": "仅发现链接；未读取候选正文，未确认新发日期、现有名额、岗位资格或单位性质。",
-      "lastDetailAttemptAt": "2026-12-11T23:36:43+08:00",
+      "lastDetailAttemptAt": "2026-12-17T21:55:21+08:00",
       "lastDetailError": "fetch_failed_or_untrusted_redirect"
     },
     {
@@ -157502,7 +157575,7 @@
       "eligibility2027": "尚未核验，不代表2027届可投",
       "sourceKind": "same_host_link_from_recorded_official_source",
       "notes": "仅发现链接；未读取候选正文，未确认新发日期、现有名额、岗位资格或单位性质。",
-      "lastDetailAttemptAt": "2026-12-11T23:36:43+08:00",
+      "lastDetailAttemptAt": "2026-12-17T21:55:21+08:00",
       "lastDetailError": "fetch_failed_or_untrusted_redirect"
     },
     {
@@ -157520,7 +157593,7 @@
       "eligibility2027": "尚未核验，不代表2027届可投",
       "sourceKind": "same_host_link_from_recorded_official_source",
       "notes": "仅发现链接；未读取候选正文，未确认新发日期、现有名额、岗位资格或单位性质。",
-      "lastDetailAttemptAt": "2026-12-11T23:36:43+08:00",
+      "lastDetailAttemptAt": "2026-12-17T21:55:21+08:00",
       "lastDetailError": "fetch_failed_or_untrusted_redirect"
     },
     {
@@ -157538,7 +157611,7 @@
       "eligibility2027": "尚未核验，不代表2027届可投",
       "sourceKind": "same_host_link_from_recorded_official_source",
       "notes": "仅发现链接；未读取候选正文，未确认新发日期、现有名额、岗位资格或单位性质。",
-      "lastDetailAttemptAt": "2026-12-11T23:36:43+08:00",
+      "lastDetailAttemptAt": "2026-12-17T21:55:21+08:00",
       "lastDetailError": "fetch_failed_or_untrusted_redirect"
     },
     {
@@ -157598,7 +157671,7 @@
       "eligibility2027": "尚未核验，不代表2027届可投",
       "sourceKind": "same_host_link_from_recorded_official_source",
       "notes": "仅发现链接；未读取候选正文，未确认新发日期、现有名额、岗位资格或单位性质。",
-      "lastDetailAttemptAt": "2026-12-11T23:36:43+08:00",
+      "lastDetailAttemptAt": "2026-12-17T21:55:21+08:00",
       "lastDetailError": "fetch_failed_or_untrusted_redirect"
     },
     {
@@ -160868,83 +160941,37 @@
   "cloudUpdate": {
     "success": true,
     "completed": true,
-    "updatedAt": "2026-12-17T14:24:57+08:00",
-    "checkedAt": "2026-12-17T14:24:57+08:00",
+    "updatedAt": "2026-12-17T21:55:21+08:00",
+    "checkedAt": "2026-12-17T21:55:21+08:00",
     "timezone": "Asia/Shanghai",
-    "checked": 120,
-    "successful": 77,
-    "failed": 43,
-    "changed": 24,
+    "checked": 24,
+    "successful": 16,
+    "failed": 8,
+    "changed": 5,
     "newCandidates": 0,
-    "archivedCandidates": 1,
+    "archivedCandidates": 0,
     "candidateFilterVersion": "title-relevance-v2",
     "expired": 0,
-    "provinceCursor": 24,
+    "provinceCursor": 36,
     "provincesChecked": [
-      "上海",
-      "云南",
-      "云南、四川、贵州、重庆、西藏、新疆、青海、甘肃、陕西、山西、吉林、黑龙江等",
-      "云南及全国",
-      "全国",
-      "全国、浙江",
-      "内蒙古",
-      "北京",
-      "北京、天津、湖南、内蒙古",
-      "北京、江苏及全国",
-      "吉林",
-      "四川",
-      "四川、北京",
-      "四川、湖北、重庆、陕西、西藏、新疆",
-      "四川、重庆、贵州、云南及全国",
-      "四川及全国",
-      "天津",
-      "天津/北京",
-      "天津、河北、上海、浙江、四川",
-      "天津、辽宁、江苏、山东、福建等",
-      "宁夏",
-      "安徽",
-      "山东",
-      "山东、北京、江苏、湖南",
+      "山东、海南、福建",
+      "山西",
+      "山西、内蒙古、北京、天津、河北、湖南、广东等",
       "广东",
+      "广东、北京、上海、重庆、湖北、陕西等",
+      "广东、四川",
+      "广东、江苏、北京、上海、河南",
+      "广东、重庆、湖南、湖北、广西、海南、陕西",
+      "广东等",
       "广西",
       "待确认",
       "新疆",
-      "新疆、山东",
-      "新疆、青海、宁夏、甘肃、黑龙江、吉林、辽宁、河北、陕西、四川、天津",
       "未知",
-      "江苏",
-      "江苏、安徽、江西",
-      "江西",
-      "河北",
-      "河南",
       "浙江",
-      "海南",
-      "湖北",
-      "湖北、上海、广东、四川、天津、陕西、云南",
-      "湖北等",
-      "湖南",
-      "湖南、山西、广东、天津、河北、江西、江苏",
-      "湖南、广东、上海",
-      "湖南及全国/海外项目",
-      "甘肃",
-      "甘肃、辽宁、山东、浙江、江苏、海南",
-      "福建",
-      "贵州",
-      "贵州、四川、湖北、江苏及全国",
-      "辽宁",
-      "辽宁、北京、上海、广东、陕西、四川、湖北",
-      "重庆",
-      "陕西",
-      "陕西、甘肃、新疆",
-      "陕西及全国",
-      "青海",
-      "黑龙江",
-      "黑龙江/河北",
-      "黑龙江、内蒙古、北京、河北",
-      "黑龙江、新疆、陕西、广东"
+      "陕西"
     ],
     "limitReached": false,
-    "maxPages": 120,
+    "maxPages": 24,
     "urlState": {
       "https://civileng.tongji.edu.cn/18061/list.htm": {
         "checkedAt": "2026-12-10T22:46:10+08:00",
@@ -161115,21 +161142,21 @@
         "bodyFetched": true
       },
       "https://www.chng.com.cn/detail_zpxx/-/article/YjJqG0pRRQU6/v/1325989.html": {
-        "checkedAt": "2026-12-14T22:44:52+08:00",
+        "checkedAt": "2026-12-17T21:55:21+08:00",
         "textHash": "8bd82e1e2d7016077fbde69bd79c285fd64923755b58490d82e1c7706dbaa7ce",
         "characters": 1012,
         "httpStatus": null,
         "bodyFetched": false
       },
       "https://mkzn.tyut.edu.cn/info/1021/1832.htm": {
-        "checkedAt": "2026-12-16T03:45:49+08:00",
-        "textHash": "d07fce5445eeef53a785807618fafc865cce9d3ad2846a7ce3b1365e17662ae7",
-        "characters": 2737,
+        "checkedAt": "2026-12-17T21:55:21+08:00",
+        "textHash": "44a7ba6598363e86ed02d8468278220ca4202a773e37cc2f647227e4c6647060",
+        "characters": 2741,
         "httpStatus": 200,
         "bodyFetched": true
       },
       "https://3y.nuc.edu.cn/info/1553/20108.htm": {
-        "checkedAt": "2026-12-16T03:45:49+08:00",
+        "checkedAt": "2026-12-17T21:55:21+08:00",
         "textHash": "0b1be501a9cc1bfb7d7d765c1460a054ea3d9ee13d5f315cf5d5d290bea5887f",
         "characters": 4289,
         "httpStatus": 200,
@@ -161143,21 +161170,21 @@
         "bodyFetched": true
       },
       "https://career.csu.edu.cn/campus/view/id/590707": {
-        "checkedAt": "2026-12-14T22:44:52+08:00",
+        "checkedAt": "2026-12-17T21:55:21+08:00",
         "textHash": "ba0ec4726f4b6809e6dca9f84b49dae03dc293e9b8dddc9a356114bac3b5d23e",
         "characters": 492,
         "httpStatus": 200,
         "bodyFetched": true
       },
       "https://career.nankai.edu.cn/company/index/id/35624.html": {
-        "checkedAt": "2026-12-14T22:44:52+08:00",
+        "checkedAt": "2026-12-17T21:55:21+08:00",
         "textHash": "def0fe8f696bbf42fdb59861daf6c5d883e266020d6434987d4c2fe6ec18a0cb",
         "characters": 763,
         "httpStatus": 200,
         "bodyFetched": true
       },
       "https://career.hebut.edu.cn/recruitment/content/type/2/id/5379.html": {
-        "checkedAt": "2026-12-14T22:44:52+08:00",
+        "checkedAt": "2026-12-17T21:55:21+08:00",
         "textHash": "e0175bce7672f406066d7650bf69b768be9d46337f92db2e3cdbd4ada41702e3",
         "characters": 3864,
         "httpStatus": 403,
@@ -161185,7 +161212,7 @@
         "bodyFetched": true
       },
       "https://www.hubwd.com/upload/2026/1002/2106001352101597184.docx": {
-        "checkedAt": "2026-12-16T03:45:49+08:00",
+        "checkedAt": "2026-12-17T21:55:21+08:00",
         "textHash": null,
         "characters": null,
         "httpStatus": 200,
@@ -161367,7 +161394,7 @@
         "bodyFetched": false
       },
       "https://rst.xinjiang.gov.cn/xjrst/c112746/202611/313dbbdd7f354ac58590f0c249f751e3/files/1.%E9%80%89%E8%B0%83%E9%AB%98%E6%A0%A1%E8%8C%83%E5%9B%B4.doc": {
-        "checkedAt": "2026-12-10T22:46:10+08:00",
+        "checkedAt": "2026-12-17T21:55:21+08:00",
         "textHash": null,
         "characters": null,
         "httpStatus": 200,
@@ -162109,7 +162136,7 @@
         "bodyFetched": true
       },
       "https://gdadri.zhiye.com/": {
-        "checkedAt": "2026-12-12T22:59:56+08:00",
+        "checkedAt": "2026-12-17T21:55:21+08:00",
         "textHash": "9743d1057f25ed131b4e60f74029b647adc6d1cd6eec0aebde71d0133190c564",
         "characters": 5,
         "httpStatus": 200,
@@ -162123,7 +162150,7 @@
         "bodyFetched": false
       },
       "https://www.iguopin.com/company?id=10685374849647460": {
-        "checkedAt": "2026-12-10T22:46:10+08:00",
+        "checkedAt": "2026-12-17T21:55:21+08:00",
         "textHash": "c325e198a837ed1767e4effc91640d8d18e07a9818d33c925782ac7acc450325",
         "characters": 2,
         "httpStatus": 200,
@@ -162886,7 +162913,7 @@
         "bodyFetched": true
       },
       "https://careers.oppo.com/campus": {
-        "checkedAt": "2026-12-13T21:45:39+08:00",
+        "checkedAt": "2026-12-17T21:55:21+08:00",
         "textHash": "0b17e860e45f3111ada6afe7ce6e44f0ab2d298620667069672f440e34e464c8",
         "characters": 21,
         "httpStatus": 200,
@@ -163208,8 +163235,8 @@
         "bodyFetched": true
       },
       "https://job.hdu.edu.cn/campus/view?id=10055": {
-        "checkedAt": "2026-12-09T19:52:18+08:00",
-        "textHash": "666883969a858ef3fe2227490e71e92873e69a6e4ef13f0d168b44620d12903a",
+        "checkedAt": "2026-12-17T21:55:21+08:00",
+        "textHash": "48eb4965433e20b2ea26b925ffc1d662265a1d9dac1aa2ed48c9709fbce5e7b3",
         "characters": 552,
         "httpStatus": 200,
         "bodyFetched": true
@@ -165182,14 +165209,14 @@
         "bodyFetched": true
       },
       "https://www.fenbi.com/page/exam-information-detail/469103817022464": {
-        "checkedAt": "2026-12-08T19:09:54+08:00",
+        "checkedAt": "2026-12-17T21:55:21+08:00",
         "textHash": "252da364bf80300f0542e480b27abd9ab0fcccf51d597b5e4ae59c6706524eac",
         "characters": 620,
         "httpStatus": 200,
         "bodyFetched": true
       },
       "https://www.fpi-inc.com/ab_join.html": {
-        "checkedAt": "2026-12-08T19:09:54+08:00",
+        "checkedAt": "2026-12-17T21:55:21+08:00",
         "textHash": "10065155100d381cd740dc598c37badac6d3b6a35f0f54283f4b54d8951cf120",
         "characters": 2166,
         "httpStatus": 200,
@@ -165203,28 +165230,28 @@
         "bodyFetched": true
       },
       "https://www.gaoxiaojob.com/announcement/detail/178039.html": {
-        "checkedAt": "2026-12-08T19:09:54+08:00",
-        "textHash": "d8c16fcd0efe45876432726b523e81a33bda0a34d60d80126d4570e9866fe080",
-        "characters": 4940,
+        "checkedAt": "2026-12-17T21:55:21+08:00",
+        "textHash": "f7aee4bfe8a8044b5356b3b8146dccbffd9429eb84774eb88789975d7c716e89",
+        "characters": 4944,
         "httpStatus": 200,
         "bodyFetched": true
       },
       "https://www.gaoxiaojob.com/announcement/detail/384100.html": {
-        "checkedAt": "2026-12-08T19:09:54+08:00",
-        "textHash": "80408c0325ebff544f8ac37240803725c184bb28f67e16484f4e217fb0119361",
+        "checkedAt": "2026-12-17T21:55:21+08:00",
+        "textHash": "6d9c8491320b04a2e51ff9fc7563fb5459b28c3b668fa7f41dccc6517b472349",
         "characters": 8305,
         "httpStatus": 200,
         "bodyFetched": true
       },
       "https://www.gaoxiaojob.com/announcement/detail/422420.html": {
-        "checkedAt": "2026-12-08T19:09:54+08:00",
-        "textHash": "e4a158306683b51d9d6fbc9d5550a78dbd4ff28e1291c855f8e3a3cf7173d73b",
-        "characters": 4590,
+        "checkedAt": "2026-12-17T21:55:21+08:00",
+        "textHash": "1963b95bb4cde27236472b15284bc1160a5bc765041783c571581fbdea22168f",
+        "characters": 4564,
         "httpStatus": 200,
         "bodyFetched": true
       },
       "https://www.gbstech.cn/join": {
-        "checkedAt": "2026-12-08T19:09:54+08:00",
+        "checkedAt": "2026-12-17T21:55:21+08:00",
         "textHash": "636afe228dc2d0abcba9f244b3a9d83ecf748f5655ac13033f1f733f3f04186f",
         "characters": 3978,
         "httpStatus": 200,
@@ -165238,7 +165265,7 @@
         "bodyFetched": true
       },
       "https://www.hzcctech.com/JoinUs/index.aspx": {
-        "checkedAt": "2026-12-08T19:09:54+08:00",
+        "checkedAt": "2026-12-17T21:55:21+08:00",
         "textHash": "dd5facad3a3ac96c53ad5e8cce851da4405150dc7d9abac7e3bb8d79f7edd8a7",
         "characters": 631,
         "httpStatus": 200,
@@ -165497,7 +165524,7 @@
         "bodyFetched": true
       },
       "https://www.fheb.cn/html/renliziyuan/rczp//2021/xyzp_1227/4774.shtml": {
-        "checkedAt": "2026-12-08T19:09:54+08:00",
+        "checkedAt": "2026-12-17T21:55:21+08:00",
         "textHash": "33cc8471c3598b1bdd5e820648da95d1065fac176c458dd06f2de0f85bc29ee3",
         "characters": 1545,
         "httpStatus": 200,
@@ -166788,11 +166815,11 @@
     "scope": "自动读取官方招聘正文并直接入库；不确定字段保留未知，不据此认定本人资格、论文等级或人才档次，不刷新原人工核验日期。",
     "maxDetailPages": 30,
     "autoAdded": 0,
-    "autoUpdated": 0,
-    "autoArchived": 1,
+    "autoUpdated": 1,
+    "autoArchived": 0,
     "pendingDetails": 54,
     "detailChecked": 30,
-    "detailSuccessful": 11,
+    "detailSuccessful": 18,
     "detailState": {
       "http://hr.cumt.edu.cn/bshgl/shfw.htm": {
         "attemptedAt": "2026-11-20T14:46:18+08:00"
@@ -166886,16 +166913,16 @@
         "successfulAt": "2026-12-17T14:24:57+08:00"
       },
       "https://hr.cumt.edu.cn/info/1026/4346.htm": {
-        "attemptedAt": "2026-12-11T23:36:43+08:00",
+        "attemptedAt": "2026-12-17T21:55:21+08:00",
         "attemptedVersion": "official_body_rules_v3",
         "attemptedFromVersion": "official_body_rules_v3",
-        "successfulAt": "2026-12-11T23:36:43+08:00"
+        "successfulAt": "2026-12-17T21:55:21+08:00"
       },
       "https://hr.cumt.edu.cn/info/1026/4348.htm": {
-        "attemptedAt": "2026-12-11T23:36:43+08:00",
+        "attemptedAt": "2026-12-17T21:55:21+08:00",
         "attemptedVersion": "official_body_rules_v3",
         "attemptedFromVersion": "official_body_rules_v3",
-        "successfulAt": "2026-12-11T23:36:43+08:00"
+        "successfulAt": "2026-12-17T21:55:21+08:00"
       },
       "https://hr.cumt.edu.cn/info/1027/4161.htm": {
         "attemptedAt": "2026-11-20T14:46:18+08:00"
@@ -167049,10 +167076,9 @@
         "attemptedFromVersion": null
       },
       "https://rsc.xauat.edu.cn/info/1275/1928.htm": {
-        "attemptedAt": "2026-12-11T23:36:43+08:00",
+        "attemptedAt": "2026-12-17T21:55:21+08:00",
         "attemptedVersion": "official_body_rules_v3",
-        "attemptedFromVersion": "official_body_rules_v3",
-        "successfulAt": "2026-12-11T23:36:43+08:00"
+        "attemptedFromVersion": "official_body_rules_v3"
       },
       "https://rsc.xauat.edu.cn/info/1275/1985.htm": {
         "attemptedAt": "2026-11-20T15:01:36+08:00",
@@ -167065,10 +167091,9 @@
         "attemptedFromVersion": null
       },
       "https://www.cccc-cgc.com/rcjs/zpxx/202210/t20221031_243568.html": {
-        "attemptedAt": "2026-12-11T23:36:43+08:00",
+        "attemptedAt": "2026-12-17T21:55:21+08:00",
         "attemptedVersion": "official_body_rules_v3",
-        "attemptedFromVersion": "official_body_rules_v3",
-        "successfulAt": "2026-12-11T23:36:43+08:00"
+        "attemptedFromVersion": "official_body_rules_v3"
       },
       "https://www.eitech.edu.cn/2026/0107/c409a3965/page.htm": {
         "attemptedAt": "2026-11-20T15:01:36+08:00",
@@ -167105,7 +167130,7 @@
         "successfulAt": "2026-12-12T22:59:56+08:00"
       },
       "https://zpxt.tyut.edu.cn/newszpw/show-1165.aspx": {
-        "attemptedAt": "2026-12-11T23:36:43+08:00",
+        "attemptedAt": "2026-12-17T21:55:21+08:00",
         "attemptedVersion": "official_body_rules_v3",
         "attemptedFromVersion": null
       },
@@ -167116,12 +167141,12 @@
         "successfulAt": "2026-12-12T22:59:56+08:00"
       },
       "https://zpxt.tyut.edu.cn/newszpw/show-1159.aspx": {
-        "attemptedAt": "2026-12-11T23:36:43+08:00",
+        "attemptedAt": "2026-12-17T21:55:21+08:00",
         "attemptedVersion": "official_body_rules_v3",
         "attemptedFromVersion": null
       },
       "https://career.hebut.edu.cn/home/recruitment/content/type/2/id/5223.html": {
-        "attemptedAt": "2026-12-11T23:36:43+08:00",
+        "attemptedAt": "2026-12-17T21:55:21+08:00",
         "attemptedVersion": "official_body_rules_v3",
         "attemptedFromVersion": null
       },
@@ -167136,17 +167161,17 @@
         "attemptedFromVersion": null
       },
       "https://career.hebut.edu.cn/home/correcruit/content/id/73705.html": {
-        "attemptedAt": "2026-12-11T23:36:43+08:00",
+        "attemptedAt": "2026-12-17T21:55:21+08:00",
         "attemptedVersion": "official_body_rules_v3",
         "attemptedFromVersion": null
       },
       "https://career.hebut.edu.cn/home/recruitment/content/type/2/id/4616.html": {
-        "attemptedAt": "2026-12-11T23:36:43+08:00",
+        "attemptedAt": "2026-12-17T21:55:21+08:00",
         "attemptedVersion": "official_body_rules_v3",
         "attemptedFromVersion": null
       },
       "https://career.hebut.edu.cn/home/recruitment/content/type/2/id/5052.html": {
-        "attemptedAt": "2026-12-11T23:36:43+08:00",
+        "attemptedAt": "2026-12-17T21:55:21+08:00",
         "attemptedVersion": "official_body_rules_v3",
         "attemptedFromVersion": null
       },
@@ -167378,16 +167403,16 @@
         "attemptedFromVersion": null
       },
       "https://naoce.sjtu.edu.cn/bshou/14439.html": {
-        "attemptedAt": "2026-12-11T23:36:43+08:00",
+        "attemptedAt": "2026-12-17T21:55:21+08:00",
         "attemptedVersion": "official_body_rules_v3",
         "attemptedFromVersion": "official_body_rules_v3",
-        "successfulAt": "2026-12-11T23:36:43+08:00"
+        "successfulAt": "2026-12-17T21:55:21+08:00"
       },
       "https://naoce.sjtu.edu.cn/bshou/15326.html": {
-        "attemptedAt": "2026-12-11T23:36:43+08:00",
+        "attemptedAt": "2026-12-17T21:55:21+08:00",
         "attemptedVersion": "official_body_rules_v3",
         "attemptedFromVersion": "official_body_rules_v3",
-        "successfulAt": "2026-12-11T23:36:43+08:00"
+        "successfulAt": "2026-12-17T21:55:21+08:00"
       },
       "https://rczp.nju.edu.cn//sy/gggs/hdgg/20251113/i352638.html": {
         "attemptedAt": "2026-11-20T15:17:18+08:00",
@@ -167415,10 +167440,10 @@
         "attemptedFromVersion": null
       },
       "https://rczp.nju.edu.cn//yjxlhbsh/trxl/index.html": {
-        "attemptedAt": "2026-12-11T23:36:43+08:00",
+        "attemptedAt": "2026-12-17T21:55:21+08:00",
         "attemptedVersion": "official_body_rules_v3",
         "attemptedFromVersion": "official_body_rules_v3",
-        "successfulAt": "2026-12-11T23:36:43+08:00"
+        "successfulAt": "2026-12-17T21:55:21+08:00"
       },
       "https://rlzyb.cug.edu.cn/bshgz/bshjj.htm": {
         "attemptedAt": "2026-11-20T15:17:18+08:00",
@@ -167436,16 +167461,14 @@
         "attemptedFromVersion": null
       },
       "https://rsc.xauat.edu.cn/info/1275/1931.htm": {
-        "attemptedAt": "2026-12-11T23:36:43+08:00",
+        "attemptedAt": "2026-12-17T21:55:21+08:00",
         "attemptedVersion": "official_body_rules_v3",
-        "attemptedFromVersion": "official_body_rules_v3",
-        "successfulAt": "2026-12-11T23:36:43+08:00"
+        "attemptedFromVersion": "official_body_rules_v3"
       },
       "https://rsc.xauat.edu.cn/info/1275/1932.htm": {
-        "attemptedAt": "2026-12-11T23:36:43+08:00",
+        "attemptedAt": "2026-12-17T21:55:21+08:00",
         "attemptedVersion": "official_body_rules_v3",
-        "attemptedFromVersion": "official_body_rules_v3",
-        "successfulAt": "2026-12-11T23:36:43+08:00"
+        "attemptedFromVersion": "official_body_rules_v3"
       },
       "https://rsc.xauat.edu.cn/info/1275/1933.htm": {
         "attemptedAt": "2026-11-20T15:17:18+08:00",
@@ -167453,16 +167476,14 @@
         "attemptedFromVersion": null
       },
       "https://rsc.xauat.edu.cn/info/1275/1934.htm": {
-        "attemptedAt": "2026-12-11T23:36:43+08:00",
+        "attemptedAt": "2026-12-17T21:55:21+08:00",
         "attemptedVersion": "official_body_rules_v3",
-        "attemptedFromVersion": "official_body_rules_v3",
-        "successfulAt": "2026-12-11T23:36:43+08:00"
+        "attemptedFromVersion": "official_body_rules_v3"
       },
       "https://rsc.xauat.edu.cn/info/1275/1984.htm": {
-        "attemptedAt": "2026-12-11T23:36:43+08:00",
+        "attemptedAt": "2026-12-17T21:55:21+08:00",
         "attemptedVersion": "official_body_rules_v3",
-        "attemptedFromVersion": "official_body_rules_v3",
-        "successfulAt": "2026-12-11T23:36:43+08:00"
+        "attemptedFromVersion": "official_body_rules_v3"
       },
       "https://rsc.xauat.edu.cn/info/1275/2168.htm": {
         "attemptedAt": "2026-12-12T22:59:56+08:00",
@@ -167730,16 +167751,16 @@
         "successfulAt": "2026-12-16T03:45:49+08:00"
       },
       "https://civil.sysu.edu.cn/article/2761": {
-        "attemptedAt": "2026-12-12T22:59:56+08:00",
+        "attemptedAt": "2026-12-17T21:55:21+08:00",
         "attemptedVersion": "official_body_rules_v3",
         "attemptedFromVersion": "official_body_rules_v3",
-        "successfulAt": "2026-12-12T22:59:56+08:00"
+        "successfulAt": "2026-12-17T21:55:21+08:00"
       },
       "https://civil.sysu.edu.cn/article/2797": {
-        "attemptedAt": "2026-12-12T22:59:56+08:00",
+        "attemptedAt": "2026-12-17T21:55:21+08:00",
         "attemptedVersion": "official_body_rules_v3",
         "attemptedFromVersion": "official_body_rules_v3",
-        "successfulAt": "2026-12-12T22:59:56+08:00"
+        "successfulAt": "2026-12-17T21:55:21+08:00"
       },
       "https://civil.sysu.edu.cn/article/2915": {
         "attemptedAt": "2026-12-14T22:44:52+08:00",
@@ -167754,10 +167775,10 @@
         "successfulAt": "2026-12-14T22:44:52+08:00"
       },
       "https://civil.sysu.edu.cn/article/2298": {
-        "attemptedAt": "2026-12-12T22:59:56+08:00",
+        "attemptedAt": "2026-12-17T21:55:21+08:00",
         "attemptedVersion": "official_body_rules_v3",
         "attemptedFromVersion": "official_body_rules_v3",
-        "successfulAt": "2026-12-12T22:59:56+08:00"
+        "successfulAt": "2026-12-17T21:55:21+08:00"
       },
       "https://career.hebut.edu.cn/news/content/id/937.html": {
         "attemptedAt": "2026-11-21T15:36:29+08:00",
@@ -167765,16 +167786,16 @@
         "attemptedFromVersion": null
       },
       "https://jsgs.jsdk.cn/jssdzdcyjy/jryw/content/f571624e-5bc8-48ef-9f52-06692e8ee4d8.html": {
-        "attemptedAt": "2026-12-12T22:59:56+08:00",
+        "attemptedAt": "2026-12-17T21:55:21+08:00",
         "attemptedVersion": "official_body_rules_v3",
         "attemptedFromVersion": "official_body_rules_v3",
-        "successfulAt": "2026-12-12T22:59:56+08:00"
+        "successfulAt": "2026-12-17T21:55:21+08:00"
       },
       "https://jsgs.jsdk.cn/jssdzdcyjy/tzgg/content/06affc03-921f-4fd2-8691-be001f2de5ec.html": {
-        "attemptedAt": "2026-12-12T22:59:56+08:00",
+        "attemptedAt": "2026-12-17T21:55:21+08:00",
         "attemptedVersion": "official_body_rules_v3",
         "attemptedFromVersion": "official_body_rules_v3",
-        "successfulAt": "2026-12-12T22:59:56+08:00"
+        "successfulAt": "2026-12-17T21:55:21+08:00"
       },
       "https://m.gaoxiaojob.com/announcement/detail/429989.html": {
         "attemptedAt": "2026-11-21T15:36:29+08:00",
@@ -167782,10 +167803,10 @@
         "attemptedFromVersion": null
       },
       "https://rsc.chd.edu.cn/info/1001/3221.htm": {
-        "attemptedAt": "2026-12-12T22:59:56+08:00",
+        "attemptedAt": "2026-12-17T21:55:21+08:00",
         "attemptedVersion": "official_body_rules_v3",
         "attemptedFromVersion": "official_body_rules_v3",
-        "successfulAt": "2026-12-12T22:59:56+08:00"
+        "successfulAt": "2026-12-17T21:55:21+08:00"
       },
       "https://jshrss.jiangsu.gov.cn/art/2026/10/15/art_77278_11842278.html": {
         "attemptedAt": "2026-11-21T15:36:29+08:00",
@@ -168533,16 +168554,16 @@
         "attemptedFromVersion": null
       },
       "https://naoce.sjtu.edu.cn/bshou/14980.html": {
-        "attemptedAt": "2026-12-11T23:36:43+08:00",
+        "attemptedAt": "2026-12-17T21:55:21+08:00",
         "attemptedVersion": "official_body_rules_v3",
         "attemptedFromVersion": "official_body_rules_v3",
-        "successfulAt": "2026-12-11T23:36:43+08:00"
+        "successfulAt": "2026-12-17T21:55:21+08:00"
       },
       "https://naoce.sjtu.edu.cn/bshou/14437.html": {
-        "attemptedAt": "2026-12-11T23:36:43+08:00",
+        "attemptedAt": "2026-12-17T21:55:21+08:00",
         "attemptedVersion": "official_body_rules_v3",
         "attemptedFromVersion": "official_body_rules_v3",
-        "successfulAt": "2026-12-11T23:36:43+08:00"
+        "successfulAt": "2026-12-17T21:55:21+08:00"
       },
       "https://www.eitech.edu.cn/2026/1125/c409a12548/page.htm": {
         "attemptedAt": "2026-12-12T22:59:56+08:00",
@@ -168647,28 +168668,28 @@
         "attemptedFromVersion": null
       },
       "https://naoce.sjtu.edu.cn/bshou/14759.html": {
-        "attemptedAt": "2026-12-11T23:36:43+08:00",
+        "attemptedAt": "2026-12-17T21:55:21+08:00",
         "attemptedVersion": "official_body_rules_v3",
         "attemptedFromVersion": "official_body_rules_v3",
-        "successfulAt": "2026-12-11T23:36:43+08:00"
+        "successfulAt": "2026-12-17T21:55:21+08:00"
       },
       "https://postd.sjtu.edu.cn/info/1086/7235.htm": {
-        "attemptedAt": "2026-12-11T23:36:43+08:00",
+        "attemptedAt": "2026-12-17T21:55:21+08:00",
         "attemptedVersion": "official_body_rules_v3",
         "attemptedFromVersion": "official_body_rules_v3",
-        "successfulAt": "2026-12-11T23:36:43+08:00"
+        "successfulAt": "2026-12-17T21:55:21+08:00"
       },
       "https://naoce.sjtu.edu.cn/bshou/14748.html": {
-        "attemptedAt": "2026-12-11T23:36:43+08:00",
+        "attemptedAt": "2026-12-17T21:55:21+08:00",
         "attemptedVersion": "official_body_rules_v3",
         "attemptedFromVersion": "official_body_rules_v3",
-        "successfulAt": "2026-12-11T23:36:43+08:00"
+        "successfulAt": "2026-12-17T21:55:21+08:00"
       },
       "https://postd.sjtu.edu.cn/info/1086/2628.htm": {
-        "attemptedAt": "2026-12-11T23:36:43+08:00",
+        "attemptedAt": "2026-12-17T21:55:21+08:00",
         "attemptedVersion": "official_body_rules_v3",
         "attemptedFromVersion": "official_body_rules_v3",
-        "successfulAt": "2026-12-11T23:36:43+08:00"
+        "successfulAt": "2026-12-17T21:55:21+08:00"
       },
       "https://jshrss.jiangsu.gov.cn/art/2026/12/2/art_78504_11868698.html": {
         "attemptedAt": "2026-12-06T16:00:12+08:00",
@@ -168676,10 +168697,10 @@
         "attemptedFromVersion": null
       },
       "https://naoce.sjtu.edu.cn/bshou/14438.html": {
-        "attemptedAt": "2026-12-12T22:59:56+08:00",
+        "attemptedAt": "2026-12-17T21:55:21+08:00",
         "attemptedVersion": "official_body_rules_v3",
         "attemptedFromVersion": "official_body_rules_v3",
-        "successfulAt": "2026-12-12T22:59:56+08:00"
+        "successfulAt": "2026-12-17T21:55:21+08:00"
       },
       "https://postd.sjtu.edu.cn/info/1086/7225.htm": {
         "attemptedAt": "2026-12-12T22:59:56+08:00",
@@ -168887,7 +168908,7 @@
         "attemptedFromVersion": null
       }
     },
-    "attachmentsDownloaded": 5
+    "attachmentsDownloaded": 0
   },
   "cloudCandidateArchive": [
     {
